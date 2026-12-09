@@ -1,6 +1,6 @@
 """Tabela dos 66 livros: código do arquivo pt-BR, código do arquivo VPL da Reina-Valera 1909, nome em espanhol.
 
-Os códigos VPL são os do arquivo fontes/rv1909/spaRV1909_vpl.txt (eBible.org).
+Os códigos VPL são os do arquivo fontes/rv1909-actualizada/rv1909-ortografia-actualizada_vpl.txt (iguais aos do eBible.org).
 O nome em espanhol é o usado no site e nas referências (ex.: "Génesis 1:27", "Salmos 23:1").
 """
 import unicodedata

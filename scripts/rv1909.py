@@ -1,6 +1,8 @@
-"""Lê o texto bíblico Reina-Valera 1909 baixado (fontes/rv1909/spaRV1909_vpl.txt) e monta o versículo de uma referência.
+"""Lê o texto bíblico Reina-Valera 1909 (ortografía actualizada) e monta o versículo de uma referência.
 
-O texto é copiado como está no arquivo (grafia de 1909, decisão do dono): para um intervalo (ex. 13:8-9) os
+Arquivo: fontes/rv1909-actualizada/rv1909-ortografia-actualizada_vpl.txt (versão 1.1, 09/12/2026; só a grafia
+mudou em relação ao original fontes/rv1909/spaRV1909_vpl.txt, que fica só como referência).
+O texto é copiado como está no arquivo: para um intervalo (ex. 13:8-9) os
 versículos são unidos com um espaço. No arquivo há 18 versículos vazios (ex. JON 1:17): ali a RV1909 numera
 diferente e o texto está no versículo vizinho. Versículo vazio conta como "não existe".
 """
@@ -11,7 +13,7 @@ from livros_es import LIVROS
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.dirname(AQUI)
-VPL = os.path.join(RAIZ, "fontes", "rv1909", "spaRV1909_vpl.txt")
+VPL = os.path.join(RAIZ, "fontes", "rv1909-actualizada", "rv1909-ortografia-actualizada_vpl.txt")
 RE_LINHA = re.compile(r"^(\S+) (\d+):(\d+) ?(.*)$")
 RE_REF = re.compile(r"^(\d+):(\d+)(?:-(\d+))?$")
 

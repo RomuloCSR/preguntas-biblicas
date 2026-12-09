@@ -4,13 +4,13 @@
 1. Perguntas: 1.338 = fonte pt-BR, mesmos ids e mesma distribuição nos 66 livros; dados/todas.js e
    dados/livro-NN.js = dados/preguntas-es (campo a campo), resposta certa decodificada = "correct",
    Pista = "Pista: lea {ref}".
-2. Versículo de cada pergunta igual byte a byte ao arquivo Reina-Valera 1909 baixado (spaRV1909_vpl.txt), nunca vazio.
+2. Versículo de cada pergunta igual byte a byte ao arquivo Reina-Valera 1909 (ortografía actualizada) de fontes/rv1909-actualizada/, nunca vazio.
 3. Palavras proibidas em todo o site (HTML, CSS, JS, perguntas, opções, pistas, aprendizados, texto de Compartir):
    niño/niña/niños/niñas/niñez/infancia, "Reina-Valera" sem 1909, 1960, NVI, PIX, vosotros; "criança".
    O versículo RV1909 fica como está (só é contado). Sem scripts de anúncio. Download de apps só nos 3 botões
    (início e Acerca de, em nenhuma outra página) e só as 3 páginas dos apps no texto de Compartir e no README.
 4. Nenhuma resposta exposta: nenhuma pergunta e nenhuma resposta certa no HTML.
-5. Links internos 0 quebrados; links externos só GitHub, Issues, quiz-biblico e bible-quiz (conferidos nas listas de fontes/).
+5. Links internos 0 quebrados; links externos só GitHub, Issues, projeto RV1909 actualizada, quiz-biblico e bible-quiz (conferidos nas listas de fontes/).
 6. title <= 50 e description <= 70 únicos; lang="es"; canonical = sitemap; hreflang es, pt-BR, en.
 7. Pastas com index.html; 404.html e .htaccess; sem dependência externa; sem BOM.
 """
@@ -39,8 +39,9 @@ EN = "https://www.biblialivre.app.br/bible-quiz/"
 GITHUB = "https://github.com/RomuloCSR"
 REPO = "https://github.com/RomuloCSR/preguntas-biblicas"
 ISSUES = "https://github.com/RomuloCSR/preguntas-biblicas/issues"
+RV_PROJ = "https://github.com/RomuloCSR/reina-valera-1909-ortografia-actualizada"  # Acerca de (versão 1.1)
 PAYPAL_LINHA = "Donativos voluntarios al ministerio por PayPal: rocosari@gmail.com"
-EDICAO = "Texto bíblico: Reina-Valera 1909 · Dominio público"
+EDICAO = "Texto bíblico: Reina-Valera 1909 (ortografía actualizada) · Dominio público"
 PROIBIDO = re.compile(r"(?<!\w)(niñ[oa]s?|niñez|infancia|vosotr[oa]s|NVI|PIX|crian[çc]a)(?!\w)|1960|21980934118"
                       r"|Reina[\s\-]*Valera(?![\s\-]*1909)", re.I)
 ANUNCIO = re.compile(r"adsbygoogle|googlesyndication|ca-pub-|doubleclick|googletagmanager|<ins\b", re.I)
@@ -356,7 +357,7 @@ def main():
         falhou(q)
     ext_ruins = []
     for l in sorted(externos):
-        if l in (GITHUB, REPO, ISSUES) or l in BAIXAR or pt_existe(l) or en_existe(l):
+        if l in (GITHUB, REPO, ISSUES, RV_PROJ) or l in BAIXAR or pt_existe(l) or en_existe(l):
             continue
         if l.startswith(BASE):  # og:image, og:url da 404
             resto = l[len(BASE):]

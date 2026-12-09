@@ -4,7 +4,8 @@ Copiado para dentro do repositório em 09/12/2026, para o projeto não depender 
 
 | Arquivo | O que é | De onde veio |
 |---|---|---|
-| `rv1909/spaRV1909_vpl.txt` | Texto bíblico **Reina-Valera 1909** em espanhol (dominio público), um versículo por linha: `GEN 1:1 texto`. Copiado como está, sem mudar nada (grafia de 1909: decisão do dono). | Arquivo `spaRV1909_vpl.zip` baixado em 09/12/2026 de https://ebible.org/Scriptures/spaRV1909_vpl.zip (página https://ebible.org/find/details.php?id=spaRV1909). |
+| `rv1909-actualizada/rv1909-ortografia-actualizada_vpl.txt` | **Texto que o site usa desde a versão 1.1 (09/12/2026):** Reina-Valera 1909 com ortografia atualizada (só a grafia; mesmas palavras e versículos), CC0. Mesmo formato do VPL original. Veja `rv1909-actualizada/LEIA-ME.md`. | Projeto https://github.com/RomuloCSR/reina-valera-1909-ortografia-actualizada (commit 9d71ea1). |
+| `rv1909/spaRV1909_vpl.txt` | Texto bíblico **Reina-Valera 1909** original em espanhol (dominio público), um versículo por linha: `GEN 1:1 texto`. Guardado só como referência desde a versão 1.1; nenhum script o lê. | Arquivo `spaRV1909_vpl.zip` baixado em 09/12/2026 de https://ebible.org/Scriptures/spaRV1909_vpl.zip (página https://ebible.org/find/details.php?id=spaRV1909). |
 | `rv1909/spaRV1909_about.htm` | LEIA-ME de origem do eBible.org: "Santa Biblia - Reina Valera 1909", Public Domain / Dominio Público, data 2013-12-13. | Do mesmo zip. |
 | `rv1909/signature.txt.asc` | Assinatura do eBible.org que veio no zip. | Do mesmo zip. |
 | `pt-br/perguntas/NN-XXX.json` | As 1.338 perguntas completas do Quiz Bíblico ARC-1911 (pergunta, opções, resposta, versículo, texto, aprendizado). São a fonte da tradução. | Cópia de `perguntas/livros/` do repositório quiz-biblico-arc1911 (commit e480ea2). |

@@ -1,3 +1,6 @@
 /* ===== Preguntas Bíblicas (site en español): small additions to the same look as /quiz-biblico/ ===== */
 .sobre-pagina h2 { margin: 22px 0 8px; font-size: 20px; color: var(--destaque); text-wrap: balance; }
 .rodape-site .rodape-aberto { overflow-wrap: anywhere; }
+/* 1.1 (09/12/2026): "(ortografía actualizada)" made the edition line longer than a phone screen.
+   On phones it may wrap, but only between the two parts (each .junto stays whole). */
+@media (max-width: 480px) { .topo .edicao { white-space: normal; overflow: visible; text-overflow: clip; } }
