@@ -39,7 +39,8 @@ BASE = "https://www.biblialivre.app.br/preguntas-biblicas/"
 RAIZ_WEB = "/preguntas-biblicas/"  # usado só na página 404 (aberta em qualquer pasta)
 PT = "https://www.biblialivre.app.br/quiz-biblico/"
 EN = "https://www.biblialivre.app.br/bible-quiz/"
-GITHUB = "https://github.com/RomuloCSR"
+GITHUB = "https://github.com/RomuloCSR"  # rodapé: todos os projetos (padrão dos sites)
+REPO = "https://github.com/RomuloCSR/preguntas-biblicas"  # Acerca de: o projeto deste site (dono, 09/12)
 ISSUES = "https://github.com/RomuloCSR/preguntas-biblicas/issues"
 PAYPAL = "rocosari@gmail.com"
 RV_INFO = "Reina-Valera 1909, una Biblia en español de dominio público"
@@ -384,12 +385,12 @@ def pagina_sobre(total):
         + "<li>Sin anuncios, sin registro y sin rastreo.</li>\n"
         + "<li>Para crecer en conocimiento y animar a leer la Biblia.</li>\n"
         + "</ul>\n"
-        + "<p>Proyecto abierto y contribuciones:<br>github.com/RomuloCSR</p>\n"
+        + "<p>Proyecto abierto y contribuciones:<br>github.com/RomuloCSR/preguntas-biblicas</p>\n"
         + f"<p>Donativos voluntarios al ministerio por PayPal: {PAYPAL}</p>\n"
         + '<h2 id="t-error">¿Encontró un error?</h2>\n'
         + "<p>Avísenos solo por GitHub, en la pestaña Issues. Escriba el libro, la pregunta y lo que está mal.</p>\n"
         + '<div class="botoes">\n' + INDICAR.replace("indicar js-indicar", "js-indicar").replace("botao contorno", "botao")
-        + f'<a class="botao" href="{GITHUB}" target="_blank" rel="noopener noreferrer">Abrir GitHub</a>\n'
+        + f'<a class="botao" href="{REPO}" target="_blank" rel="noopener noreferrer">Abrir GitHub</a>\n'
         + f'<a class="botao contorno" href="{ISSUES}" target="_blank" rel="noopener noreferrer">Informar un error (GitHub Issues)</a>\n'
         + '<a class="botao contorno" href="index.html">Volver al inicio</a>\n</div>\n'
         + baixar("t-baixar")

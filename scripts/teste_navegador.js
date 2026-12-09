@@ -208,7 +208,7 @@ async function main() {
     conferir(await js("document.documentElement.getAttribute('data-cor')") === "azul", "el color sigue en otra página");
     await clicar("#btnCor"); await clicar("#btnCor"); await clicar("#btnCor");
     // Acerca de
-    conferir(await js("document.querySelector('main a[href=\"https://github.com/RomuloCSR\"]').textContent") === "Abrir GitHub", "Acerca de: botón Abrir GitHub");
+    conferir(await js("document.querySelector('main a[href=\"https://github.com/RomuloCSR/preguntas-biblicas\"]').textContent") === "Abrir GitHub", "Acerca de: botón Abrir GitHub");
     conferir(!!(await js("document.querySelector('main a[href=\"https://github.com/RomuloCSR/preguntas-biblicas/issues\"]') && 1")), "Acerca de: errores solo por GitHub Issues");
     conferir(/Donativos voluntarios al ministerio por PayPal: rocosari@gmail\.com/.test(await js("document.body.textContent")), "Acerca de: línea de PayPal");
     conferir(!/PIX/.test(await js("document.body.textContent")), "Acerca de: sin PIX");
