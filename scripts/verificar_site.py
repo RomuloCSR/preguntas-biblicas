@@ -7,7 +7,8 @@
 2. Versículo de cada pergunta igual byte a byte ao arquivo Reina-Valera 1909 baixado (spaRV1909_vpl.txt), nunca vazio.
 3. Palavras proibidas em todo o site (HTML, CSS, JS, perguntas, opções, pistas, aprendizados, texto de Compartir):
    niño/niña/niños/niñas/niñez/infancia, "Reina-Valera" sem 1909, 1960, NVI, PIX, vosotros; "criança".
-   O versículo RV1909 fica como está (só é contado). Sem scripts de anúncio. Nenhum download de apps.
+   O versículo RV1909 fica como está (só é contado). Sem scripts de anúncio. Download de apps só nos 3 botões
+   (início e Acerca de, em nenhuma outra página) e só as 3 páginas dos apps no texto de Compartir e no README.
 4. Nenhuma resposta exposta: nenhuma pergunta e nenhuma resposta certa no HTML.
 5. Links internos 0 quebrados; links externos só GitHub, Issues, quiz-biblico e bible-quiz (conferidos nas listas de fontes/).
 6. title <= 50 e description <= 70 únicos; lang="es"; canonical = sitemap; hreflang es, pt-BR, en.
@@ -44,6 +45,27 @@ PROIBIDO = re.compile(r"(?<!\w)(niñ[oa]s?|niñez|infancia|vosotr[oa]s|NVI|PIX|c
 ANUNCIO = re.compile(r"adsbygoogle|googlesyndication|ca-pub-|doubleclick|googletagmanager|<ins\b", re.I)
 APPS = re.compile(r"\.apk\b|\bAPK\b|/releases/|\.tar\.gz|-windows-app|-linux-app|android-app|celular-android"
                   r"|descargu?e la app|descargar la app", re.I)
+# Só estes links de apps são permitidos (dono, 10/12/2026): os 3 botões de download (início e Acerca de)
+# e as 3 páginas dos repositórios no texto de Compartir e no README. Qualquer outro link de app continua proibido.
+BAIXAR = [
+    "https://github.com/RomuloCSR/preguntas-biblicas-celular-android-apk/releases/latest/download/PreguntasBiblicas.apk",
+    "https://github.com/RomuloCSR/preguntas-biblicas-windows-app/releases/latest/download/PreguntasBiblicas-Windows.zip",
+    "https://github.com/RomuloCSR/preguntas-biblicas-linux-app/releases/latest/download/PreguntasBiblicas-Linux.tar.gz",
+]
+REPOS_APPS = [
+    "https://github.com/RomuloCSR/preguntas-biblicas-celular-android-apk",
+    "https://github.com/RomuloCSR/preguntas-biblicas-windows-app",
+    "https://github.com/RomuloCSR/preguntas-biblicas-linux-app",
+]
+APPS_PERMITIDO = ["Android: descargue el archivo .apk y tóquelo para instalar.", "archivo .apk", "archivo .tar.gz",
+                  "Descargue la app:"]
+PAGINAS_BOTOES = ("index.html", "acerca-de.html")
+
+
+def sem_apps_permitidos(t):
+    for s in BAIXAR + REPOS_APPS + APPS_PERMITIDO:  # os mais longos primeiro (download antes do repo)
+        t = t.replace(s, "")
+    return t
 
 
 class Leitor(HTMLParser):
@@ -239,15 +261,33 @@ def main():
     nos_versos = sum(1 for lista in todas.values() for q in lista if PROIBIDO.search(q["t"]))
     dizer(f"  (versículos RV1909 com 'niño', 'vosotros' etc., mostrados como estão, sem mudar nada: {nos_versos})")
     readme = open(os.path.join(RAIZ, "README.md"), encoding="utf-8").read() if os.path.isfile(os.path.join(RAIZ, "README.md")) else ""
-    r_ruim = [m.group(0) for m in PROIBIDO.finditer(readme)] + [m.group(0) for m in APPS.finditer(readme)]
-    dizer(f"  README.md: existe {bool(readme)} | proibidos/apps: {r_ruim}")
-    if not readme or r_ruim:
+    r_ruim = [m.group(0) for m in PROIBIDO.finditer(readme)] + [m.group(0) for m in APPS.finditer(sem_apps_permitidos(readme))]
+    r_sem_repos = [u for u in REPOS_APPS if u + ")" not in readme]
+    dizer(f"  README.md: existe {bool(readme)} | proibidos/apps fora das 3 páginas: {r_ruim} | páginas dos apps faltando: {r_sem_repos}")
+    if not readme or r_ruim or r_sem_repos:
         falhou("README.md")
-    for rot, rx in (("anúncio", ANUNCIO), ("download de apps", APPS)):
-        achou = [relp(p) for p, t in textos.items() if rx.search(t)]
-        dizer(f"  {rot}: {len(achou)} {achou}")
-        if achou:
-            falhou(rot)
+    achou = [relp(p) for p, t in textos.items() if ANUNCIO.search(t)]
+    dizer(f"  anúncio: {len(achou)} {achou}")
+    if achou:
+        falhou("anúncio")
+    achou = [relp(p) for p, t in textos.items() if APPS.search(sem_apps_permitidos(t))]
+    dizer(f"  download de apps fora dos 3 botões e das 3 páginas dos apps: {len(achou)} {achou}")
+    if achou:
+        falhou("download de apps")
+    sem_botoes = [n for n in PAGINAS_BOTOES
+                  if [textos[os.path.join(SITE, n)].count(f'href="{u}"') for u in BAIXAR] != [1, 1, 1]
+                  or "Descargue Preguntas Bíblicas gratis" not in textos[os.path.join(SITE, n)]]
+    com_botoes = sorted(relp(p) for p, t in textos.items()
+                        if (any(u in t for u in BAIXAR) or "baixar-apps" in t and p.endswith(".html"))
+                        and relp(p) not in PAGINAS_BOTOES)
+    dizer(f"  Seção de download (3 botões) no início e no Acerca de: faltam em {sem_botoes} | em outras páginas: {com_botoes}")
+    if sem_botoes or com_botoes:
+        falhou("botões de download")
+    qjs = textos[os.path.join(SITE, "js", "quiz.js")]
+    sem_repos = [u for u in REPOS_APPS if u + "\\n" not in qjs]
+    dizer(f"  Compartir (js/quiz.js): páginas dos 3 apps presentes, faltando: {sem_repos}")
+    if sem_repos:
+        falhou("Compartir sem as páginas dos apps")
     sem_paypal = [relp(p) for p, r in list(paginas.items()) + [(p404, lidos[p404])] if PAYPAL_LINHA not in " ".join(r.texto)]
     sem_edicao = [relp(p) for p, r in list(paginas.items()) + [(p404, lidos[p404])]
                   if EDICAO not in re.sub(r"\s+", " ", html.unescape(" ".join(r.texto)))]
@@ -315,7 +355,7 @@ def main():
         falhou(q)
     ext_ruins = []
     for l in sorted(externos):
-        if l in (GITHUB, ISSUES) or pt_existe(l) or en_existe(l):
+        if l in (GITHUB, ISSUES) or l in BAIXAR or pt_existe(l) or en_existe(l):
             continue
         if l.startswith(BASE):  # og:image, og:url da 404
             resto = l[len(BASE):]

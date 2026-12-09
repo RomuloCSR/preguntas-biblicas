@@ -96,11 +96,15 @@
      Phone with navigator.share: the system share sheet (WhatsApp, Telegram, email).
      Computer: copies the text and says "Copied". */
   function textoIndicar() {
-    /* Só o link do site e o PayPal: sem links de apps (apps só em janeiro, dono) */
+    /* As 3 páginas dos apps (uma por linha) antes do link do site, como no bible-quiz (dono, 10/12/2026) */
     return "Preguntas Bíblicas - Sabiduría y Conocimiento\n" +
       milhar(Q.total || 0) + " preguntas de los 66 libros de la Biblia, con pista y el versículo.\n" +
       "Texto bíblico: Reina-Valera 1909 (dominio público).\n" +
-      "Gratis y sin anuncios.\n\n" +
+      "Gratis y sin anuncios. Las apps funcionan sin internet.\n\n" +
+      "Descargue la app:\n" +
+      "Android (celular): https://github.com/RomuloCSR/preguntas-biblicas-celular-android-apk\n" +
+      "Windows (computadora): https://github.com/RomuloCSR/preguntas-biblicas-windows-app\n" +
+      "Linux (computadora): https://github.com/RomuloCSR/preguntas-biblicas-linux-app\n\n" +
       "Juegue en el sitio: " + SITE + "\n\n" +
       "Donativos voluntarios al ministerio por PayPal: " + PAYPAL;
   }
