@@ -22,6 +22,22 @@ Todo lo que el proyecto necesita está en este repositorio; no se lee nada de ot
 | [scripts](scripts) | el generador del sitio y las pruebas |
 | [assets](assets) | estilos, scripts e íconos |
 
+## Para desarrolladores
+
+Requisitos: Python 3 (sin bibliotecas extra) y, para la prueba en el navegador, Node.js con Microsoft Edge o Chrome.
+Ejecute los comandos dentro de la carpeta del repositorio:
+
+| Paso | Comando | Qué hace |
+|---|---|---|
+| 1 | `python3 -B scripts/checar_traducao.py 01-GEN 02-EXO ...` | revisa las preguntas de los libros indicados (debe dar `erros=0`) |
+| 2 | `python3 -B scripts/gerar_site.py` | genera el sitio en `site/preguntas-biblicas/` |
+| 3 | `python3 -B scripts/verificar_site.py` | revisa todo el sitio sin internet (debe dar `PASSOU`) |
+| 4 | `node scripts/teste_navegador.js` | prueba el sitio en el navegador (0 errores de JavaScript) |
+| 5 | `python3 -B scripts/fazer_zip.py` | crea el zip para subir al servidor (en `_docs/`) |
+
+Para cambiar una pregunta: edite el archivo del libro en `dados/preguntas-es/`, y repita los pasos 1 a 5.
+Los nombres de algunos scripts y carpetas están en portugués (`dados` = datos, `fontes` = fuentes), porque el proyecto nació del Quiz Bíblico.
+
 ## ¿Encontró un error?
 
 Avísenos en la pestaña [Issues](https://github.com/RomuloCSR/preguntas-biblicas/issues). Escriba el libro, la pregunta y lo que está mal.
@@ -29,6 +45,14 @@ Avísenos en la pestaña [Issues](https://github.com/RomuloCSR/preguntas-biblica
 ## Licencia
 
 El código y las preguntas están bajo la [GNU GPL v3](LICENSE). Los versículos son de un texto de dominio público.
+
+## Apps
+
+Las apps tienen las mismas preguntas, funcionan sin internet y no tienen anuncios. Descárguelas en el [sitio](https://www.biblialivre.app.br/preguntas-biblicas/) o en GitHub:
+
+- **Android (celular):** [GitHub](https://github.com/RomuloCSR/preguntas-biblicas-celular-android-apk)
+- **Windows (computadora):** [GitHub](https://github.com/RomuloCSR/preguntas-biblicas-windows-app)
+- **Linux (computadora):** [GitHub](https://github.com/RomuloCSR/preguntas-biblicas-linux-app)
 
 ## Otros proyectos
 

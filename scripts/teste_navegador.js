@@ -85,14 +85,22 @@ const clicar = (sel) => js(`document.querySelector(${JSON.stringify(sel)}).click
 // clica numa resposta certa (true) ou errada (false) da pergunta da tela
 const responder = (certa) => js(`(function(){var c=QuizTeste.certo(QuizTeste.atual());var b=[].slice.call(document.querySelectorAll('#opcoes .opcao'));
   var alvo=b.filter(function(x){return (parseInt(x.getAttribute('data-original'),10)===c)===${certa};})[0];alvo.click();return alvo.textContent;})()`).then(async (t) => { await espera(200); return t; });
-// Sem apps (apps só em janeiro, dono): nenhum link nem texto de download na página
-const SEM_APPS = "!document.querySelector('.baixar-apps') && !/\\.apk|releases|Descargar/i.test(document.documentElement.outerHTML)";
+// Botões de download dos apps só no Inicio e no Acerca de, iguais aos do bible-quiz (dono, 10/12/2026)
+const BOTOES_APPS = "Array.from(document.querySelectorAll('.baixar-apps a')).map(a => a.textContent + ' ' + a.href).join(' | ')";
+const BOTOES_ESPERADO = [
+  "Androidarchivo .apk https://github.com/RomuloCSR/preguntas-biblicas-celular-android-apk/releases/latest/download/PreguntasBiblicas.apk",
+  "Windowsarchivo .zip https://github.com/RomuloCSR/preguntas-biblicas-windows-app/releases/latest/download/PreguntasBiblicas-Windows.zip",
+  "Linuxarchivo .tar.gz https://github.com/RomuloCSR/preguntas-biblicas-linux-app/releases/latest/download/PreguntasBiblicas-Linux.tar.gz"].join(" | ");
+const TITULO_BAIXAR = "Descargue Preguntas Bíblicas gratis";
+// Páginas de libro: sin sección de descarga ni enlaces de apps
+const SEM_APPS = "!document.querySelector('.baixar-apps') && !/\\.apk|releases|Descargue/i.test(document.documentElement.outerHTML)";
 const EDICAO = "Texto bíblico: Reina-Valera 1909 · Dominio público";
 
 // ---------- roteiro ----------
 async function rodada3Juan(sufixo, capturar) {
   await abrir(ORIGEM + "3-juan/preguntas-de-3-juan.html");
   conferir(await js(texto("h1")) === "Preguntas de 3 Juan", "página del libro: h1 '" + await js(texto("h1")) + "'");
+  conferir(await js(SEM_APPS), "página del libro: sin sección de descarga de apps");
   await clicar('a[href="#quiz"]');
   conferir(await js(visivel("#telaQuiz")), "Comenzar: abrió la pregunta");
   conferir(await js(texto("#indicador")) === "3 Juan · 1 de 6", "indicador: " + await js(texto("#indicador")));
@@ -169,7 +177,7 @@ async function main() {
     conferir((await js(texto(".edicao"))) === EDICAO, "arriba: " + await js(texto(".edicao")));
     conferir(await js("document.querySelector('.banner-arc').getAttribute('href')") === "https://www.biblialivre.app.br/quiz-biblico/", "banner morado lleva a la versión en portugués");
     conferir(await js("document.querySelectorAll('.modos .modo').length") === 4, "4 modos: General, AT, NT, Por libro");
-    conferir(await js(SEM_APPS), "Inicio: sin sección de descarga de apps");
+    conferir(await js(BOTOES_APPS) === BOTOES_ESPERADO && await js(texto("#t-baixar")) === TITULO_BAIXAR, "Inicio: 3 botones de descarga: " + await js(BOTOES_APPS));
     conferir(!(await js(visivel("#telaLivros"))), "con JS la lista de libros solo abre en 'Por libro'");
     await captura("inicio-pc");
     await clicar('a[href="#livros"]');
@@ -203,14 +211,22 @@ async function main() {
     conferir(await js("document.querySelector('main a[href=\"https://github.com/RomuloCSR\"]').textContent") === "Abrir GitHub", "Acerca de: botón Abrir GitHub");
     conferir(!!(await js("document.querySelector('main a[href=\"https://github.com/RomuloCSR/preguntas-biblicas/issues\"]') && 1")), "Acerca de: errores solo por GitHub Issues");
     conferir(/Donativos voluntarios al ministerio por PayPal: rocosari@gmail\.com/.test(await js("document.body.textContent")), "Acerca de: línea de PayPal");
-    conferir(!/PIX/.test(await js("document.body.textContent")) && await js(SEM_APPS), "Acerca de: sin PIX y sin apps");
+    conferir(!/PIX/.test(await js("document.body.textContent")), "Acerca de: sin PIX");
+    conferir(await js(BOTOES_APPS) === BOTOES_ESPERADO && await js(texto("#t-baixar")) === TITULO_BAIXAR, "Acerca de: 3 botones de descarga: " + await js(BOTOES_APPS));
     // Compartir no PC: copia
     await js("window.__copiado=null; navigator.clipboard.writeText=function(t){window.__copiado=t;return Promise.resolve();}");
     await clicar(".js-indicar");
     const cop = await js("window.__copiado") || "";
+    // Só as 3 páginas dos apps (antes do site) e o link do site; "releases" e PIX continuam proibidos
+    const REPOS_APPS = ["Android (celular): https://github.com/RomuloCSR/preguntas-biblicas-celular-android-apk",
+      "Windows (computadora): https://github.com/RomuloCSR/preguntas-biblicas-windows-app",
+      "Linux (computadora): https://github.com/RomuloCSR/preguntas-biblicas-linux-app"];
     const links = cop.match(/https?:\/\/\S+/g) || [];
-    conferir(links.length === 1 && links[0] === SITE_URL && cop.includes("PayPal: rocosari@gmail.com") && !/apk|releases|github|PIX|Android|Windows|Linux/i.test(cop),
-      "Compartir (PC): solo el enlace del sitio y el PayPal, sin apps");
+    const copSemApps = REPOS_APPS.reduce((t, l) => t.split(l + "\n").join(""), cop);
+    conferir(links.length === 4 && links[3] === SITE_URL && cop.includes("Descargue la app:\n" + REPOS_APPS.join("\n") + "\n")
+      && cop.indexOf(REPOS_APPS[2]) < cop.indexOf(SITE_URL) && cop.includes("PayPal: rocosari@gmail.com")
+      && !/apk|releases|github|PIX|Android|Windows|Linux/i.test(copSemApps),
+      "Compartir (PC): las 3 páginas de las apps (antes del sitio), el enlace del sitio y el PayPal, sin 'releases' y sin PIX");
     conferir(/^¡Copiado!/.test(await js(texto("#aviso-copiado"))), "Compartir (PC): aviso '" + await js(texto("#aviso-copiado")) + "'");
     dizer("  texto de Compartir:\n    " + cop.split("\n").join("\n    "));
     await abrir(ORIGEM + "politica-de-privacidad.html");
@@ -235,6 +251,11 @@ async function main() {
     conferir(await js("innerWidth") === CEL.w, "ancho de la pantalla: " + await js("innerWidth") + " px");
     conferir(await js("document.documentElement.scrollWidth <= innerWidth"), "sin desplazamiento lateral");
     await captura("inicio-celular");
+    await js("document.getElementById('t-baixar').scrollIntoView({block: 'center'})");
+    await espera(200);
+    conferir(await js(visivel(".baixar-apps")), "celular: sección de descarga visible");
+    await captura("descarga-celular");
+    await js("scrollTo(0, 0)");
     await rodada3Juan("celular", true);
     await abrir(ORIGEM + "acerca-de.html");
     conferir(await js("document.documentElement.scrollWidth <= innerWidth"), "Acerca de en el celular sin desplazamiento lateral");

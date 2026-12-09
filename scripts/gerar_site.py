@@ -10,7 +10,8 @@ Fontes:
   fontes/en/livros.js                                pastas do site em inglês, bible-quiz (hreflang en)
   (fontes/LEIA-ME.md diz de onde veio cada arquivo de fontes/)
   assets/                                            css, js e ícones
-Sem seção de download de apps (apps só em janeiro, dono). A resposta certa nunca vai para o HTML;
+Seção "Descargue Preguntas Bíblicas gratis" (3 botões: Android, Windows, Linux) só no início e no Acerca de
+(apps 1.0 publicados, dono, 10/12/2026). A resposta certa nunca vai para o HTML;
 no arquivo de dados ela vai codificada (campo "c").
 
 Uso (WSL):  python3 scripts/gerar_site.py
@@ -42,9 +43,15 @@ GITHUB = "https://github.com/RomuloCSR"
 ISSUES = "https://github.com/RomuloCSR/preguntas-biblicas/issues"
 PAYPAL = "rocosari@gmail.com"
 RV_INFO = "Reina-Valera 1909, una Biblia en español de dominio público"
+# Botões de download dos apps, mesma forma do bible-quiz (dono, 10/12/2026)
+BAIXAR = [
+    ("Android", "archivo .apk", "https://github.com/RomuloCSR/preguntas-biblicas-celular-android-apk/releases/latest/download/PreguntasBiblicas.apk"),
+    ("Windows", "archivo .zip", "https://github.com/RomuloCSR/preguntas-biblicas-windows-app/releases/latest/download/PreguntasBiblicas-Windows.zip"),
+    ("Linux", "archivo .tar.gz", "https://github.com/RomuloCSR/preguntas-biblicas-linux-app/releases/latest/download/PreguntasBiblicas-Linux.tar.gz"),
+]
 RE_REF = re.compile(r"^(.+) (\d+:[\d\-]+)$")
 E = html.escape
-V = "20261210"
+V = "20261210b"  # versão de cache do CSS e do JS: trocar a cada mudança neles
 
 
 def milhar(n):
@@ -153,8 +160,8 @@ def cabeca(titulo, desc, url, pre, alternos=None, tipo="website", indexar=True):
         f'<link rel="icon" href="{pre}imagens/icone.svg" type="image/svg+xml">\n'
         f'<link rel="icon" href="{pre}imagens/icone.png" type="image/png">\n'
         f'<link rel="stylesheet" href="{pre}css/estilo.css?v={V}">\n'
-        f'<script src="{pre}js/tema.js"></script>\n'
-        f'<script src="{pre}js/relogio.js" defer></script>\n'
+        f'<script src="{pre}js/tema.js?v={V}"></script>\n'
+        f'<script src="{pre}js/relogio.js?v={V}" defer></script>\n'
         "</head>\n"
     )
 
@@ -183,7 +190,7 @@ def topo(pre, pt_url):
 
 
 def rodape(pre, scripts):
-    js = "".join(f'<script src="{pre}{s}"></script>\n' for s in scripts)
+    js = "".join(f'<script src="{pre}{s}?v={V}"></script>\n' for s in scripts)
     return (
         '<div id="aviso-copiado" class="aviso-flutuante" role="status" aria-live="polite" hidden></div>\n'
         '<footer class="rodape-site">\n'
@@ -194,6 +201,21 @@ def rodape(pre, scripts):
         f'<p><a class="botao contorno" href="{pre}politica-de-privacidad.html">Política de privacidad</a></p>\n'
         "</footer>\n"
         f"{js}</body>\n</html>\n"
+    )
+
+
+def baixar(idt):
+    botoes = "".join(
+        f'<li><a class="botao" href="{u}" rel="noopener">{n}<small>{E(sub)}</small></a></li>\n'
+        for n, sub, u in BAIXAR
+    )
+    return (
+        f'<section class="bloco" aria-labelledby="{idt}">\n'
+        f'<h2 id="{idt}">Descargue Preguntas Bíblicas gratis</h2>\n'
+        "<p>Las apps tienen las mismas preguntas, funcionan sin internet y no tienen anuncios.</p>\n"
+        f'<ul class="baixar-apps">\n{botoes}</ul>\n'
+        '<p class="nota-pequena">Android: descargue el archivo .apk y tóquelo para instalar.</p>\n'
+        "</section>\n"
     )
 
 
@@ -293,6 +315,7 @@ def pagina_inicio(livros, total):
         + "Su progreso se guarda solo en este dispositivo.</p>\n"
         + "<p>Gratis, sin anuncios y sin registro.</p>\n"
         + "</section>\n"
+        + baixar("t-baixar")
         + "</section>\n"
         + '<section id="telaLivros" class="tela" aria-labelledby="tituloLivros">\n'
         + '<h2 id="tituloLivros" class="titulo-grande">Por libro</h2>\n'
@@ -369,6 +392,7 @@ def pagina_sobre(total):
         + f'<a class="botao" href="{GITHUB}" target="_blank" rel="noopener noreferrer">Abrir GitHub</a>\n'
         + f'<a class="botao contorno" href="{ISSUES}" target="_blank" rel="noopener noreferrer">Informar un error (GitHub Issues)</a>\n'
         + '<a class="botao contorno" href="index.html">Volver al inicio</a>\n</div>\n'
+        + baixar("t-baixar")
         + "</section>\n</main>\n"
         + rodape(pre, ["dados/livros.js", "js/quiz.js"])
     )
