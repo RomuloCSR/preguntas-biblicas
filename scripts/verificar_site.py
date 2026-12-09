@@ -37,6 +37,7 @@ RAIZ_WEB = "/preguntas-biblicas/"
 PT = "https://www.biblialivre.app.br/quiz-biblico/"
 EN = "https://www.biblialivre.app.br/bible-quiz/"
 GITHUB = "https://github.com/RomuloCSR"
+REPO = "https://github.com/RomuloCSR/preguntas-biblicas"
 ISSUES = "https://github.com/RomuloCSR/preguntas-biblicas/issues"
 PAYPAL_LINHA = "Donativos voluntarios al ministerio por PayPal: rocosari@gmail.com"
 EDICAO = "Texto bíblico: Reina-Valera 1909 · Dominio público"
@@ -355,7 +356,7 @@ def main():
         falhou(q)
     ext_ruins = []
     for l in sorted(externos):
-        if l in (GITHUB, ISSUES) or l in BAIXAR or pt_existe(l) or en_existe(l):
+        if l in (GITHUB, REPO, ISSUES) or l in BAIXAR or pt_existe(l) or en_existe(l):
             continue
         if l.startswith(BASE):  # og:image, og:url da 404
             resto = l[len(BASE):]
