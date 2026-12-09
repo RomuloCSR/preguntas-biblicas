@@ -361,3 +361,5 @@ a.botao.icone { color: var(--cor-texto); }
 
 .sobre-pagina h2 { margin: 22px 0 8px; font-size: 20px; color: var(--destaque); text-wrap: balance; }
 .rodape-site .rodape-aberto { overflow-wrap: anywhere; }
+
+@media (max-width: 480px) { .topo .edicao { white-space: normal; overflow: visible; text-overflow: clip; } }

@@ -94,7 +94,7 @@ const BOTOES_ESPERADO = [
 const TITULO_BAIXAR = "Descargue Preguntas Bíblicas gratis";
 // Páginas de libro: sin sección de descarga ni enlaces de apps
 const SEM_APPS = "!document.querySelector('.baixar-apps') && !/\\.apk|releases|Descargue/i.test(document.documentElement.outerHTML)";
-const EDICAO = "Texto bíblico: Reina-Valera 1909 · Dominio público";
+const EDICAO = "Texto bíblico: Reina-Valera 1909 (ortografía actualizada) · Dominio público";
 
 // ---------- roteiro ----------
 async function rodada3Juan(sufixo, capturar) {

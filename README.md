@@ -4,7 +4,7 @@ Preguntas bíblicas gratis: **1338 preguntas de los 66 libros**. Cada pregunta t
 
 - **Juegue en línea:** [biblialivre.app.br/preguntas-biblicas](https://www.biblialivre.app.br/preguntas-biblicas/)
 - **Gratis, sin anuncios y sin registro.**
-- **Texto bíblico:** Reina-Valera 1909, una Biblia en español de dominio público ([ebible.org](https://ebible.org/find/details.php?id=spaRV1909)). Los versículos se copian palabra por palabra, sin cambiar nada.
+- **Texto bíblico:** Reina-Valera 1909 (ortografía actualizada), una Biblia en español de dominio público. Solo se actualizó la ortografía del texto de 1909 (por ejemplo, «fué» pasó a «fue»); las palabras y el sentido no cambiaron. Proyecto: [reina-valera-1909-ortografia-actualizada](https://github.com/RomuloCSR/reina-valera-1909-ortografia-actualizada) (texto original en [ebible.org](https://ebible.org/find/details.php?id=spaRV1909)).
 
 ## Cómo se hizo
 
@@ -17,7 +17,7 @@ Todo lo que el proyecto necesita está en este repositorio; no se lee nada de ot
 | Carpeta | Qué contiene |
 |---|---|
 | [dados/preguntas-es](dados/preguntas-es) | las preguntas, un archivo JSON por libro (01-GEN a 66-REV) |
-| [fontes](fontes) | las fuentes que lee el generador: el texto Reina-Valera 1909 (dominio público) y las listas de los sitios en portugués e inglés. Vea [fontes/LEIA-ME.md](fontes/LEIA-ME.md) |
+| [fontes](fontes) | las fuentes que lee el generador: el texto Reina-Valera 1909 con ortografía actualizada (dominio público) y las listas de los sitios en portugués e inglés. Vea [fontes/LEIA-ME.md](fontes/LEIA-ME.md) |
 | [site/preguntas-biblicas](site/preguntas-biblicas) | el sitio listo (HTML, CSS y JavaScript estáticos) |
 | [scripts](scripts) | el generador del sitio y las pruebas |
 | [assets](assets) | estilos, scripts e íconos |

@@ -5,7 +5,7 @@ Mesmo desenho, telas, cores, JS e comportamento do bible-quiz, com texto em espa
 Fontes:
   fontes/pt-br/livros/NN-XXX.json                    as 1.338 perguntas pt-BR (id e versículo: ordem e referência)
   dados/preguntas-es/NN-XXX.json                     tradução: question, options, correct, lesson (+ ref, note)
-  fontes/rv1909/spaRV1909_vpl.txt                    texto bíblico Reina-Valera 1909 (versículos copiados como estão)
+  fontes/rv1909-actualizada/...vpl.txt                texto bíblico Reina-Valera 1909, ortografía actualizada (versículos copiados como estão)
   fontes/pt-br/livros.js                             pastas do site em português (hreflang pt-BR)
   fontes/en/livros.js                                pastas do site em inglês, bible-quiz (hreflang en)
   (fontes/LEIA-ME.md diz de onde veio cada arquivo de fontes/)
@@ -43,7 +43,8 @@ GITHUB = "https://github.com/RomuloCSR"  # rodapé: todos os projetos (padrão d
 REPO = "https://github.com/RomuloCSR/preguntas-biblicas"  # Acerca de: o projeto deste site (dono, 09/12)
 ISSUES = "https://github.com/RomuloCSR/preguntas-biblicas/issues"
 PAYPAL = "rocosari@gmail.com"
-RV_INFO = "Reina-Valera 1909, una Biblia en español de dominio público"
+RV_INFO = "Reina-Valera 1909 (ortografía actualizada), una Biblia en español de dominio público"
+RV_PROJ = "https://github.com/RomuloCSR/reina-valera-1909-ortografia-actualizada"  # versão 1.1 (09/12/2026)
 # Botões de download dos apps, mesma forma do bible-quiz (dono, 10/12/2026)
 BAIXAR = [
     ("Android", "archivo .apk", "https://github.com/RomuloCSR/preguntas-biblicas-celular-android-apk/releases/latest/download/PreguntasBiblicas.apk"),
@@ -52,7 +53,7 @@ BAIXAR = [
 ]
 RE_REF = re.compile(r"^(.+) (\d+:[\d\-]+)$")
 E = html.escape
-V = "20261210b"  # versão de cache do CSS e do JS: trocar a cada mudança neles
+V = "20261209-v11"  # versão de cache do CSS e do JS: trocar a cada mudança neles
 
 
 def milhar(n):
@@ -180,7 +181,7 @@ def topo(pre, pt_url):
         '<header class="topo">\n'
         f'<a class="botao icone" id="btnInicio" href="{pre}index.html" aria-label="Inicio" title="Inicio">{CASA}</a>\n'
         '<div class="info">\n<p class="marca">Preguntas Bíblicas</p>\n'
-        '<p class="edicao"><span class="junto">Texto bíblico: Reina-Valera 1909</span> · <span class="junto">Dominio público</span></p>\n'
+        '<p class="edicao"><span class="junto">Texto bíblico: Reina-Valera 1909 (ortografía actualizada)</span> · <span class="junto">Dominio público</span></p>\n'
         '<p class="onde" id="onde">Sabiduría y Conocimiento</p>\n</div>\n'
         '<button type="button" class="icone js-so" id="btnCor" title="Color: Predeterminado, Azul, Vino o Verde" '
         'aria-label="Cambiar el color"><span class="amostra" aria-hidden="true"></span></button>\n'
@@ -378,7 +379,7 @@ def pagina_sobre(total):
         + '<main id="conteudo" tabindex="-1">\n<section class="tela sobre-pagina" aria-labelledby="tituloSobre">\n'
         + '<h1 id="tituloSobre">Acerca del proyecto</h1>\n'
         + "<p><strong>Preguntas Bíblicas</strong><br>Sabiduría y Conocimiento</p>\n"
-        + f'<p class="edicao-sobre">Texto bíblico: {RV_INFO}. Los versículos se muestran tal como están en ese texto.</p>\n'
+        + f'<p class="edicao-sobre">Texto bíblico: {RV_INFO}. Solo se actualizó la ortografía (por ejemplo, «fué» pasó a «fue»); las palabras y el sentido no cambiaron. ' + f'Proyecto: <a href="{RV_PROJ}">github.com/RomuloCSR/reina-valera-1909-ortografia-actualizada</a>.</p>\n'
         + "<ul>\n"
         + f"<li>{milhar(total)} preguntas de los 66 libros, con pista y el versículo.</li>\n"
         + "<li>Juegue aquí en el sitio, gratis.</li>\n"
@@ -487,7 +488,7 @@ def ler(caminho):
 
 
 def js_dados(obj_js):
-    return ("/* Generado por scripts/gerar_site.py (preguntas: dados/preguntas-es; versículos: Reina-Valera 1909, dominio público). "
+    return ("/* Generado por scripts/gerar_site.py (preguntas: dados/preguntas-es; versículos: Reina-Valera 1909 con ortografía actualizada, dominio público). "
             "No editar a mano. */\n" + obj_js)
 
 
