@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Cria o zip para extrair em public_html: contém a pasta bible-quiz/.
+"""Cria o zip para extrair em public_html: contém só a pasta preguntas-biblicas/ no topo.
 Usa '/' nos nomes (o Compress-Archive do PowerShell 5.1 grava '\\', que dá problema no Linux do servidor).
-Uso: python3 scripts/fazer_zip.py [destino.zip]   (padrão: bible-quiz-site-AAAA-MM-DD.zip na raiz do repositório, fora do git)"""
+Uso: python3 scripts/fazer_zip.py [destino.zip]   (padrão: _docs/preguntas-biblicas-site-AAAA-MM-DD.zip, fora do git)"""
 import datetime
 import os
 import sys
@@ -9,9 +9,10 @@ import zipfile
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(RAIZ, "site")
-PASTA = "bible-quiz"
+PASTA = "preguntas-biblicas"
 hoje = datetime.date.today().isoformat()
-destino = sys.argv[1] if len(sys.argv) > 1 else os.path.join(RAIZ, f"bible-quiz-site-{hoje}.zip")
+os.makedirs(os.path.join(RAIZ, "_docs"), exist_ok=True)
+destino = sys.argv[1] if len(sys.argv) > 1 else os.path.join(RAIZ, "_docs", f"{PASTA}-site-{hoje}.zip")
 
 n = 0
 with zipfile.ZipFile(destino, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:

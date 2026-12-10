@@ -1,14 +1,17 @@
 #!/usr/bin/env python3
-"""Gera o site estático Bible Quiz (versão em inglês do quiz-biblico) em site/bible-quiz/.
+"""Gera o site estático Preguntas Bíblicas (versão em espanhol do quiz-biblico) em site/preguntas-biblicas/.
 
+Mesmo desenho, telas, cores, JS e comportamento do bible-quiz, com texto em espanhol neutro ("usted").
 Fontes:
   fontes/pt-br/livros/NN-XXX.json                    as 1.338 perguntas pt-BR (id e versículo: ordem e referência)
-  dados/perguntas-en/NN-XXX.json                     tradução: question, options, correct, lesson (+ ref, note)
-  fontes/web/engwebp_vpl.txt                         texto bíblico WEB baixado (versículos copiados como estão)
-  fontes/pt-br/livros.js                             pastas do site em português (hreflang)
+  dados/preguntas-es/NN-XXX.json                     tradução: question, options, correct, lesson (+ ref, note)
+  fontes/rv1909/spaRV1909_vpl.txt                    texto bíblico Reina-Valera 1909 (versículos copiados como estão)
+  fontes/pt-br/livros.js                             pastas do site em português (hreflang pt-BR)
+  fontes/en/livros.js                                pastas do site em inglês, bible-quiz (hreflang en)
   (fontes/LEIA-ME.md diz de onde veio cada arquivo de fontes/)
   assets/                                            css, js e ícones
-A resposta certa nunca vai para o HTML; no arquivo de dados ela vai codificada (campo "c").
+Sem seção de download de apps (apps só em janeiro, dono). A resposta certa nunca vai para o HTML;
+no arquivo de dados ela vai codificada (campo "c").
 
 Uso (WSL):  python3 scripts/gerar_site.py
 """
@@ -20,33 +23,33 @@ import re
 import shutil
 import sys
 
-from livros_en import LIVROS, slug
-from web import POR_CODIGO, RAIZ, ler_web, texto_site
+from livros_es import slug
+from rv1909 import POR_CODIGO, RAIZ, ler_rv, texto_site
 
 JSONS = os.path.join(RAIZ, "fontes", "pt-br", "livros")
 PT_LIVROS = os.path.join(RAIZ, "fontes", "pt-br", "livros.js")
-EN = os.path.join(RAIZ, "dados", "perguntas-en")
+EN_LIVROS = os.path.join(RAIZ, "fontes", "en", "livros.js")
+ES = os.path.join(RAIZ, "dados", "preguntas-es")
 ASSETS = os.path.join(RAIZ, "assets")
-SAIDA = os.path.join(RAIZ, "site", "bible-quiz")
+PASTA = "preguntas-biblicas"
+SAIDA = os.path.join(RAIZ, "site", PASTA)
 
-BASE = "https://www.biblialivre.app.br/bible-quiz/"
+BASE = "https://www.biblialivre.app.br/preguntas-biblicas/"
+RAIZ_WEB = "/preguntas-biblicas/"  # usado só na página 404 (aberta em qualquer pasta)
 PT = "https://www.biblialivre.app.br/quiz-biblico/"
+EN = "https://www.biblialivre.app.br/bible-quiz/"
 GITHUB = "https://github.com/RomuloCSR"
+ISSUES = "https://github.com/RomuloCSR/preguntas-biblicas/issues"
 PAYPAL = "rocosari@gmail.com"
-WEB_INFO = "WEB, a public domain Bible in modern English"
-# Botões de download dos apps, mesma forma do quiz-biblico (dono, 07/12/2026)
-BAIXAR = [
-    ("Android", ".apk file", "https://github.com/RomuloCSR/bible-quiz-android-app-apk/releases/latest/download/BibleQuiz.apk"),
-    ("Windows", ".zip file", "https://github.com/RomuloCSR/bible-quiz-windows-app/releases/latest/download/BibleQuiz-Windows.zip"),
-    ("Linux", ".tar.gz file", "https://github.com/RomuloCSR/bible-quiz-linux-app/releases/latest/download/BibleQuiz-Linux.tar.gz"),
-]
+RV_INFO = "Reina-Valera 1909, una Biblia en español de dominio público"
 RE_REF = re.compile(r"^(.+) (\d+:[\d\-]+)$")
 E = html.escape
-V = "20261203"
+V = "20261210"
 
 
 def milhar(n):
-    return f"{n:,}"
+    """Espanhol: números de 4 dígitos sem separador (1338); acima disso, ponto (12.345)."""
+    return str(n) if n < 10000 else f"{n:,}".replace(",", ".")
 
 
 def plural(n, um, varios):
@@ -58,13 +61,21 @@ def codigo_certo(qid, indice):
     return (indice + sum(ord(c) for c in qid) % 3) % 3
 
 
-def ler_pt_slugs():
-    txt = open(PT_LIVROS, encoding="utf-8").read()
+def ler_slugs(caminho):
+    txt = open(caminho, encoding="utf-8").read()
     meta = json.loads(re.search(r"QUIZ\.livros = (\[.*\]);", txt).group(1))
     return {m["n"]: m["s"] for m in meta}
 
 
-def ler_livros(web):
+def pt_url_livro(s):
+    return f"{PT}{s}/quiz-de-{s}.html"
+
+
+def en_url_livro(s):
+    return f"{EN}{s}/{s}-quiz.html"
+
+
+def ler_livros(rv):
     arquivos = sorted(glob.glob(os.path.join(JSONS, "[0-9][0-9]-*.json")))
     if len(arquivos) != 66:
         sys.exit(f"esperava 66 arquivos em {JSONS}, achei {len(arquivos)}")
@@ -75,11 +86,11 @@ def ler_livros(web):
         if n != int(base[:2]):
             sys.exit("ordem dos livros: " + base)
         fonte = json.load(open(caminho, encoding="utf-8"))
-        en = json.load(open(os.path.join(EN, base), encoding="utf-8"))
-        if [q["id"] for q in en] != [q["id"] for q in fonte]:
+        es = json.load(open(os.path.join(ES, base), encoding="utf-8"))
+        if [q["id"] for q in es] != [q["id"] for q in fonte]:
             sys.exit(f"{base}: ids da tradução diferentes da fonte")
         lista, caps = [], set()
-        for qf, q in zip(fonte, en):
+        for qf, q in zip(fonte, es):
             if q["id"] in ids:
                 sys.exit("id repetido: " + q["id"])
             ids.add(q["id"])
@@ -90,18 +101,18 @@ def ler_livros(web):
             if not ref.startswith(refnome + " "):
                 sys.exit(f"ref de outro livro: {q['id']} {ref}")
             cv = ref[len(refnome) + 1:]
-            texto = texto_site(web, vpl, cv)
-            if texto is None:
-                sys.exit(f"ref sem texto WEB: {q['id']} {ref}")
+            texto = texto_site(rv, vpl, cv)
+            if not texto:  # a Pista nunca pode ficar vazia (dono, 09/12)
+                sys.exit(f"ref sem texto RV1909: {q['id']} {ref}")
             caps.add(int(cv.split(":")[0]))
             if q.get("ref") and cv != pt_cv:
-                ajustes.append((q["id"], f"numeração: ARC {qf['versiculo']} = WEB {ref}"))
+                ajustes.append((q["id"], f"numeração: ARC {qf['versiculo']} = RV1909 {ref}"))
             if q.get("note"):
                 ajustes.append((q["id"], q["note"]))
             lista.append({
                 "id": q["id"], "p": q["question"], "o": q["options"],
                 "c": codigo_certo(q["id"], "ABC".index(q["correct"])),
-                "d": f"Hint: read {ref}", "v": ref, "t": texto, "a": q["lesson"],
+                "d": f"Pista: lea {ref}", "v": ref, "t": texto, "a": q["lesson"],
             })
         livros.append({"n": n, "nome": nome, "s": slug(nome), "t": "AT" if n <= 39 else "NT",
                        "q": len(lista), "perguntas": lista, "caps": sorted(caps)})
@@ -109,31 +120,31 @@ def ler_livros(web):
 
 
 def pag_livro(l):
-    return f"{l['s']}-quiz.html"
+    return f"preguntas-de-{l['s']}.html"
 
 
 # ---------------------------------------------------------------- partes comuns
 
-def cabeca(titulo, desc, url, pre, alternos=None, tipo="website"):
-    """alternos: endereço da página equivalente no quiz-biblico (pt-BR), para o hreflang."""
+def cabeca(titulo, desc, url, pre, alternos=None, tipo="website", indexar=True):
+    """alternos: (url pt-BR, url en) da página equivalente no quiz-biblico e no bible-quiz, para o hreflang."""
     if len(titulo) > 50 or len(desc) > 70:
         sys.exit(f"título/descrição longos: {titulo!r} {desc!r}")
     alt = ""
     if alternos:
-        alt = (f'<link rel="alternate" hreflang="en-US" href="{url}">\n'
-               f'<link rel="alternate" hreflang="pt-BR" href="{alternos}">\n'
-               f'<link rel="alternate" hreflang="x-default" href="{url}">\n')
+        alt = (f'<link rel="alternate" hreflang="es" href="{url}">\n'
+               f'<link rel="alternate" hreflang="pt-BR" href="{alternos[0]}">\n'
+               f'<link rel="alternate" hreflang="en" href="{alternos[1]}">\n')
+    canon = f'<link rel="canonical" href="{url}">\n' if indexar else '<meta name="robots" content="noindex">\n'
     return (
-        '<!DOCTYPE html>\n<html lang="en-US" data-cor="padrao" data-modo="claro">\n<head>\n'
+        '<!DOCTYPE html>\n<html lang="es" data-cor="padrao" data-modo="claro">\n<head>\n'
         '<meta charset="utf-8">\n'
         '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
         f"<title>{E(titulo)}</title>\n"
         f'<meta name="description" content="{E(desc)}">\n'
-        f'<link rel="canonical" href="{url}">\n'
-        + alt +
+        + canon + alt +
         f'<meta property="og:type" content="{tipo}">\n'
-        '<meta property="og:locale" content="en_US">\n'
-        '<meta property="og:site_name" content="Bible Quiz">\n'
+        '<meta property="og:locale" content="es_LA">\n'
+        '<meta property="og:site_name" content="Preguntas Bíblicas">\n'
         f'<meta property="og:title" content="{E(titulo)}">\n'
         f'<meta property="og:description" content="{E(desc)}">\n'
         f'<meta property="og:url" content="{url}">\n'
@@ -154,19 +165,19 @@ CASA = ('<svg class="simbolo" viewBox="0 0 24 24" aria-hidden="true"><path fill=
 def topo(pre, pt_url):
     """Barra de data e hora, banner roxo (leva à mesma página em português) e o cabeçalho do quiz."""
     return (
-        '<a class="pular" href="#conteudo">Skip to content</a>\n'
+        '<a class="pular" href="#conteudo">Saltar al contenido</a>\n'
         '<div id="data-hora" class="data-hora" aria-live="off"></div>\n'
-        f'<a class="banner-arc" href="{pt_url}" hreflang="pt-BR" lang="pt-BR">Em português: '
-        "<strong>Quiz Bíblico</strong>, as mesmas perguntas dos 66 livros. Jogar &rarr;</a>\n"
+        f'<a class="banner-arc" href="{pt_url}" hreflang="pt-BR">En portugués: '
+        "<strong>Quiz Bíblico</strong>, las mismas preguntas de los 66 libros. Jugar &rarr;</a>\n"
         '<header class="topo">\n'
-        f'<a class="botao icone" id="btnInicio" href="{pre}index.html" aria-label="Home" title="Home">{CASA}</a>\n'
-        '<div class="info">\n<p class="marca">Bible Quiz</p>\n'
-        '<p class="edicao"><span class="junto">Bible text: WEB</span> · <span class="junto">Public domain</span></p>\n'
-        '<p class="onde" id="onde">Wisdom and Knowledge</p>\n</div>\n'
-        '<button type="button" class="icone js-so" id="btnCor" title="Color: Default, Blue, Wine or Green" '
-        'aria-label="Change the color"><span class="amostra" aria-hidden="true"></span></button>\n'
-        '<button type="button" class="icone js-so" id="btnTema" aria-label="Dark mode" title="Light or dark mode"></button>\n'
-        f'<a class="botao icone sobre" id="btnSobre" href="{pre}about.html" aria-label="About" title="About">?</a>\n'
+        f'<a class="botao icone" id="btnInicio" href="{pre}index.html" aria-label="Inicio" title="Inicio">{CASA}</a>\n'
+        '<div class="info">\n<p class="marca">Preguntas Bíblicas</p>\n'
+        '<p class="edicao"><span class="junto">Texto bíblico: Reina-Valera 1909</span> · <span class="junto">Dominio público</span></p>\n'
+        '<p class="onde" id="onde">Sabiduría y Conocimiento</p>\n</div>\n'
+        '<button type="button" class="icone js-so" id="btnCor" title="Color: Predeterminado, Azul, Vino o Verde" '
+        'aria-label="Cambiar el color"><span class="amostra" aria-hidden="true"></span></button>\n'
+        '<button type="button" class="icone js-so" id="btnTema" aria-label="Modo oscuro" title="Modo claro u oscuro"></button>\n'
+        f'<a class="botao icone sobre" id="btnSobre" href="{pre}acerca-de.html" aria-label="Acerca de" title="Acerca de">?</a>\n'
         "</header>\n"
     )
 
@@ -177,47 +188,32 @@ def rodape(pre, scripts):
         '<div id="aviso-copiado" class="aviso-flutuante" role="status" aria-live="polite" hidden></div>\n'
         '<footer class="rodape-site">\n'
         f'<p><a class="botao" href="{GITHUB}" target="_blank" rel="noopener noreferrer">'
-        'See all projects on GitHub (open source, so you can check) <span aria-hidden="true">↗</span></a></p>\n'
-        '<p class="rodape-aberto">Open project: github.com/RomuloCSR</p>\n'
-        f'<p class="rodape-aberto">Voluntary donations to the ministry via PayPal: {PAYPAL}</p>\n'
-        f'<p><a class="botao contorno" href="{pre}privacy-policy.html">Privacy Policy</a></p>\n'
+        'Vea todos los proyectos en GitHub (código abierto, para que usted lo compruebe) <span aria-hidden="true">↗</span></a></p>\n'
+        '<p class="rodape-aberto">Proyecto abierto: github.com/RomuloCSR</p>\n'
+        f'<p class="rodape-aberto">Donativos voluntarios al ministerio por PayPal: {PAYPAL}</p>\n'
+        f'<p><a class="botao contorno" href="{pre}politica-de-privacidad.html">Política de privacidad</a></p>\n'
         "</footer>\n"
         f"{js}</body>\n</html>\n"
     )
 
 
-def baixar(idt):
-    botoes = "".join(
-        f'<li><a class="botao" href="{u}" rel="noopener">{n}<small>{E(sub)}</small></a></li>\n'
-        for n, sub, u in BAIXAR
-    )
-    return (
-        f'<section class="bloco" aria-labelledby="{idt}">\n'
-        f'<h2 id="{idt}">Download Bible Quiz for free</h2>\n'
-        "<p>The apps have the same questions, work without internet and have no ads.</p>\n"
-        f'<ul class="baixar-apps">\n{botoes}</ul>\n'
-        '<p class="nota-pequena">Android: download the .apk file and tap it to install.</p>\n'
-        "</section>\n"
-    )
-
-
-SEM_JS = ('<noscript><p class="aviso sem-js">To play, turn on JavaScript in your browser. '
-          "The list of books is below.</p></noscript>\n")
+SEM_JS = ('<noscript><p class="aviso sem-js">Para jugar, active JavaScript en su navegador. '
+          "La lista de libros está abajo.</p></noscript>\n")
 
 TELA_QUIZ = """<section id="telaQuiz" class="tela" hidden aria-labelledby="pergunta">
 <div class="indicador">
-<span id="indicador" class="chip">General · 1 of 1</span>
-<span id="placar" class="chip placar">Correct: 0 of 0</span>
+<span id="indicador" class="chip">General · 1 de 1</span>
+<span id="placar" class="chip placar">Aciertos: 0 de 0</span>
 </div>
 <p id="aviso" class="aviso" hidden></p>
 <p id="livroDaPergunta" class="livro-da-pergunta" hidden></p>
-<h1 id="pergunta" class="pergunta" tabindex="-1">Question</h1>
-<div class="opcoes" id="opcoes" role="group" aria-label="Answers"></div>
-<button type="button" class="botao contorno dica" id="btnDica" aria-expanded="false" aria-controls="caixaDica">&#128161; <span id="textoDica">Hint</span></button>
+<h1 id="pergunta" class="pergunta" tabindex="-1">Pregunta</h1>
+<div class="opcoes" id="opcoes" role="group" aria-label="Respuestas"></div>
+<button type="button" class="botao contorno dica" id="btnDica" aria-expanded="false" aria-controls="caixaDica">&#128161; <span id="textoDica">Pista</span></button>
 <div id="caixaDica" class="caixa versiculo" hidden>
 <p class="ref" id="dicaRef"></p>
 <p class="verso" id="dicaTexto"></p>
-<p class="nota">The hint is not the answer and costs no points.</p>
+<p class="nota">La pista no es la respuesta y no quita puntos.</p>
 </div>
 <div id="resultado" class="resultado" hidden>
 <p id="veredito" class="veredito" role="status" tabindex="-1"></p>
@@ -226,36 +222,36 @@ TELA_QUIZ = """<section id="telaQuiz" class="tela" hidden aria-labelledby="pergu
 <p class="verso" id="respTexto"></p>
 </div>
 <div class="caixa aprendizado">
-<p class="ref">Lesson</p>
+<p class="ref">Aprendizaje</p>
 <p id="respAprendizado"></p>
 </div>
 </div>
 </section>
 <section id="telaFim" class="tela fim" hidden aria-labelledby="fimTitulo">
-<h1 id="fimTitulo" class="titulo-grande" tabindex="-1">Result</h1>
+<h1 id="fimTitulo" class="titulo-grande" tabindex="-1">Resultado</h1>
 <p class="fim-modo" id="fimModo"></p>
-<p class="fim-numero"><span id="fimAcertos">0</span><span class="fim-de"> of <span id="fimTotal">0</span></span></p>
+<p class="fim-numero"><span id="fimAcertos">0</span><span class="fim-de"> de <span id="fimTotal">0</span></span></p>
 <p class="fim-frase" id="fimFrase"></p>
 <p class="fim-msg" id="fimMsg"></p>
 <div class="desafio">
-<p id="fimDesafio">Next challenge</p>
-<button type="button" class="botao grande" id="btnDesafio">Accept the challenge &#8250;</button>
+<p id="fimDesafio">Próximo desafío</p>
+<button type="button" class="botao grande" id="btnDesafio">Acepte el desafío &#8250;</button>
 </div>
 <div class="fim-acoes">
-<button type="button" class="botao grande contorno" id="btnDeNovo">Play again &#8635;</button>
-<a class="botao grande contorno" id="btnOutro" href="#inicio">Back to home</a>
+<button type="button" class="botao grande contorno" id="btnDeNovo">Jugar de nuevo &#8635;</button>
+<a class="botao grande contorno" id="btnOutro" href="#inicio">Volver al inicio</a>
 </div>
 </section>
 """
 
 BASE_FIXA = """<div class="base-fixa">
 <div class="barra-proxima" id="barraProxima" hidden>
-<button type="button" class="botao grande" id="btnProxima">Next question &#8250;</button>
+<button type="button" class="botao grande" id="btnProxima">Siguiente pregunta &#8250;</button>
 </div>
 </div>
 """
 
-INDICAR = '<button type="button" class="botao contorno indicar js-indicar js-so">&#128228; Share</button>\n'
+INDICAR = '<button type="button" class="botao contorno indicar js-indicar js-so">&#128228; Compartir</button>\n'
 
 
 # ---------------------------------------------------------------- páginas
@@ -268,81 +264,80 @@ def pagina_inicio(livros, total):
     def lista(t):
         return "".join(
             f'<a class="livro" href="{l["s"]}/{pag_livro(l)}#quiz"><span class="livro-nome">{E(l["nome"])}</span>'
-            f'<span class="livro-qtd">{plural(l["q"], "question", "questions")}</span>'
+            f'<span class="livro-qtd">{plural(l["q"], "pregunta", "preguntas")}</span>'
             f'<span class="livro-feito" data-num="{l["n"]}" hidden></span></a>\n'
             for l in livros if l["t"] == t
         )
-    desc = f"Free Bible Quiz: {milhar(total)} questions from all 66 books, with hints and verses."
+    desc = f"Preguntas Bíblicas gratis: {milhar(total)} preguntas de los 66 libros, con pista."
     if len(desc) > 70:
-        desc = f"Bible Quiz: {milhar(total)} questions from the 66 books, with hint and verse."
+        desc = f"{milhar(total)} preguntas bíblicas de los 66 libros, con pista y versículo."
     return (
-        cabeca("Bible Quiz | Wisdom and Knowledge", desc, BASE, pre, PT)
+        cabeca("Preguntas Bíblicas | Sabiduría y Conocimiento", desc, BASE, pre, (PT, EN))
         + "<body>\n" + topo(pre, PT)
         + '<main id="conteudo" tabindex="-1">\n'
         + '<section id="telaInicio" class="tela" aria-labelledby="tituloInicio">\n'
-        + '<h1 id="tituloInicio" class="titulo-grande">Bible Quiz</h1>\n'
-        + '<p class="explica">Answer random questions. Each has three choices, and one is correct. If you are unsure, tap the hint and read the verse.</p>\n'
+        + '<h1 id="tituloInicio" class="titulo-grande">Preguntas Bíblicas</h1>\n'
+        + '<p class="explica">Responda preguntas al azar. Cada una tiene tres opciones, y una es correcta. Si tiene dudas, toque la pista y lea el versículo.</p>\n'
         + SEM_JS
         + '<div class="modos">\n'
-        + f'<a class="modo" href="#quiz/geral"><span class="modo-nome">General</span><span class="modo-sub">Whole Bible · {plural(total, "question", "questions")}</span></a>\n'
-        + f'<a class="modo" href="#quiz/at"><span class="modo-nome">Old Testament</span><span class="modo-sub">Genesis to Malachi · {plural(n_at, "question", "questions")}</span></a>\n'
-        + f'<a class="modo" href="#quiz/nt"><span class="modo-nome">New Testament</span><span class="modo-sub">Matthew to Revelation · {plural(n_nt, "question", "questions")}</span></a>\n'
-        + '<a class="modo contorno" href="#livros"><span class="modo-nome">By book</span><span class="modo-sub">Choose one of the 66 books</span></a>\n'
+        + f'<a class="modo" href="#quiz/geral"><span class="modo-nome">General</span><span class="modo-sub">Toda la Biblia · {plural(total, "pregunta", "preguntas")}</span></a>\n'
+        + f'<a class="modo" href="#quiz/at"><span class="modo-nome">Antiguo Testamento</span><span class="modo-sub">Génesis a Malaquías · {plural(n_at, "pregunta", "preguntas")}</span></a>\n'
+        + f'<a class="modo" href="#quiz/nt"><span class="modo-nome">Nuevo Testamento</span><span class="modo-sub">Mateo a Apocalipsis · {plural(n_nt, "pregunta", "preguntas")}</span></a>\n'
+        + '<a class="modo contorno" href="#livros"><span class="modo-nome">Por libro</span><span class="modo-sub">Elija uno de los 66 libros</span></a>\n'
         + "</div>\n" + INDICAR
         + '<section class="bloco" aria-labelledby="t-passatempo">\n'
-        + '<h2 id="t-passatempo">Bible Quiz: Wisdom and Knowledge</h2>\n'
-        + f"<p>The {milhar(total)} questions from the Bible’s 66 books help you grow in knowledge and encourage Bible reading. "
-        + f"The verses come from the {WEB_INFO}.</p>\n"
-        + "<p>Each question has 3 answers and one is right. After you answer, you see the verse and a lesson. "
-        + "Your progress is saved only on this device.</p>\n"
-        + "<p>Free, with no ads and no sign-up.</p>\n"
+        + '<h2 id="t-passatempo">Preguntas Bíblicas: Sabiduría y Conocimiento</h2>\n'
+        + f"<p>Las {milhar(total)} preguntas de los 66 libros de la Biblia ayudan a crecer en conocimiento y animan a leer la Biblia. "
+        + f"Los versículos son de la {RV_INFO}.</p>\n"
+        + "<p>Cada pregunta tiene 3 respuestas y una es correcta. Después de responder, usted ve el versículo y un aprendizaje. "
+        + "Su progreso se guarda solo en este dispositivo.</p>\n"
+        + "<p>Gratis, sin anuncios y sin registro.</p>\n"
         + "</section>\n"
-        + baixar("t-baixar")
         + "</section>\n"
         + '<section id="telaLivros" class="tela" aria-labelledby="tituloLivros">\n'
-        + '<h2 id="tituloLivros" class="titulo-grande">By book</h2>\n'
-        + '<p class="explica">Tap a book to start.</p>\n'
-        + f'<h2 class="secao">Old Testament <span class="secao-qtd">39 books</span></h2>\n<div class="livros">\n{lista("AT")}</div>\n'
-        + f'<h2 class="secao">New Testament <span class="secao-qtd">27 books</span></h2>\n<div class="livros">\n{lista("NT")}</div>\n'
+        + '<h2 id="tituloLivros" class="titulo-grande">Por libro</h2>\n'
+        + '<p class="explica">Toque un libro para comenzar.</p>\n'
+        + f'<h2 class="secao">Antiguo Testamento <span class="secao-qtd">39 libros</span></h2>\n<div class="livros">\n{lista("AT")}</div>\n'
+        + f'<h2 class="secao">Nuevo Testamento <span class="secao-qtd">27 libros</span></h2>\n<div class="livros">\n{lista("NT")}</div>\n'
         + "</section>\n"
         + TELA_QUIZ + "</main>\n" + BASE_FIXA
         + rodape(pre, ["dados/livros.js", "dados/todas.js", "js/sorteio.js", "js/quiz.js"])
     )
 
 
-def pagina_livro(l, pt_slug):
+def pagina_livro(l, pt_slug, en_slug):
     pre = "../"
     nome, n = l["nome"], l["q"]
     url = f"{BASE}{l['s']}/{pag_livro(l)}"
-    pt_url = f"{PT}{pt_slug}/quiz-de-{pt_slug}.html"
-    titulo = f"{nome} Quiz | Bible Quiz with Hints"
+    pt_url = pt_url_livro(pt_slug)
+    titulo = f"Preguntas de {nome} | Preguntas Bíblicas"
     if len(titulo) > 50:
-        titulo = f"{nome} Quiz | Bible Quiz"
-    pn = plural(n, "question", "questions")
-    desc = f"{nome} Bible quiz: {pn} with a hint and the verse to read."
+        titulo = f"Preguntas de {nome} | Biblia"
+    pn = plural(n, "pregunta", "preguntas")
+    desc = f"{nome}: {pn} bíblicas con pista y el versículo para leer."
     if len(desc) > 70:
-        desc = f"{nome} Bible quiz: {pn} with a hint and the verse."
+        desc = f"{nome}: {pn} bíblicas con pista y el versículo."
     if len(desc) > 70:
-        desc = f"{nome} quiz: {pn} with a hint and the verse."
+        desc = f"{nome}: {pn} con pista y el versículo."
     caps = ", ".join(str(c) for c in l["caps"])
     um_cap = len(l["caps"]) == 1
     return (
-        cabeca(titulo, desc, url, pre, pt_url)
+        cabeca(titulo, desc, url, pre, (pt_url, en_url_livro(en_slug)))
         + f'<body data-livro="{l["n"]}">\n' + topo(pre, pt_url)
         + '<main id="conteudo" tabindex="-1">\n'
         + '<section id="telaInicio" class="tela" aria-labelledby="tituloInicio">\n'
-        + f'<h1 id="tituloInicio" class="titulo-grande">{E(nome)} Quiz</h1>\n'
-        + f'<p class="explica">{pn} from the book of {E(nome)}. Each question has 3 answers and one is right. '
-        + "If in doubt, tap the hint and read the verse.</p>\n"
+        + f'<h1 id="tituloInicio" class="titulo-grande">Preguntas de {E(nome)}</h1>\n'
+        + f'<p class="explica">{pn} del libro de {E(nome)}. Cada pregunta tiene 3 respuestas y una es correcta. '
+        + "Si tiene dudas, toque la pista y lea el versículo.</p>\n"
         + SEM_JS
-        + f'<a class="botao grande js-so" href="#quiz">Start the {E(nome)} quiz &#8250;</a>\n'
+        + f'<a class="botao grande js-so" href="#quiz">Comenzar las preguntas de {E(nome)} &#8250;</a>\n'
         + INDICAR
         + '<section class="bloco" aria-labelledby="t-ler">\n'
-        + f'<h2 id="t-ler">Read {E(nome)} in your Bible</h2>\n'
-        + f"<p>The answers are in the Bible text itself. The verses shown come from the {WEB_INFO}. "
-        + (f"The questions come from {E(nome)} chapter {caps}.</p>\n" if um_cap
-           else f"The questions come from these chapters of {E(nome)}: {caps}.</p>\n")
-        + f'<div class="botoes"><a class="botao contorno" href="{pre}index.html#livros">Choose another book</a></div>\n'
+        + f'<h2 id="t-ler">Lea {E(nome)} en su Biblia</h2>\n'
+        + f"<p>Las respuestas están en el propio texto de la Biblia. Los versículos mostrados son de la {RV_INFO}. "
+        + (f"Las preguntas son del capítulo {caps} de {E(nome)}.</p>\n" if um_cap
+           else f"Las preguntas son de estos capítulos de {E(nome)}: {caps}.</p>\n")
+        + f'<div class="botoes"><a class="botao contorno" href="{pre}index.html#livros">Elegir otro libro</a></div>\n'
         + "</section>\n"
         + "</section>\n"
         + TELA_QUIZ + "</main>\n" + BASE_FIXA
@@ -353,24 +348,27 @@ def pagina_livro(l, pt_slug):
 def pagina_sobre(total):
     pre = ""
     return (
-        cabeca("About | Bible Quiz", "About the Bible Quiz: an open project, free, with no ads.", BASE + "about.html", pre, PT + "sobre.html")
+        cabeca("Acerca de | Preguntas Bíblicas", "Acerca de Preguntas Bíblicas: proyecto abierto, gratis y sin anuncios.",
+               BASE + "acerca-de.html", pre, (PT + "sobre.html", EN + "about.html"))
         + "<body>\n" + topo(pre, PT + "sobre.html")
         + '<main id="conteudo" tabindex="-1">\n<section class="tela sobre-pagina" aria-labelledby="tituloSobre">\n'
-        + '<h1 id="tituloSobre">About the Project</h1>\n'
-        + "<p><strong>Bible Quiz</strong><br>Wisdom and Knowledge</p>\n"
-        + f'<p class="edicao-sobre">Bible text: {WEB_INFO}. The verses are shown exactly as they are in that text.</p>\n'
+        + '<h1 id="tituloSobre">Acerca del proyecto</h1>\n'
+        + "<p><strong>Preguntas Bíblicas</strong><br>Sabiduría y Conocimiento</p>\n"
+        + f'<p class="edicao-sobre">Texto bíblico: {RV_INFO}. Los versículos se muestran tal como están en ese texto.</p>\n'
         + "<ul>\n"
-        + f"<li>{milhar(total)} questions from the 66 books, with a hint and the verse.</li>\n"
-        + "<li>Play here on the site, for free.</li>\n"
-        + "<li>No ads, no sign-up and no tracking.</li>\n"
-        + "<li>To grow in knowledge and to encourage reading the Bible.</li>\n"
+        + f"<li>{milhar(total)} preguntas de los 66 libros, con pista y el versículo.</li>\n"
+        + "<li>Juegue aquí en el sitio, gratis.</li>\n"
+        + "<li>Sin anuncios, sin registro y sin rastreo.</li>\n"
+        + "<li>Para crecer en conocimiento y animar a leer la Biblia.</li>\n"
         + "</ul>\n"
-        + "<p>Open project and contributions:<br>github.com/RomuloCSR</p>\n"
-        + f"<p>Voluntary donations to the ministry via PayPal: {PAYPAL}</p>\n"
+        + "<p>Proyecto abierto y contribuciones:<br>github.com/RomuloCSR</p>\n"
+        + f"<p>Donativos voluntarios al ministerio por PayPal: {PAYPAL}</p>\n"
+        + '<h2 id="t-error">¿Encontró un error?</h2>\n'
+        + "<p>Avísenos solo por GitHub, en la pestaña Issues. Escriba el libro, la pregunta y lo que está mal.</p>\n"
         + '<div class="botoes">\n' + INDICAR.replace("indicar js-indicar", "js-indicar").replace("botao contorno", "botao")
-        + f'<a class="botao" href="{GITHUB}" target="_blank" rel="noopener noreferrer">Open GitHub</a>\n'
-        + '<a class="botao contorno" href="index.html">Back to home</a>\n</div>\n'
-        + baixar("t-baixar")
+        + f'<a class="botao" href="{GITHUB}" target="_blank" rel="noopener noreferrer">Abrir GitHub</a>\n'
+        + f'<a class="botao contorno" href="{ISSUES}" target="_blank" rel="noopener noreferrer">Informar un error (GitHub Issues)</a>\n'
+        + '<a class="botao contorno" href="index.html">Volver al inicio</a>\n</div>\n'
         + "</section>\n</main>\n"
         + rodape(pre, ["dados/livros.js", "js/quiz.js"])
     )
@@ -379,34 +377,52 @@ def pagina_sobre(total):
 def pagina_politica():
     pre = ""
     return (
-        cabeca("Privacy Policy | Bible Quiz", "Bible Quiz privacy: no ads, no third-party cookies, no data collected.",
-               BASE + "privacy-policy.html", pre)
+        cabeca("Política de privacidad | Preguntas Bíblicas",
+               "Privacidad: sin anuncios, sin cookies de terceros, sin recoger datos.",
+               BASE + "politica-de-privacidad.html", pre)
         + "<body>\n" + topo(pre, PT)
         + '<main id="conteudo" tabindex="-1">\n<section class="tela sobre-pagina" aria-labelledby="tituloPolitica">\n'
-        + '<h1 id="tituloPolitica">Privacy Policy</h1>\n'
-        + "<p>Last updated: December 3, 2026</p>\n"
-        + '<h2>Summary</h2>\n'
-        + "<p>This site (www.biblialivre.app.br/bible-quiz/) has no sign-up, no login and no forms, and it does not ask for your email. "
-        + "It shows no ads and loads nothing from other companies: no third-party cookies, no tracking, no analytics.</p>\n"
-        + "<h2>What stays on your device</h2>\n"
-        + "<p>Your quiz progress, your best score per book, your color and the light or dark mode are saved only in your own "
-        + "browser (localStorage). They contain no personal data and are not sent to us. To erase them, clear this site's data "
-        + "in your browser.</p>\n"
-        + "<h2>Server logs</h2>\n"
-        + "<p>Like any website, the hosting server may keep standard technical records of each visit (such as IP address, "
-        + "date and time, and browser type) for security and operation. We do not use them to identify or track you, "
-        + "and we do not sell or share them.</p>\n"
-        + "<h2>Donations</h2>\n"
-        + f"<p>Donations are voluntary and made through PayPal ({PAYPAL}), on PayPal's own site and under PayPal's own privacy policy. "
-        + "This site does not handle any payment data.</p>\n"
-        + "<h2>Links to other sites</h2>\n"
-        + "<p>Buttons to GitHub and to the Portuguese version open other pages, which have their own policies.</p>\n"
-        + "<h2>Your rights</h2>\n"
-        + "<p>Under Brazil's General Data Protection Law (LGPD, Law 13,709/2018) and similar laws, you may ask for confirmation, "
-        + "access, correction or deletion of personal data. Since we do not collect personal data on this site, there is usually "
-        + "nothing to deliver, but you can always write to us.</p>\n"
-        + f"<p>Contact: {PAYPAL}</p>\n"
-        + '<div class="botoes"><a class="botao contorno" href="index.html">Back to home</a></div>\n'
+        + '<h1 id="tituloPolitica">Política de privacidad</h1>\n'
+        + "<p>Última actualización: 10 de diciembre de 2026</p>\n"
+        + '<h2>Resumen</h2>\n'
+        + "<p>Este sitio (www.biblialivre.app.br/preguntas-biblicas/) no tiene registro, ni inicio de sesión, ni formularios, y no pide su correo. "
+        + "No muestra anuncios y no carga nada de otras empresas: sin cookies de terceros, sin rastreo, sin analítica.</p>\n"
+        + "<h2>Lo que queda en su dispositivo</h2>\n"
+        + "<p>Su progreso en las preguntas, su mejor resultado por libro, su color y el modo claro u oscuro se guardan solo en su propio "
+        + "navegador (localStorage). No contienen datos personales y no se nos envían. Para borrarlos, borre los datos de este sitio "
+        + "en su navegador.</p>\n"
+        + "<h2>Registros del servidor</h2>\n"
+        + "<p>Como cualquier sitio web, el servidor de alojamiento puede guardar registros técnicos comunes de cada visita (como la dirección IP, "
+        + "la fecha y la hora, y el tipo de navegador) para la seguridad y el funcionamiento. No los usamos para identificarle ni rastrearle, "
+        + "y no los vendemos ni compartimos.</p>\n"
+        + "<h2>Donativos</h2>\n"
+        + f"<p>Los donativos son voluntarios y se hacen por PayPal ({PAYPAL}), en el propio sitio de PayPal y bajo la política de privacidad de PayPal. "
+        + "Este sitio no maneja ningún dato de pago.</p>\n"
+        + "<h2>Enlaces a otros sitios</h2>\n"
+        + "<p>Los botones a GitHub y a la versión en portugués abren otras páginas, que tienen sus propias políticas.</p>\n"
+        + "<h2>Sus derechos</h2>\n"
+        + "<p>Según la Ley General de Protección de Datos de Brasil (LGPD, Ley 13.709/2018) y leyes semejantes, usted puede pedir la confirmación, "
+        + "el acceso, la corrección o el borrado de datos personales. Como este sitio no recoge datos personales, normalmente no hay "
+        + "nada que entregar, pero usted siempre puede escribirnos.</p>\n"
+        + f"<p>Contacto: {PAYPAL}</p>\n"
+        + '<div class="botoes"><a class="botao contorno" href="index.html">Volver al inicio</a></div>\n'
+        + "</section>\n</main>\n"
+        + rodape(pre, ["dados/livros.js", "js/quiz.js"])
+    )
+
+
+def pagina_404():
+    """Aberta pelo servidor em qualquer pasta (.htaccess ErrorDocument): links com o caminho completo."""
+    pre = RAIZ_WEB
+    return (
+        cabeca("Página no encontrada | Preguntas Bíblicas", "La página que usted buscó no existe en Preguntas Bíblicas.",
+               BASE + "404.html", pre, indexar=False)
+        + "<body>\n" + topo(pre, PT)
+        + '<main id="conteudo" tabindex="-1">\n<section class="tela sobre-pagina" aria-labelledby="titulo404">\n'
+        + '<h1 id="titulo404">Página no encontrada</h1>\n'
+        + "<p>La página que usted buscó no existe o cambió de lugar.</p>\n"
+        + f'<div class="botoes"><a class="botao" href="{pre}index.html">Ir al inicio</a>\n'
+        + f'<a class="botao contorno" href="{pre}index.html#livros">Elegir un libro</a></div>\n'
         + "</section>\n</main>\n"
         + rodape(pre, ["dados/livros.js", "js/quiz.js"])
     )
@@ -415,7 +431,7 @@ def pagina_politica():
 def pagina_redir(destino, canonico, rotulo):
     """index.html mínimo de pasta: abrir a pasta leva à página certa (sem 403, sem lista). Fora do sitemap."""
     return (
-        '<!DOCTYPE html>\n<html lang="en-US">\n<head>\n<meta charset="utf-8">\n'
+        '<!DOCTYPE html>\n<html lang="es">\n<head>\n<meta charset="utf-8">\n'
         '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
         f"<title>{E(rotulo)}</title>\n"
         '<meta name="robots" content="noindex">\n'
@@ -446,14 +462,14 @@ def ler(caminho):
 
 
 def js_dados(obj_js):
-    return ("/* Generated by scripts/gerar_site.py (questions: dados/perguntas-en; verses: WEB, public domain). "
-            "Do not edit by hand. */\n" + obj_js)
+    return ("/* Generado por scripts/gerar_site.py (preguntas: dados/preguntas-es; versículos: Reina-Valera 1909, dominio público). "
+            "No editar a mano. */\n" + obj_js)
 
 
 def escrever_ajustes(ajustes):
-    linhas = ["# Ajustes nas perguntas em inglês", "",
-              "Perguntas que mudaram para caber no versículo WEB (mesmo fato bíblico) e casos de numeração.",
-              "Gerado por scripts/gerar_site.py a partir do campo \"note\"/\"ref\" de dados/perguntas-en.", "",
+    linhas = ["# Ajustes nas perguntas em espanhol", "",
+              "Perguntas com nota do tradutor (diferença entre ARC-1911 e Reina-Valera 1909) e casos de numeração.",
+              "Gerado por scripts/gerar_site.py a partir do campo \"note\"/\"ref\" de dados/preguntas-es.", "",
               f"Total: {len(ajustes)}", ""]
     linhas += [f"- {i}: {t}" for i, t in ajustes]
     os.makedirs(os.path.join(RAIZ, "_docs"), exist_ok=True)
@@ -462,9 +478,10 @@ def escrever_ajustes(ajustes):
 
 
 def main():
-    web = ler_web()
-    pt_slugs = ler_pt_slugs()
-    livros, ajustes = ler_livros(web)
+    rv = ler_rv()
+    pt_slugs = ler_slugs(PT_LIVROS)
+    en_slugs = ler_slugs(EN_LIVROS)
+    livros, ajustes = ler_livros(rv)
     total = sum(l["q"] for l in livros)
     if os.path.isdir(SAIDA):
         shutil.rmtree(SAIDA)
@@ -489,15 +506,17 @@ def main():
         gravar(f"dados/livro-{l['n']:02d}.js", js_dados(f"QUIZ.p[{l['n']}] = {dump(l['perguntas'])};\n"))
 
     for sub in ("css", "js", "imagens", "dados"):
-        gravar(f"{sub}/index.html", pagina_redir("../index.html", BASE, "Bible Quiz"))
+        gravar(f"{sub}/index.html", pagina_redir("../index.html", BASE, "Preguntas Bíblicas"))
 
-    urls = [BASE, BASE + "about.html", BASE + "privacy-policy.html"]
+    urls = [BASE, BASE + "acerca-de.html", BASE + "politica-de-privacidad.html"]
     gravar("index.html", pagina_inicio(livros, total))
-    gravar("about.html", pagina_sobre(total))
-    gravar("privacy-policy.html", pagina_politica())
+    gravar("acerca-de.html", pagina_sobre(total))
+    gravar("politica-de-privacidad.html", pagina_politica())
+    gravar("404.html", pagina_404())
+    gravar(".htaccess", f"ErrorDocument 404 {RAIZ_WEB}404.html\n")
     for l in livros:
-        gravar(f"{l['s']}/{pag_livro(l)}", pagina_livro(l, pt_slugs[l["n"]]))
-        gravar(f"{l['s']}/index.html", pagina_redir(pag_livro(l), f"{BASE}{l['s']}/{pag_livro(l)}", f"{l['nome']} Quiz"))
+        gravar(f"{l['s']}/{pag_livro(l)}", pagina_livro(l, pt_slugs[l["n"]], en_slugs[l["n"]]))
+        gravar(f"{l['s']}/index.html", pagina_redir(pag_livro(l), f"{BASE}{l['s']}/{pag_livro(l)}", f"Preguntas de {l['nome']}"))
         urls.append(f"{BASE}{l['s']}/{pag_livro(l)}")
     gravar("sitemap.xml", sitemap(urls))
     escrever_ajustes(ajustes)

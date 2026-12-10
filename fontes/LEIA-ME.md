@@ -11,6 +11,8 @@ Copiado para dentro do repositório em 09/12/2026, para o projeto não depender 
 | `pt-br/livros/NN-XXX.json` | Só `id` e `versiculo` de cada pergunta (ordem e referência ARC-1911). | Cópia de `fontes/pt-br/livros/` do bible-quiz. |
 | `pt-br/livros.js` | Lista dos 66 livros do site em português, com a pasta de cada livro (para o `hreflang`). | Cópia de `fontes/pt-br/` do bible-quiz. |
 | `pt-br/paginas-quiz-biblico.txt` | Lista das páginas HTML do site em português (links e hreflang). | Cópia de `fontes/pt-br/` do bible-quiz. |
+| `en/livros.js` | Lista dos 66 livros do site em inglês (bible-quiz), com a pasta de cada livro (para o `hreflang` en). | Cópia de `site/bible-quiz/dados/livros.js` do bible-quiz (10/12/2026). |
+| `en/paginas-bible-quiz.txt` | Lista das páginas HTML do site em inglês (conferência do hreflang en). | Gerada da pasta `site/bible-quiz/` do bible-quiz (10/12/2026). |
 
 ## Contagem da Reina-Valera 1909 (arquivo VPL)
 
@@ -24,7 +26,6 @@ Se o quiz em português mudar (perguntas novas, ordem, pastas), copie de novo os
 
 ## Scripts
 
-Adaptados para o espanhol nesta etapa: `livros_es.py`, `rv1909.py` (leitor do VPL), `preparar_traducao.py`,
-`checar_traducao.py`, `amostra.py`. Ainda do bible-quiz, para adaptar na etapa do site: `gerar_site.py`,
-`verificar_site.py`, `listar_hreflang_pt.py`, `revisao_gpt.py`, `fazer_zip.py`, `teste_navegador.js`
-(ainda importam `web`/`livros_en`, que foram trocados por `rv1909`/`livros_es`).
+Todos adaptados para o espanhol: `livros_es.py`, `rv1909.py` (leitor do VPL), `preparar_traducao.py`,
+`checar_traducao.py`, `amostra.py` (etapa 1) e `gerar_site.py`, `verificar_site.py`, `teste_navegador.js`,
+`fazer_zip.py`, `listar_hreflang_pt.py` (etapa 4, site). `revisao_gpt.py` ainda é o do bible-quiz.

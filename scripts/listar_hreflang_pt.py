@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
-"""Lista (sem aplicar) as linhas hreflang que iriam no <head> de cada página do quiz-biblico.
-Saída: _docs/hreflang-quiz-biblico.md. O dono decide se aplica."""
+"""Lista (sem aplicar) as linhas hreflang que iriam no <head> de cada página do quiz-biblico e do bible-quiz
+para apontar para a página equivalente do Preguntas Bíblicas. Saída: _docs/hreflang-outros-sites.md.
+NÃO mexe nos outros sites: o dono decide se aplica."""
 import os
 import re
 
-from web import RAIZ
+from rv1909 import RAIZ
 
-SITE = os.path.join(RAIZ, "site", "bible-quiz")
-linhas = ["# Linhas hreflang para o quiz-biblico (NÃO aplicadas; o dono decide)", "",
-          "Cada página do quiz-biblico receberia, no <head>, as 3 linhas abaixo da sua página equivalente.", ""]
+SITE = os.path.join(RAIZ, "site", "preguntas-biblicas")
+linhas = ["# Linhas hreflang 'es' para o quiz-biblico e o bible-quiz (NÃO aplicadas; o dono decide)", "",
+          "Cada página do quiz-biblico (pt-BR) e do bible-quiz (en) receberia, no <head>, a linha 'es' abaixo.", ""]
 for d, _, fs in sorted(os.walk(SITE)):
     for f in sorted(fs):
         if not f.endswith(".html"):
@@ -17,12 +18,9 @@ for d, _, fs in sorted(os.walk(SITE)):
         alt = dict(re.findall(r'<link rel="alternate" hreflang="([^"]+)" href="([^"]+)">', t))
         if "pt-BR" not in alt:
             continue
-        pt = alt["pt-BR"]
-        arq = pt.replace("https://www.biblialivre.app.br/", "") or "quiz-biblico/"
-        linhas += [f"## {arq}", "```",
-                   f'<link rel="alternate" hreflang="pt-BR" href="{pt}">',
-                   f'<link rel="alternate" hreflang="en-US" href="{alt["en-US"]}">',
-                   f'<link rel="alternate" hreflang="x-default" href="{alt["x-default"]}">', "```", ""]
-with open(os.path.join(RAIZ, "_docs", "hreflang-quiz-biblico.md"), "w", encoding="utf-8", newline="\n") as fh:
+        linhas += [f"## {alt['pt-BR']}", f"## {alt['en']}", "```",
+                   f'<link rel="alternate" hreflang="es" href="{alt["es"]}">', "```", ""]
+os.makedirs(os.path.join(RAIZ, "_docs"), exist_ok=True)
+with open(os.path.join(RAIZ, "_docs", "hreflang-outros-sites.md"), "w", encoding="utf-8", newline="\n") as fh:
     fh.write("\n".join(linhas))
-print(sum(1 for l in linhas if l.startswith("## ")), "páginas")
+print(sum(1 for l in linhas if l.startswith("```<") or l.startswith("<link")), "páginas")

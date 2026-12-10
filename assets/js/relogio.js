@@ -1,13 +1,13 @@
-/* Date and time bar at the top of every page (same as biblialivre.app.br).
-   Uses the LOCAL date and time of the device, in en-US.
-   E.g. "Thursday, December 3, 2026 - 10:52 AM". Updates at the turn of each minute. */
+/* Barra de data e hora no topo de cada página (igual ao biblialivre.app.br).
+   Usa a data e a hora LOCAIS do aparelho, em espanhol (es-419).
+   Ex.: "jueves, 10 de diciembre de 2026 - 0:43". Atualiza na virada de cada minuto. */
 (function () {
     var caixa = document.getElementById('data-hora');
     if (!caixa) return;
     function mostrar() {
         var agora = new Date();
-        var data = agora.toLocaleDateString('en-US', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
-        var hora = agora.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' });
+        var data = agora.toLocaleDateString('es-419', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+        var hora = agora.toLocaleTimeString('es-419', { hour: 'numeric', minute: '2-digit' });
         caixa.textContent = data + ' - ' + hora;
         setTimeout(mostrar, 60000 - agora.getSeconds() * 1000 - agora.getMilliseconds() + 50);
     }

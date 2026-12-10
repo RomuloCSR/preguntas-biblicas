@@ -1,17 +1,17 @@
 #!/usr/bin/env python3
-"""Confere o site gerado (site/bible-quiz/). Saída: _docs/verificacao.txt
+"""Confere o site gerado (site/preguntas-biblicas/). Saída: _docs/verificacao.txt
 
 1. Perguntas: 1.338 = fonte pt-BR, mesmos ids e mesma distribuição nos 66 livros; dados/todas.js e
-   dados/livro-NN.js = dados/perguntas-en (campo a campo), resposta certa decodificada = "correct".
-2. Versículo de cada pergunta igual byte a byte ao arquivo WEB baixado (engwebp_vpl.txt).
-3. Palavras proibidas: nome completo da tradução (em qualquer arquivo); "child"/"kid" nos textos do site
-   (HTML, perguntas, opções, dicas, lições, texto de compartilhar; o versículo WEB fica como está);
-   "criança"; PIX; scripts de anúncio; download de apps fora dos 3 botões (só início e About)
-   e das 3 páginas dos apps no texto do Share.
+   dados/livro-NN.js = dados/preguntas-es (campo a campo), resposta certa decodificada = "correct",
+   Pista = "Pista: lea {ref}".
+2. Versículo de cada pergunta igual byte a byte ao arquivo Reina-Valera 1909 baixado (spaRV1909_vpl.txt), nunca vazio.
+3. Palavras proibidas em todo o site (HTML, CSS, JS, perguntas, opções, pistas, aprendizados, texto de Compartir):
+   niño/niña/niños/niñas/niñez/infancia, "Reina-Valera" sem 1909, 1960, NVI, PIX, vosotros; "criança".
+   O versículo RV1909 fica como está (só é contado). Sem scripts de anúncio. Nenhum download de apps.
 4. Nenhuma resposta exposta: nenhuma pergunta e nenhuma resposta certa no HTML.
-5. Links internos 0 quebrados; links externos só GitHub e quiz-biblico (conferidos na lista fontes/pt-br/paginas-quiz-biblico.txt).
-6. title <= 50 e description <= 70 únicos; lang="en-US"; canonical = sitemap; hreflang.
-7. Pastas com index.html; sem dependência externa; sem BOM.
+5. Links internos 0 quebrados; links externos só GitHub, Issues, quiz-biblico e bible-quiz (conferidos nas listas de fontes/).
+6. title <= 50 e description <= 70 únicos; lang="es"; canonical = sitemap; hreflang es, pt-BR, en.
+7. Pastas com index.html; 404.html e .htaccess; sem dependência externa; sem BOM.
 """
 import glob
 import html
@@ -22,40 +22,28 @@ import sys
 from html.parser import HTMLParser
 from urllib.parse import urlsplit, unquote
 
-from livros_en import LIVROS
-from web import RAIZ, POR_CODIGO, VPL, ler_web, texto_site
+from livros_es import LIVROS
+from rv1909 import RAIZ, VPL, ler_rv, texto_site
 
 JSONS = os.path.join(RAIZ, "fontes", "pt-br", "livros")
-EN = os.path.join(RAIZ, "dados", "perguntas-en")
-SITE = os.path.join(RAIZ, "site", "bible-quiz")
+ES = os.path.join(RAIZ, "dados", "preguntas-es")
+PASTA = "preguntas-biblicas"
+SITE = os.path.join(RAIZ, "site", PASTA)
 PT_PAGINAS = os.path.join(RAIZ, "fontes", "pt-br", "paginas-quiz-biblico.txt")  # páginas do site em português
-BASE = "https://www.biblialivre.app.br/bible-quiz/"
+EN_PAGINAS = os.path.join(RAIZ, "fontes", "en", "paginas-bible-quiz.txt")      # páginas do site em inglês
+BASE = "https://www.biblialivre.app.br/preguntas-biblicas/"
+RAIZ_WEB = "/preguntas-biblicas/"
 PT = "https://www.biblialivre.app.br/quiz-biblico/"
+EN = "https://www.biblialivre.app.br/bible-quiz/"
 GITHUB = "https://github.com/RomuloCSR"
-NOME_PROIBIDO = re.compile(r"world\s*english", re.I)
-CRIANCA = re.compile(r"(?<![\w.\-])(child|kid)", re.I)
+ISSUES = "https://github.com/RomuloCSR/preguntas-biblicas/issues"
+PAYPAL_LINHA = "Donativos voluntarios al ministerio por PayPal: rocosari@gmail.com"
+EDICAO = "Texto bíblico: Reina-Valera 1909 · Dominio público"
+PROIBIDO = re.compile(r"(?<!\w)(niñ[oa]s?|niñez|infancia|vosotr[oa]s|NVI|PIX|crian[çc]a)(?!\w)|1960|21980934118"
+                      r"|Reina[\s\-]*Valera(?![\s\-]*1909)", re.I)
 ANUNCIO = re.compile(r"adsbygoogle|googlesyndication|ca-pub-|doubleclick|googletagmanager|<ins\b", re.I)
-PIX = re.compile(r"\bPIX\b|21980934118", re.I)
-APPS = re.compile(r"\.apk\b|/releases/|App Windows|App Linux|Android APK|biblia-almeida-1911-windows-app", re.I)
-# Só estes links de apps são permitidos (dono, 07/12/2026): os 3 botões de download (início e About)
-# e as 3 páginas dos repositórios no texto do Share. Qualquer outro link de app continua proibido.
-BAIXAR = [
-    "https://github.com/RomuloCSR/bible-quiz-android-app-apk/releases/latest/download/BibleQuiz.apk",
-    "https://github.com/RomuloCSR/bible-quiz-windows-app/releases/latest/download/BibleQuiz-Windows.zip",
-    "https://github.com/RomuloCSR/bible-quiz-linux-app/releases/latest/download/BibleQuiz-Linux.tar.gz",
-]
-REPOS_APPS = [
-    "https://github.com/RomuloCSR/bible-quiz-android-app-apk",
-    "https://github.com/RomuloCSR/bible-quiz-windows-app",
-    "https://github.com/RomuloCSR/bible-quiz-linux-app",
-]
-APPS_PERMITIDO = ["Android: download the .apk file and tap it to install.", ".apk file"]
-
-
-def sem_apps_permitidos(t):
-    for s in BAIXAR + REPOS_APPS + APPS_PERMITIDO:  # os mais longos primeiro (download antes do repo)
-        t = t.replace(s, "")
-    return t
+APPS = re.compile(r"\.apk\b|\bAPK\b|/releases/|\.tar\.gz|-windows-app|-linux-app|android-app|celular-android"
+                  r"|descargu?e la app|descargar la app", re.I)
 
 
 class Leitor(HTMLParser):
@@ -119,10 +107,18 @@ def indice_certo(q):
     return (q["c"] - sum(ord(c) for c in q["id"]) % 3 + 3) % 3
 
 
+def existe_em(url, base, lista):
+    """https://www.biblialivre.app.br/<site>/x/y.html está na lista de páginas daquele site?"""
+    resto = url[len(base):] or "index.html"
+    return resto in set(open(lista, encoding="utf-8").read().split())
+
+
 def pt_existe(url):
-    """https://www.biblialivre.app.br/quiz-biblico/x/y.html está na lista de páginas do site em português?"""
-    resto = url[len(PT):] or "index.html"
-    return resto in set(open(PT_PAGINAS, encoding="utf-8").read().split())
+    return url.startswith(PT) and existe_em(url, PT, PT_PAGINAS)
+
+
+def en_existe(url):
+    return url.startswith(EN) and existe_em(url, EN, EN_PAGINAS)
 
 
 def main():
@@ -134,19 +130,19 @@ def main():
     def falhou(s):
         falhas.append(s); dizer("  FALHA: " + s)
 
-    web = ler_web()
+    rv = ler_rv()
     linhas_vpl = set(open(VPL, "rb").read().decode("utf-8").splitlines())
 
     # ---------- fonte ----------
-    fonte, en = {}, {}
+    fonte, es = {}, {}
     for arq in sorted(glob.glob(os.path.join(JSONS, "[0-9][0-9]-*.json"))):
         n = int(os.path.basename(arq)[:2])
         fonte[n] = json.load(open(arq, encoding="utf-8"))
-        en[n] = json.load(open(os.path.join(EN, os.path.basename(arq)), encoding="utf-8"))
+        es[n] = json.load(open(os.path.join(ES, os.path.basename(arq)), encoding="utf-8"))
     n_fonte = sum(len(v) for v in fonte.values())
     dizer(f"Fonte pt-BR: {n_fonte} perguntas em {len(fonte)} livros ({JSONS})")
-    dizer(f"Tradução: {sum(len(v) for v in en.values())} perguntas em {len(en)} arquivos ({EN})")
-    dizer(f"Texto WEB: {VPL} ({len(web)} versículos)")
+    dizer(f"Tradução: {sum(len(v) for v in es.values())} perguntas em {len(es)} arquivos ({ES})")
+    dizer(f"Texto Reina-Valera 1909: {VPL} ({len(rv)} versículos com texto)")
 
     # ---------- 1. perguntas ----------
     dizer("")
@@ -160,22 +156,26 @@ def main():
         por_livro.update(ler_dados_js(os.path.join(SITE, "dados", f"livro-{n:02d}.js")))
     if todas != por_livro:
         falhou("todas.js diferente de livro-NN.js")
-    dif, falt, distrib = 0, 0, 0
+    dif, falt, distrib, sem_ref = 0, 0, 0, []
     for n, lista in fonte.items():
         site = todas.get(n, [])
-        if [q["id"] for q in site] != [q["id"] for q in lista] or [q["id"] for q in en[n]] != [q["id"] for q in lista]:
+        if [q["id"] for q in site] != [q["id"] for q in lista] or [q["id"] for q in es[n]] != [q["id"] for q in lista]:
             falt += 1
         if len(site) != len(lista):
             distrib += 1
-        for qe, qs in zip(en[n], site):
+        for qe, qs in zip(es[n], site):
             if (qs["p"] != qe["question"] or qs["o"] != qe["options"] or qs["a"] != qe["lesson"]
-                    or "ABC"[indice_certo(qs)] != qe["correct"] or qs["d"] != "Hint: read " + qs["v"]
+                    or "ABC"[indice_certo(qs)] != qe["correct"] or qs["d"] != "Pista: lea " + qs["v"]
                     or set(qs) != {"id", "p", "o", "c", "d", "v", "t", "a"}):
                 dif += 1
+            if qe.get("ref") and qs["v"] != qe["ref"]:
+                sem_ref.append(qe["id"])
     n_site = sum(len(v) for v in todas.values())
     dizer(f"  site: {n_site} perguntas em {len(todas)} livros | livros com ids/ordem diferentes: {falt} | "
           f"livros com contagem diferente: {distrib} | perguntas diferentes da tradução: {dif}")
-    if n_site != n_fonte or len(todas) != 66 or falt or distrib or dif:
+    dizer(f"  perguntas com 'ref' próprio: {sum(1 for v in es.values() for q in v if q.get('ref'))}, "
+          f"usando outro versículo: {len(sem_ref)} {sem_ref}")
+    if n_site != n_fonte or len(todas) != 66 or falt or distrib or dif or sem_ref:
         falhou("perguntas não batem com a fonte/tradução")
     ok_meta = total_meta == n_fonte and len(meta) == 66 and all(
         m["q"] == len(fonte[m["n"]]) and m["nome"] == LIVROS[m["n"] - 1][3] for m in meta)
@@ -185,7 +185,7 @@ def main():
 
     # ---------- 2. versículos ----------
     dizer("")
-    dizer("2. Versículos x arquivo WEB baixado (byte a byte)")
+    dizer("2. Versículos x arquivo Reina-Valera 1909 baixado (byte a byte)")
     ruins, faixas, mudou_ref = [], 0, []
     for n, lista in todas.items():
         _, cod, vpl, nome, refnome = LIVROS[n - 1]
@@ -194,18 +194,18 @@ def main():
             if not m:
                 ruins.append(f"{q['id']} ref {q['v']}"); continue
             cap, ini, fim = int(m.group(1)), int(m.group(2)), int(m.group(3) or m.group(2))
-            esperado = texto_site(web, vpl, q["v"][len(refnome) + 1:])
-            if esperado is None or q["t"].encode("utf-8") != esperado.encode("utf-8"):
-                ruins.append(f"{q['id']} texto diferente")
+            esperado = texto_site(rv, vpl, q["v"][len(refnome) + 1:])
+            if not esperado or not q["t"].strip() or q["t"].encode("utf-8") != esperado.encode("utf-8"):
+                ruins.append(f"{q['id']} texto diferente ou vazio")
             for v in range(ini, fim + 1):  # cada versículo é uma linha inteira do arquivo baixado
-                if f"{vpl} {cap}:{v} {web.get((vpl, cap, v))}" not in linhas_vpl:
+                if f"{vpl} {cap}:{v} {rv.get((vpl, cap, v))}" not in linhas_vpl:
                     ruins.append(f"{q['id']} {cap}:{v} não é linha do VPL")
             if fim > ini:
                 faixas += 1
             pt_cv = qf["versiculo"].rsplit(" ", 1)[1].replace("–", "-")
             if pt_cv != q["v"][len(refnome) + 1:]:
                 mudou_ref.append(f"{qf['versiculo']} -> {q['v']}")
-    dizer(f"  {n_site} versículos conferidos ({faixas} com mais de um versículo) | diferentes: {len(ruins)}")
+    dizer(f"  {n_site} versículos conferidos ({faixas} com mais de um versículo) | diferentes ou vazios: {len(ruins)}")
     dizer(f"  Referências com número diferente da ARC: {len(mudou_ref)} {mudou_ref}")
     for r in ruins[:20]:
         falhou(r)
@@ -216,67 +216,62 @@ def main():
     lidos = {p: Leitor() for p in htmls}
     for p, r in lidos.items():
         r.feed(open(p, encoding="utf-8").read())
-    redir = {p: r for p, r in lidos.items() if r.noindex}
-    paginas = {p: r for p, r in lidos.items() if p not in redir}
+    p404 = os.path.join(SITE, "404.html")
+    redir = {p: r for p, r in lidos.items() if r.noindex and p != p404}
+    paginas = {p: r for p, r in lidos.items() if p not in redir and p != p404}
     relp = lambda p: os.path.relpath(p, SITE).replace(os.sep, "/")
     textos = {p: open(p, encoding="utf-8").read() for p in arquivos if not p.endswith(".png")}
 
     # ---------- 3. palavras ----------
     dizer("")
     dizer("3. Palavras e conteúdos proibidos")
-    nome = [relp(p) for p, t in textos.items() if NOME_PROIBIDO.search(t)]
-    dizer(f"  Nome completo da tradução (qualquer arquivo): {len(nome)} {nome}")
-    if nome:
-        falhou("nome completo da tradução")
-    cri = []
-    for p, r in lidos.items():
-        t = " ".join(r.texto + r.attrs)
-        if CRIANCA.search(t) or re.search("crian[çc]a", t, re.I):
-            cri.append(relp(p))
-    for p in glob.glob(os.path.join(SITE, "js", "*.js")) + glob.glob(os.path.join(SITE, "css", "*.css")):
-        if CRIANCA.search(textos[p]) or re.search("crian[çc]a", textos[p], re.I):
-            cri.append(relp(p))
-    nos_dados = [q["id"] for lista in todas.values() for q in lista
-                 if CRIANCA.search(" ".join([q["p"], *q["o"], q["a"], q["d"]]))]
-    nos_versos = sum(1 for lista in todas.values() for q in lista if CRIANCA.search(q["t"]))
-    dizer(f"  'child'/'kid'/'criança' no HTML, CSS, JS: {len(cri)} {cri} | em perguntas, opções, dicas e lições: {len(nos_dados)} {nos_dados}")
-    dizer(f"  (versículos WEB que têm a palavra 'children' etc., mostrados como estão: {nos_versos})")
-    if cri or nos_dados:
-        falhou("palavra child/kid")
-    for rot, rx in (("PIX", PIX), ("anúncio", ANUNCIO)):
+    # dados/*.js: tudo menos o versículo ("t"), que fica como está na RV1909
+    sem_versos = {}
+    for p, t in textos.items():
+        if relp(p).startswith("dados/") and p.endswith(".js") and "QUIZ.p[" in t:
+            t = "\n".join(json.dumps([{k: v for k, v in q.items() if k != "t"} for q in lista], ensure_ascii=False)
+                          for lista in ler_dados_js(p).values())
+        sem_versos[p] = t
+    achou = sorted({f"{relp(p)}: {m.group(0)}" for p, t in sem_versos.items() for m in PROIBIDO.finditer(t)})
+    dizer(f"  niño/niña/niñez/infancia, Reina-Valera sem 1909, 1960, NVI, PIX, vosotros, criança (site todo, menos o versículo): {len(achou)} {achou[:20]}")
+    if achou:
+        falhou("palavra proibida")
+    nos_versos = sum(1 for lista in todas.values() for q in lista if PROIBIDO.search(q["t"]))
+    dizer(f"  (versículos RV1909 com 'niño', 'vosotros' etc., mostrados como estão, sem mudar nada: {nos_versos})")
+    readme = open(os.path.join(RAIZ, "README.md"), encoding="utf-8").read() if os.path.isfile(os.path.join(RAIZ, "README.md")) else ""
+    r_ruim = [m.group(0) for m in PROIBIDO.finditer(readme)] + [m.group(0) for m in APPS.finditer(readme)]
+    dizer(f"  README.md: existe {bool(readme)} | proibidos/apps: {r_ruim}")
+    if not readme or r_ruim:
+        falhou("README.md")
+    for rot, rx in (("anúncio", ANUNCIO), ("download de apps", APPS)):
         achou = [relp(p) for p, t in textos.items() if rx.search(t)]
         dizer(f"  {rot}: {len(achou)} {achou}")
         if achou:
             falhou(rot)
-    achou = [relp(p) for p, t in textos.items() if APPS.search(sem_apps_permitidos(t))]
-    dizer(f"  download de apps fora dos 3 botões e das 3 páginas dos apps: {len(achou)} {achou}")
-    if achou:
-        falhou("download de apps")
-    sem_botoes = [n for n in ("index.html", "about.html")
-                  if [textos[os.path.join(SITE, n)].count(f'href="{u}"') for u in BAIXAR] != [1, 1, 1]]
-    com_botoes = sorted(relp(p) for p, t in textos.items()
-                        if any(u in t for u in BAIXAR) and relp(p) not in ("index.html", "about.html"))
-    dizer(f"  Botões de download (3) no início e no About: faltam em {sem_botoes} | em outras páginas: {com_botoes}")
-    if sem_botoes or com_botoes:
-        falhou("botões de download")
-    sem_paypal = [relp(p) for p, r in paginas.items() if "Voluntary donations to the ministry via PayPal: rocosari@gmail.com" not in " ".join(r.texto)]
-    dizer(f"  Páginas sem a linha do PayPal: {len(sem_paypal)}")
-    if sem_paypal:
-        falhou("PayPal")
+    sem_paypal = [relp(p) for p, r in list(paginas.items()) + [(p404, lidos[p404])] if PAYPAL_LINHA not in " ".join(r.texto)]
+    sem_edicao = [relp(p) for p, r in list(paginas.items()) + [(p404, lidos[p404])]
+                  if EDICAO not in re.sub(r"\s+", " ", html.unescape(" ".join(r.texto)))]
+    dizer(f"  Páginas sem a linha do PayPal: {len(sem_paypal)} | sem '{EDICAO}': {len(sem_edicao)} {sem_edicao}")
+    if sem_paypal or sem_edicao:
+        falhou("PayPal / edição no topo")
+    pista = [relp(p) for p, t in textos.items() if p.endswith(".html") and 'id="btnDica"' in t and "Pista" not in t]
+    com_quiz = [relp(p) for p, t in textos.items() if p.endswith(".html") and 'id="btnDica"' in t]
+    dizer(f"  Páginas com o botão 💡 Pista: {len(com_quiz)} (sem o texto 'Pista': {len(pista)})")
+    if pista or len(com_quiz) != 67:
+        falhou("botão Pista")
 
     # ---------- 4. respostas ----------
     dizer("")
     dizer("4. Nenhuma resposta exposta no HTML")
     nomes_livros = {l[3] for l in LIVROS}
-    # o lema fixo do topo ("Wisdom and Knowledge", igual ao "Sabedoria e Conhecimento") não é resposta exposta
-    vis = {p: (html.unescape(" ".join(r.texto)) + " " + textos[p]).replace("Wisdom and Knowledge", "")
+    # o lema fixo do topo ("Sabiduría y Conocimiento") não é resposta exposta
+    vis = {p: (html.unescape(" ".join(r.texto)) + " " + textos[p]).replace("Sabiduría y Conocimiento", "")
            for p, r in lidos.items()}
     expostas, perguntas_html, nomes = [], [], []
     for lista in todas.values():
         for q in lista:
             certa = q["o"][indice_certo(q)]
             if certa in nomes_livros or any(re.search(r"\b" + re.escape(certa) + r"\b", n) for n in nomes_livros):
-                # a resposta é (parte do) nome de um livro: "Mark", "Solomon" (Song of Solomon)
                 nomes.append(f"{q['id']} '{certa}'"); continue
             for p, t in vis.items():
                 if len(certa) >= 4 and re.search(r"(?<![\w])" + re.escape(certa) + r"(?![\w])", t):
@@ -300,7 +295,12 @@ def main():
             if u.scheme or l.startswith("//"):
                 externos.add(l); continue
             n_links += 1
-            alvo = os.path.normpath(os.path.join(os.path.dirname(p), unquote(u.path))) if u.path else p
+            if u.path.startswith(RAIZ_WEB):  # página 404: caminho completo
+                alvo = os.path.normpath(os.path.join(SITE, unquote(u.path[len(RAIZ_WEB):])))
+            elif u.path.startswith("/"):
+                quebrados.append(f"{relp(p)} -> {l} (fora da pasta)"); continue
+            else:
+                alvo = os.path.normpath(os.path.join(os.path.dirname(p), unquote(u.path))) if u.path else p
             if u.path.endswith("/") or os.path.isdir(alvo):
                 alvo = os.path.join(alvo, "index.html")
             if not os.path.abspath(alvo).startswith(os.path.abspath(SITE) + os.sep):
@@ -315,16 +315,17 @@ def main():
         falhou(q)
     ext_ruins = []
     for l in sorted(externos):
-        if l == GITHUB or l in BAIXAR:
+        if l in (GITHUB, ISSUES) or pt_existe(l) or en_existe(l):
             continue
-        if l.startswith(PT) and pt_existe(l):
-            continue
-        if l.startswith(BASE):  # og:image
-            if os.path.isfile(os.path.join(SITE, *l[len(BASE):].split("/"))):
+        if l.startswith(BASE):  # og:image, og:url da 404
+            resto = l[len(BASE):]
+            if os.path.isfile(os.path.join(SITE, *resto.split("/"))) or not resto:
                 continue
         ext_ruins.append(l)
     pt_links = sorted(l for l in externos if l.startswith(PT))
-    dizer(f"  Links externos: {len(externos)} diferentes (GitHub, {len(pt_links)} páginas do quiz-biblico conferidas em fontes/pt-br/paginas-quiz-biblico.txt) | ruins: {len(ext_ruins)} {ext_ruins}")
+    en_links = sorted(l for l in externos if l.startswith(EN))
+    dizer(f"  Links externos: {len(externos)} diferentes (GitHub, Issues, {len(pt_links)} páginas do quiz-biblico e "
+          f"{len(en_links)} do bible-quiz conferidas nas listas de fontes/) | ruins: {len(ext_ruins)} {ext_ruins}")
     if ext_ruins:
         falhou("link externo inesperado")
 
@@ -332,12 +333,9 @@ def main():
     dizer("")
     dizer("6. Títulos, descrições, idioma, canonical, sitemap e hreflang")
     titulos, descs, prob = {}, {}, []
-    for p, r in paginas.items():
+    for p, r in list(paginas.items()) + [(p404, lidos[p404])]:
         rp = relp(p)
-        esperado = BASE if rp == "index.html" else BASE + rp
-        if r.canon != esperado:
-            prob.append(f"canonical {rp}: {r.canon}")
-        if r.lang != "en-US":
+        if r.lang != "es":
             prob.append(f"lang {rp}: {r.lang}")
         titulos.setdefault(r.titulo, []).append(rp)
         descs.setdefault(r.desc, []).append(rp)
@@ -345,19 +343,25 @@ def main():
             prob.append(f"title > 50: {rp}")
         if not r.desc or len(r.desc) > 70:
             prob.append(f"description > 70: {rp}")
-        if rp != "privacy-policy.html":
+        if p == p404:
+            if not r.noindex or r.canon or r.alt:
+                prob.append("404.html: precisa de noindex, sem canonical e sem hreflang")
+            continue
+        esperado = BASE if rp == "index.html" else BASE + rp
+        if r.canon != esperado:
+            prob.append(f"canonical {rp}: {r.canon}")
+        if rp != "politica-de-privacidad.html":
             a = r.alt
-            if a.get("en-US") != esperado or a.get("x-default") != esperado or not a.get("pt-BR", "").startswith(PT) \
-                    or not pt_existe(a["pt-BR"]):
+            if set(a) != {"es", "pt-BR", "en"} or a.get("es") != esperado or not pt_existe(a["pt-BR"]) or not en_existe(a["en"]):
                 prob.append(f"hreflang {rp}: {a}")
     for p, r in redir.items():
         alvo = os.path.normpath(os.path.join(os.path.dirname(p), r.refresh or ""))
         canon = BASE if alvo == os.path.join(SITE, "index.html") else BASE + relp(alvo)
-        if not (relp(p).endswith("index.html") and os.path.isfile(alvo) and r.canon == canon and r.lang == "en-US"):
+        if not (relp(p).endswith("index.html") and os.path.isfile(alvo) and r.canon == canon and r.lang == "es"):
             prob.append(f"index de pasta ruim: {relp(p)}")
     rep_t = [k for k, v in titulos.items() if len(v) > 1]
     rep_d = [k for k, v in descs.items() if len(v) > 1]
-    dizer(f"  {len(paginas)} páginas | maior title {max(len(t) for t in titulos)} | maior description {max(len(d) for d in descs)} | "
+    dizer(f"  {len(paginas)} páginas + 404 | maior title {max(len(t) for t in titulos)} | maior description {max(len(d) for d in descs)} | "
           f"títulos repetidos {len(rep_t)} | descrições repetidas {len(rep_d)} | problemas {len(prob)}")
     for q in prob[:20] + rep_t + rep_d:
         falhou(str(q))
@@ -368,18 +372,23 @@ def main():
     if sorted(locs) != canon:
         falhou("sitemap x canonical")
     com_alt = sum(1 for r in paginas.values() if r.alt)
-    dizer(f"  hreflang (en-US, pt-BR, x-default) em {com_alt} páginas; páginas pt-BR conferidas em fontes/pt-br/paginas-quiz-biblico.txt")
+    dizer(f"  hreflang (es, pt-BR, en) em {com_alt} páginas; páginas pt-BR e en conferidas nas listas de fontes/")
+    dizer(f"  robots.txt: {os.path.isfile(os.path.join(SITE, 'robots.txt'))} (o bible-quiz não tem)")
 
     # ---------- 7. pastas, dependências, BOM ----------
     dizer("")
-    dizer("7. Pastas, dependências e codificação")
+    dizer("7. Pastas, 404, dependências e codificação")
     sem_index = [os.path.relpath(d, SITE) for d, _, fs in os.walk(SITE) if "index.html" not in fs]
     dizer(f"  Pastas: {sum(1 for _ in os.walk(SITE))}, sem index.html: {len(sem_index)} {sem_index} | index de pasta (noindex): {len(redir)}")
     if sem_index:
         falhou("pasta sem index.html")
+    ht = open(os.path.join(SITE, ".htaccess"), encoding="utf-8").read() if os.path.isfile(os.path.join(SITE, ".htaccess")) else ""
+    dizer(f"  .htaccess: {ht.strip()!r}")
+    if ht != f"ErrorDocument 404 {RAIZ_WEB}404.html\n":
+        falhou(".htaccess")
     soltos = [f for f in os.listdir(os.path.dirname(SITE)) if f != os.path.basename(SITE)]
     if soltos:
-        falhou(f"arquivos soltos fora de bible-quiz/: {soltos}")
+        falhou(f"arquivos soltos fora de {PASTA}/: {soltos}")
     ext = [f"{relp(p)}: {s}" for p, r in lidos.items() for s in r.scripts + r.css if urlsplit(s).scheme or s.startswith("//")]
     dizer(f"  Scripts/CSS de fora: {len(ext)} {ext}")
     if ext:
@@ -392,7 +401,7 @@ def main():
     dizer("")
     total = sum(os.path.getsize(p) for p in arquivos)
     maior = sorted(((os.path.getsize(p), relp(p)) for p in arquivos), reverse=True)[:3]
-    dizer(f"Arquivos: {len(arquivos)} ({len(htmls)} HTML: {len(paginas)} páginas + {len(redir)} index de pasta) | total {total/1024/1024:.2f} MB")
+    dizer(f"Arquivos: {len(arquivos)} ({len(htmls)} HTML: {len(paginas)} páginas + 404 + {len(redir)} index de pasta) | total {total/1024/1024:.2f} MB")
     dizer("Maiores: " + "; ".join(f"{n} {s/1024:.1f} KB" for s, n in maior))
     ok = not falhas and not expostas
     dizer("RESULTADO: " + ("PASSOU" if ok else f"FALHOU ({len(falhas) + (1 if expostas else 0)} problemas)"))

@@ -1,10 +1,10 @@
-/* Bible Quiz (site /bible-quiz/) - English version of /quiz-biblico/, same logic and look.
+/* Preguntas Bíblicas (site /preguntas-biblicas/) - versão em espanhol do /quiz-biblico/, mesma lógica e visual do /bible-quiz/.
      index.html                 Home, By book, General, OT and NT  (#livros, #quiz/geral, #quiz/at, #quiz/nt)
-     <book>/<book>-quiz.html    the quiz of that book              (#quiz)
-     about.html, privacy-policy.html   only color, mode and Share (no questions)
+     <libro>/preguntas-de-<libro>.html    the quiz of that book    (#quiz)
+     acerca-de.html, politica-de-privacidad.html, 404.html   only color, mode and Share (no questions)
    "/novo" at the end of the route (#quiz/at/novo) = challenge accepted: starts over if the mode is finished.
    Data: dados/livros.js (book list) and dados/todas.js or dados/livro-NN.js (questions).
-   Progress in localStorage, own keys (bible-quiz-*). Color and mode use the same keys as the
+   Progress in localStorage, own keys (preguntas-biblicas-*). Color and mode use the same keys as the
    Portuguese sites (arc1911-cor, arc1911-modo), so the choice is the same on the whole domain.
    Parameters only for screenshots and tests (nothing is saved with them):
      ?q=JHN-002  ?resp=certa|errada  ?dica=1  ?fim=N  ?indicar=1  ?tema=  ?cor= */
@@ -14,17 +14,17 @@
   var Q = window.QUIZ || { livros: [], p: {} };
   var S = window.QuizSorteio;
   var LETRAS = ["A", "B", "C"];
-  var CHAVE = "bible-quiz-progress-v1";
-  var CHAVE_FEITOS = "bible-quiz-done-v1";
+  var CHAVE = "preguntas-biblicas-progreso-v1";
+  var CHAVE_FEITOS = "preguntas-biblicas-hechos-v1";
   var CHAVE_MODO = "arc1911-modo";
   var CHAVE_COR = "arc1911-cor";
-  var SITE = "https://www.biblialivre.app.br/bible-quiz/";
+  var SITE = "https://www.biblialivre.app.br/preguntas-biblicas/";
   var PAYPAL = "rocosari@gmail.com";
   var LIVRO = parseInt(document.body.getAttribute("data-livro") || "0", 10); /* 0 = not a book page */
   var PRE = LIVRO ? "../" : "";
 
   function $(id) { return document.getElementById(id); }
-  function milhar(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ","); }
+  function milhar(n) { return n < 10000 ? String(n) : String(n).replace(/\B(?=(\d{3})+(?!\d))/g, "."); } /* espanhol: 1338, 12.345 */
   function plural(n, um, varios) { return milhar(n) + " " + (n === 1 ? um : varios); }
 
   /* Visible focus only for keyboard users (same as the apps). */
@@ -67,7 +67,7 @@
     var escuro = raiz.getAttribute("data-modo") === "escuro";
     var b = $("btnTema");
     b.innerHTML = escuro ? SOL : LUA;
-    b.setAttribute("aria-label", escuro ? "Light mode" : "Dark mode");
+    b.setAttribute("aria-label", escuro ? "Modo claro" : "Modo oscuro");
   }
   $("btnTema").addEventListener("click", function () {
     var novo = raiz.getAttribute("data-modo") === "escuro" ? "claro" : "escuro";
@@ -78,10 +78,10 @@
   rotuloTema();
 
   var CORES = ["padrao", "azul", "vinho", "verde"];
-  var NOMES_COR = { padrao: "Default", azul: "Blue", vinho: "Wine", verde: "Green" };
+  var NOMES_COR = { padrao: "Predeterminado", azul: "Azul", vinho: "Vino", verde: "Verde" };
   function rotuloCor() {
     var cor = raiz.getAttribute("data-cor") || "padrao";
-    $("btnCor").setAttribute("aria-label", "Change the color (now: " + NOMES_COR[cor] + ")");
+    $("btnCor").setAttribute("aria-label", "Cambiar el color (ahora: " + NOMES_COR[cor] + ")");
   }
   $("btnCor").addEventListener("click", function () {
     var atual = raiz.getAttribute("data-cor");
@@ -96,16 +96,13 @@
      Phone with navigator.share: the system share sheet (WhatsApp, Telegram, email).
      Computer: copies the text and says "Copied". */
   function textoIndicar() {
-    return "Bible Quiz - Wisdom and Knowledge\n" +
-      milhar(Q.total || 0) + " questions from the 66 books of the Bible, with a hint and the verse.\n" +
-      "Bible text: WEB (public domain, modern English).\n" +
-      "Free, no ads. The apps work without internet.\n\n" +
-      "Download the app:\n" +
-      "Android (phone): https://github.com/RomuloCSR/bible-quiz-android-app-apk\n" +
-      "Windows (computer): https://github.com/RomuloCSR/bible-quiz-windows-app\n" +
-      "Linux (computer): https://github.com/RomuloCSR/bible-quiz-linux-app\n\n" +
-      "Play on the site: " + SITE + "\n\n" +
-      "Voluntary donations to the ministry via PayPal: " + PAYPAL;
+    /* Só o link do site e o PayPal: sem links de apps (apps só em janeiro, dono) */
+    return "Preguntas Bíblicas - Sabiduría y Conocimiento\n" +
+      milhar(Q.total || 0) + " preguntas de los 66 libros de la Biblia, con pista y el versículo.\n" +
+      "Texto bíblico: Reina-Valera 1909 (dominio público).\n" +
+      "Gratis y sin anuncios.\n\n" +
+      "Juegue en el sitio: " + SITE + "\n\n" +
+      "Donativos voluntarios al ministerio por PayPal: " + PAYPAL;
   }
   var tempoAviso = null;
   function avisar(msg) {
@@ -116,7 +113,7 @@
     tempoAviso = setTimeout(function () { a.hidden = true; }, 2600);
   }
   function copiarTexto(t) {
-    var ok = "Copied! Paste it in WhatsApp, email or anywhere you like.";
+    var ok = "¡Copiado! Péguelo en WhatsApp, en un correo o donde prefiera.";
     function reserva() {
       var area = document.createElement("textarea");
       area.value = t;
@@ -127,7 +124,7 @@
       var deu = false;
       try { deu = document.execCommand("copy"); } catch (e) { deu = false; }
       document.body.removeChild(area);
-      avisar(deu ? ok : "Could not copy.");
+      avisar(deu ? ok : "No se pudo copiar.");
     }
     if (navigator.clipboard && navigator.clipboard.writeText && window.isSecureContext) {
       navigator.clipboard.writeText(t).then(function () { avisar(ok); }, reserva);
@@ -138,7 +135,7 @@
   function indicar() {
     var t = textoIndicar();
     if (navigator.share && /Android|iPhone|iPad|Mobile/i.test(navigator.userAgent)) {
-      navigator.share({ title: "Bible Quiz", text: t }).catch(function () { /* cancelled */ });
+      navigator.share({ title: "Preguntas Bíblicas", text: t }).catch(function () { /* cancelled */ });
       return;
     }
     copiarTexto(t);
@@ -147,9 +144,9 @@
   Array.prototype.forEach.call(document.querySelectorAll(".js-indicar"), function (b) {
     b.addEventListener("click", indicar);
   });
-  if (params.indicar) avisar("Copied! Paste it in WhatsApp, email or anywhere you like.");
+  if (params.indicar) avisar("¡Copiado! Péguelo en WhatsApp, en un correo o donde prefiera.");
 
-  /* Page without a quiz (About, Privacy): stop here. */
+  /* Page without a quiz (Acerca de, Privacidad, 404): stop here. */
   if (!$("telaQuiz")) return;
 
   /* ---------- Data ---------- */
@@ -190,8 +187,8 @@
 
   function nomeModo(m) {
     if (m === "geral") return "General";
-    if (m === "at") return "Old Testament";
-    if (m === "nt") return "New Testament";
+    if (m === "at") return "Antiguo Testamento";
+    if (m === "nt") return "Nuevo Testamento";
     var l = livroNum(parseInt(m.slice(6), 10));
     return l ? l.nome : "";
   }
@@ -211,7 +208,7 @@
       var melhor = feitos[l.n];
       if (melhor === undefined) { el.hidden = true; return; }
       el.textContent = "✓ " + melhor + "/" + l.q;
-      el.setAttribute("aria-label", "finished, best score " + melhor + " of " + l.q);
+      el.setAttribute("aria-label", "terminado, mejor resultado " + melhor + " de " + l.q);
       el.hidden = false;
     });
   }
@@ -220,13 +217,13 @@
   /* ---------- Next challenge (always bigger), same as the apps ----------
      After a book: another 30-question book of the same Testament, not finished yet.
      If none: the whole Testament. After OT or NT: General. After General: again. */
-  function hrefLivro(l) { return PRE + l.s + "/" + l.s + "-quiz.html#quiz/novo"; }
+  function hrefLivro(l) { return PRE + l.s + "/preguntas-de-" + l.s + ".html#quiz/novo"; }
   function sugerirDesafio(m) {
     if (m === "geral") {
-      return { texto: "Well done! You went through the whole Bible. How about going further and getting even more answers right?", botao: "Play General again ›", modo: "geral" };
+      return { texto: "¡Muy bien! Usted recorrió toda la Biblia. ¿Qué tal seguir y acertar todavía más?", botao: "Jugar General otra vez ›", modo: "geral" };
     }
     if (m === "at" || m === "nt") {
-      return { texto: "Next challenge: how about General, with " + milhar(qtd("geral")) + " questions from the whole Bible?", botao: "Accept the challenge ›", modo: "geral" };
+      return { texto: "Próximo desafío: ¿qué tal el modo General, con " + milhar(qtd("geral")) + " preguntas de toda la Biblia?", botao: "Acepte el desafío ›", modo: "geral" };
     }
     var atual = livroNum(parseInt(m.slice(6), 10));
     var opcoes = Q.livros.filter(function (b) {
@@ -234,10 +231,10 @@
     });
     if (opcoes.length) {
       var b = opcoes[Math.floor(Math.random() * opcoes.length)];
-      return { texto: "Next challenge: how about " + b.nome + ", with " + b.q + " questions?", botao: "Accept the challenge ›", modo: "livro-" + b.n, href: hrefLivro(b) };
+      return { texto: "Próximo desafío: ¿qué tal " + b.nome + ", con " + b.q + " preguntas?", botao: "Acepte el desafío ›", modo: "livro-" + b.n, href: hrefLivro(b) };
     }
     var t = atual.t === "AT" ? "at" : "nt";
-    return { texto: "Next challenge: how about the whole " + nomeModo(t) + ", with " + milhar(qtd(t)) + " questions?", botao: "Accept the challenge ›", modo: t, href: PRE + "index.html#quiz/" + t + "/novo" };
+    return { texto: "Próximo desafío: ¿qué tal todo el " + nomeModo(t) + ", con " + milhar(qtd(t)) + " preguntas?", botao: "Acepte el desafío ›", modo: t, href: PRE + "index.html#quiz/" + t + "/novo" };
   }
   window.QuizTeste = { sugerir: sugerirDesafio, feitos: feitos, certo: function (id) { return porId[id] ? indiceCerto(porId[id]) : -1; },
     atual: function () { return perguntaAtual ? perguntaAtual.id : null; } };
@@ -339,17 +336,17 @@
     perguntaAtual = q;
     respondida = false;
     var e = sorteio.estado;
-    $("indicador").textContent = nomeModo(modoAtual) + " · " + milhar(e.pos) + " of " + milhar(e.ordem.length);
+    $("indicador").textContent = nomeModo(modoAtual) + " · " + milhar(e.pos) + " de " + milhar(e.ordem.length);
     atualizarPlacar();
     var aviso = $("aviso");
     if (sorteio.recomecou) {
-      aviso.textContent = "You have seen all " + milhar(e.ordem.length) + " questions of this mode. They were shuffled again.";
+      aviso.textContent = "Usted ya vio las " + milhar(e.ordem.length) + " preguntas de este modo. Se mezclaron de nuevo.";
       aviso.hidden = false;
     } else {
       aviso.hidden = true;
     }
     var lp = $("livroDaPergunta");
-    if (modoAtual.indexOf("livro-") === 0) { lp.hidden = true; } else { lp.textContent = "Book: " + l.nome; lp.hidden = false; }
+    if (modoAtual.indexOf("livro-") === 0) { lp.hidden = true; } else { lp.textContent = "Libro: " + l.nome; lp.hidden = false; }
     $("pergunta").textContent = q.p;
 
     var caixa = $("opcoes");
@@ -388,7 +385,7 @@
   }
 
   function atualizarPlacar() {
-    $("placar").textContent = "Correct: " + milhar(sorteio.estado.acertos) + " of " + milhar(sorteio.respondidas());
+    $("placar").textContent = "Aciertos: " + milhar(sorteio.estado.acertos) + " de " + milhar(sorteio.respondidas());
   }
 
   /* ---------- Final score ---------- */
@@ -400,14 +397,14 @@
     $("fimModo").textContent = nome;
     $("fimAcertos").textContent = milhar(e.acertos);
     $("fimTotal").textContent = milhar(e.ordem.length);
-    $("fimFrase").textContent = nome + ": you got " + milhar(e.acertos) + " of " + milhar(e.ordem.length) + " right.";
+    $("fimFrase").textContent = nome + ": acertó " + milhar(e.acertos) + " de " + milhar(e.ordem.length) + ".";
     var parte = e.ordem.length ? e.acertos / e.ordem.length : 0;
-    $("fimMsg").textContent = parte >= 0.9 ? "Excellent! Keep reading the Bible." :
-      parte >= 0.6 ? "Very good! Reading helps us grow in knowledge." :
-      "Good start! Read the verses in the hints and play again.";
+    $("fimMsg").textContent = parte >= 0.9 ? "¡Excelente! Siga leyendo la Biblia." :
+      parte >= 0.6 ? "¡Muy bien! La lectura nos ayuda a crecer en conocimiento." :
+      "¡Buen comienzo! Lea los versículos de las pistas y juegue otra vez.";
     var outro = $("btnOutro");
-    if (livro) { outro.textContent = "Choose another book"; outro.href = PRE + "index.html#livros"; }
-    else { outro.textContent = "Back to home"; outro.href = "#inicio"; }
+    if (livro) { outro.textContent = "Elegir otro libro"; outro.href = PRE + "index.html#livros"; }
+    else { outro.textContent = "Volver al inicio"; outro.href = "#inicio"; }
     if (livro) {
       var num = modoAtual.slice(6);
       if (feitos[num] === undefined || e.acertos > feitos[num]) feitos[num] = e.acertos;
@@ -472,14 +469,14 @@
 
     var v = $("veredito");
     v.className = "veredito " + (acertou ? "ok" : "erro");
-    v.textContent = acertou ? "✓ Very good! That is right." : "✗ Not this time. The right answer is letter " + letraCerta + ".";
+    v.textContent = acertou ? "✓ ¡Muy bien! Es la respuesta correcta." : "✗ Esta vez no. La respuesta correcta es la letra " + letraCerta + ".";
     $("respRef").textContent = "\uD83D\uDCD6 " + q.v;
     montarVersos($("respTexto"), q.t, q.v);
     $("respAprendizado").textContent = q.a;
     $("btnDica").hidden = true;
     $("caixaDica").hidden = true;
     $("resultado").hidden = false;
-    $("btnProxima").innerHTML = sorteio.acabou() ? "See the result &#8250;" : "Next question &#8250;";
+    $("btnProxima").innerHTML = sorteio.acabou() ? "Ver el resultado &#8250;" : "Siguiente pregunta &#8250;";
     $("barraProxima").hidden = false;
     if (focar) v.focus({ preventScroll: true });
   }

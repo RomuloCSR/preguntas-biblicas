@@ -1,4 +1,4 @@
-/* Bible Quiz (site) - applies the color and the mode before the page is drawn (no flicker).
+/* Preguntas Bíblicas (site) - applies the color and the mode before the page is drawn (no flicker).
    Same keys as the Portuguese sites on this domain (arc1911-cor, arc1911-modo): the choice is shared.
    Order: ?cor= and ?tema= in the URL (screenshots only) > saved choice > Default light. */
 (function () {

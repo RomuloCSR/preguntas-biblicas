@@ -1,7 +1,7 @@
 // Teste real no Microsoft Edge (headless), sem dependências: Node 22 + Chrome DevTools Protocol.
 // Sobe um servidor só local (127.0.0.1) com a pasta site/, abre o Edge e joga de verdade:
-// 1 rodada de 3 John até o placar final, dica, certo/errado, cores, modo escuro, Share (PC e celular).
-// Capturas: _docs/capturas/<tela>-pc.png (1360x768) e <tela>-celular.png (390x844).
+// 1 rodada de 3 Juan até o placar final, Pista, certo/errado, cores, modo escuro, Compartir (PC e celular), 404.
+// Prints: _docs/prints/<tela>-pc.png (1360x768) e <tela>-celular.png (412x915).
 // Uso (Windows):  node scripts\teste_navegador.js      Saída: _docs/teste-navegador.txt
 "use strict";
 const http = require("http");
@@ -12,12 +12,14 @@ const { spawn } = require("child_process");
 
 const RAIZ = path.dirname(__dirname);
 const SITE = path.join(RAIZ, "site");
-const OUT = path.join(RAIZ, "_docs", "capturas");
-const PORTA = 8765, DEPURA = 9333;
-const ORIGEM = `http://127.0.0.1:${PORTA}/bible-quiz/`;
+const OUT = path.join(RAIZ, "_docs", "prints");
+const PORTA = 8766, DEPURA = 9334;
+const ORIGEM = `http://127.0.0.1:${PORTA}/preguntas-biblicas/`;
+const SITE_URL = "https://www.biblialivre.app.br/preguntas-biblicas/";
 const EDGE = path.join(process.env["ProgramFiles(x86)"] || "C:\\Program Files (x86)", "Microsoft", "Edge", "Application", "msedge.exe");
 const UA_CEL = "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Mobile Safari/537.36";
 const TIPOS = { ".html": "text/html; charset=utf-8", ".css": "text/css; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".svg": "image/svg+xml", ".png": "image/png", ".xml": "application/xml" };
+const CEL = { w: 412, h: 915 };
 
 const log = [];
 let falhas = 0;
@@ -63,7 +65,7 @@ async function abrir(url) {
 async function captura(nome) {
   const r = await cdp("Page.captureScreenshot", { format: "png" });
   fs.writeFileSync(path.join(OUT, nome + ".png"), Buffer.from(r.data, "base64"));
-  dizer("  captura " + path.join(OUT, nome + ".png"));
+  dizer("  print " + path.join(OUT, nome + ".png"));
 }
 async function tela(tipo) {
   if (tipo === "pc") {
@@ -71,7 +73,7 @@ async function tela(tipo) {
     await cdp("Emulation.setTouchEmulationEnabled", { enabled: false });
     await cdp("Emulation.setUserAgentOverride", { userAgent: UA_PC });
   } else {
-    await cdp("Emulation.setDeviceMetricsOverride", { width: 390, height: 844, deviceScaleFactor: 1, mobile: true });
+    await cdp("Emulation.setDeviceMetricsOverride", { width: CEL.w, height: CEL.h, deviceScaleFactor: 1, mobile: true });
     await cdp("Emulation.setTouchEmulationEnabled", { enabled: true, maxTouchPoints: 5 });
     await cdp("Emulation.setUserAgentOverride", { userAgent: UA_CEL });
   }
@@ -79,61 +81,59 @@ async function tela(tipo) {
 let UA_PC = "";
 const visivel = (sel) => `(function(){var e=document.querySelector(${JSON.stringify(sel)});return !!e && !e.hidden && e.offsetParent!==null;})()`;
 const texto = (sel) => `(function(){var e=document.querySelector(${JSON.stringify(sel)});return e?e.textContent:null;})()`;
-// Botões de download dos apps (início e About), iguais aos do Quiz Bíblico (dono, 07/12/2026)
-const BOTOES_APPS = "Array.from(document.querySelectorAll('.baixar-apps a')).map(a => a.textContent + ' ' + a.href.split('/').pop()).join(' | ')";
-const BOTOES_ESPERADO = "Android.apk file BibleQuiz.apk | Windows.zip file BibleQuiz-Windows.zip | Linux.tar.gz file BibleQuiz-Linux.tar.gz";
 const clicar = (sel) => js(`document.querySelector(${JSON.stringify(sel)}).click()`).then(() => espera(200));
 // clica numa resposta certa (true) ou errada (false) da pergunta da tela
 const responder = (certa) => js(`(function(){var c=QuizTeste.certo(QuizTeste.atual());var b=[].slice.call(document.querySelectorAll('#opcoes .opcao'));
   var alvo=b.filter(function(x){return (parseInt(x.getAttribute('data-original'),10)===c)===${certa};})[0];alvo.click();return alvo.textContent;})()`).then(async (t) => { await espera(200); return t; });
+// Sem apps (apps só em janeiro, dono): nenhum link nem texto de download na página
+const SEM_APPS = "!document.querySelector('.baixar-apps') && !/\\.apk|releases|Descargar/i.test(document.documentElement.outerHTML)";
+const EDICAO = "Texto bíblico: Reina-Valera 1909 · Dominio público";
 
 // ---------- roteiro ----------
-async function rodada3Joao(sufixo, capturar) {
-  await abrir(ORIGEM + "3-john/3-john-quiz.html");
-  if (capturar) await captura("livro-" + sufixo);
-  conferir(await js(texto("h1")) === "3 John Quiz", "página do livro: h1 '3 John Quiz'");
+async function rodada3Juan(sufixo, capturar) {
+  await abrir(ORIGEM + "3-juan/preguntas-de-3-juan.html");
+  conferir(await js(texto("h1")) === "Preguntas de 3 Juan", "página del libro: h1 '" + await js(texto("h1")) + "'");
   await clicar('a[href="#quiz"]');
-  conferir(await js(visivel("#telaQuiz")), "Start: abriu a pergunta");
-  conferir(await js(texto("#indicador")) === "3 John · 1 of 6", "indicador: " + await js(texto("#indicador")));
-  conferir(await js("document.querySelectorAll('#opcoes .opcao').length") === 3, "3 respostas na tela");
-  if (capturar) await captura("pergunta-" + sufixo);
-  // dica
+  conferir(await js(visivel("#telaQuiz")), "Comenzar: abrió la pregunta");
+  conferir(await js(texto("#indicador")) === "3 Juan · 1 de 6", "indicador: " + await js(texto("#indicador")));
+  conferir(await js("document.querySelectorAll('#opcoes .opcao').length") === 3, "3 respuestas en la pantalla");
+  // Pista
   const dica = await js(texto("#textoDica"));
-  conferir(/^Hint: read 3 John 1:\d+$/.test(dica), "botão da dica: " + dica);
+  conferir(/^Pista: lea 3 Juan 1:\d+(-\d+)?$/.test(dica), "botón 💡 de la Pista: " + dica);
+  conferir((await js(texto("#btnDica"))).indexOf("💡") === 0, "botón con 💡");
   await clicar("#btnDica");
-  conferir(await js(visivel("#caixaDica")) && (await js(texto("#dicaTexto"))).length > 20, "dica aberta mostra o versículo: " + await js(texto("#dicaRef")) + " " + await js(texto("#dicaTexto")));
-  conferir(await js("document.querySelectorAll('#caixaDica a, #resultado a').length") === 0, "sem link 'ler o capítulo' (nenhum link externo)");
-  if (capturar) await captura("dica-" + sufixo);
+  const ref = await js(texto("#dicaRef")), verso = await js(texto("#dicaTexto"));
+  conferir(await js(visivel("#caixaDica")) && verso.length > 20 && "Pista: lea " + ref === dica, "Pista abierta muestra el versículo RV1909: " + ref + " " + verso);
+  conferir(await js("document.querySelectorAll('#caixaDica a, #resultado a').length") === 0, "sin enlaces en la Pista");
+  if (capturar) await captura("pista-abierta-" + sufixo);
   // errada
   await responder(false);
-  conferir(await js("document.querySelectorAll('#opcoes .errada').length===1 && document.querySelectorAll('#opcoes .certa').length===1"), "errada: marcou a errada (vermelho) e a certa (verde)");
-  conferir(/^✗ Not this time/.test(await js(texto("#veredito"))), "veredito: " + await js(texto("#veredito")));
-  conferir(await js(texto("#respTexto")) !== "" && await js(texto("#respAprendizado")) !== "", "versículo e lesson depois de responder: " + await js(texto("#respAprendizado")));
-  conferir(await js(texto("#placar")) === "Correct: 0 of 1", "placar: " + await js(texto("#placar")));
-  const cores = await js(`[getComputedStyle(document.querySelector('#opcoes .certa')).backgroundColor, getComputedStyle(document.querySelector('#opcoes .errada')).backgroundColor].join(' / ')`);
-  dizer("  cores certa / errada: " + cores);
-  if (capturar) await captura("resposta-" + sufixo);
+  conferir(await js("document.querySelectorAll('#opcoes .errada').length===1 && document.querySelectorAll('#opcoes .certa').length===1"), "incorrecta: marcó la incorrecta (rojo) y la correcta (verde)");
+  conferir(/^✗ Esta vez no/.test(await js(texto("#veredito"))), "veredicto: " + await js(texto("#veredito")));
+  conferir(await js(texto("#respTexto")) === verso && await js(texto("#respAprendizado")) !== "", "versículo y aprendizaje después de responder: " + await js(texto("#respAprendizado")));
+  conferir(await js(texto("#placar")) === "Aciertos: 0 de 1", "marcador: " + await js(texto("#placar")));
+  if (capturar) await captura("respuesta-" + sufixo);
   // 5 certas
   for (let i = 2; i <= 6; i++) {
     await clicar("#btnProxima");
     await responder(true);
-    if (i === 2) conferir(/^✓ Very good/.test(await js(texto("#veredito"))), "certa: " + await js(texto("#veredito")));
+    if (i === 2) conferir(/^✓ ¡Muy bien!/.test(await js(texto("#veredito"))), "correcta: " + await js(texto("#veredito")));
   }
-  conferir(/See the result/.test(await js(texto("#btnProxima"))), "última pergunta: botão 'See the result'");
+  conferir(/Ver el resultado/.test(await js(texto("#btnProxima"))), "última pregunta: botón 'Ver el resultado'");
   await clicar("#btnProxima");
-  conferir(await js(visivel("#telaFim")), "placar final aberto");
-  conferir(await js(texto("#fimFrase")) === "3 John: you got 5 of 6 right.", "placar final: " + await js(texto("#fimFrase")));
-  dizer("  próximo desafio: " + await js(texto("#fimDesafio")) + " | botão: " + await js(texto("#btnDesafio")));
-  conferir(/^Next challenge: how about /.test(await js(texto("#fimDesafio"))), "próximo desafio sugerido");
-  conferir(await js("localStorage.getItem('bible-quiz-done-v1')") === '{"64":5}', "progresso no localStorage: " + await js("localStorage.getItem('bible-quiz-done-v1')"));
-  if (capturar) await captura("placar-" + sufixo);
+  conferir(await js(visivel("#telaFim")), "resultado final abierto");
+  conferir(await js(texto("#fimFrase")) === "3 Juan: acertó 5 de 6.", "resultado final: " + await js(texto("#fimFrase")));
+  dizer("  próximo desafío: " + await js(texto("#fimDesafio")) + " | botón: " + await js(texto("#btnDesafio")));
+  conferir(/^Próximo desafío: ¿qué tal /.test(await js(texto("#fimDesafio"))), "próximo desafío sugerido");
+  conferir(await js("localStorage.getItem('preguntas-biblicas-hechos-v1')") === '{"64":5}', "progreso en localStorage: " + await js("localStorage.getItem('preguntas-biblicas-hechos-v1')"));
+  if (capturar) await captura("resultado-" + sufixo);
 }
 
 async function main() {
   fs.mkdirSync(OUT, { recursive: true });
   for (const f of fs.readdirSync(OUT)) if (f.endsWith(".png")) fs.unlinkSync(path.join(OUT, f));
   await new Promise((r) => servidor.listen(PORTA, "127.0.0.1", r));
-  const perfil = fs.mkdtempSync(path.join(os.tmpdir(), "bible-quiz-edge-"));
+  const perfil = fs.mkdtempSync(path.join(os.tmpdir(), "preguntas-biblicas-edge-"));
   const edge = spawn(EDGE, ["--headless=new", "--disable-gpu", "--hide-scrollbars", "--no-first-run", "--no-default-browser-check",
     `--remote-debugging-port=${DEPURA}`, `--user-data-dir=${perfil}`, "about:blank"], { stdio: "ignore" });
   try {
@@ -153,7 +153,7 @@ async function main() {
     await cdp("Page.enable");
     await cdp("Runtime.enable");
     UA_PC = (await cdp("Browser.getVersion")).userAgent.replace("HeadlessChrome", "Chrome");
-    dizer("Edge: " + (await cdp("Browser.getVersion")).product + " | site em " + ORIGEM);
+    dizer("Edge: " + (await cdp("Browser.getVersion")).product + " | sitio en " + ORIGEM);
     const erros = [];
     ouvintesPermanentes(erros);
 
@@ -163,103 +163,102 @@ async function main() {
     await abrir(ORIGEM);
     await js("localStorage.clear()");
     await abrir(ORIGEM);
-    conferir(await js("document.title") === "Bible Quiz | Wisdom and Knowledge", "título do início: " + await js("document.title"));
-    conferir(await js("document.documentElement.lang") === "en-US", "lang en-US");
-    conferir(/^[A-Z][a-z]+day, [A-Z][a-z]+ \d{1,2}, \d{4} - \d{1,2}:\d\d [AP]M$/.test(await js(texto("#data-hora"))), "barra de data e hora en-US: " + await js(texto("#data-hora")));
-    conferir(await js("document.querySelector('.banner-arc').getAttribute('href')") === "https://www.biblialivre.app.br/quiz-biblico/", "banner roxo leva à versão em português");
-    conferir(await js("document.querySelectorAll('.modos .modo').length") === 4, "4 modos: General, OT, NT, By book");
-    conferir(await js(BOTOES_APPS) === BOTOES_ESPERADO && await js(texto("#t-baixar")) === "Download Bible Quiz for free", "Início: 3 botões de download: " + await js(BOTOES_APPS));
-    conferir(!(await js(visivel("#telaLivros"))), "com JS a lista de livros só abre em 'By book'");
+    conferir(await js("document.title") === "Preguntas Bíblicas | Sabiduría y Conocimiento", "título del inicio: " + await js("document.title"));
+    conferir(await js("document.documentElement.lang") === "es", "lang es");
+    conferir(/^[a-záéíóúñ]+, \d{1,2} de [a-z]+ de \d{4} - \d{1,2}:\d\d/.test(await js(texto("#data-hora"))), "barra de fecha y hora en español: " + await js(texto("#data-hora")));
+    conferir((await js(texto(".edicao"))) === EDICAO, "arriba: " + await js(texto(".edicao")));
+    conferir(await js("document.querySelector('.banner-arc').getAttribute('href')") === "https://www.biblialivre.app.br/quiz-biblico/", "banner morado lleva a la versión en portugués");
+    conferir(await js("document.querySelectorAll('.modos .modo').length") === 4, "4 modos: General, AT, NT, Por libro");
+    conferir(await js(SEM_APPS), "Inicio: sin sección de descarga de apps");
+    conferir(!(await js(visivel("#telaLivros"))), "con JS la lista de libros solo abre en 'Por libro'");
     await captura("inicio-pc");
     await clicar('a[href="#livros"]');
-    conferir(await js("document.querySelectorAll('#telaLivros .livro').length") === 66, "By book: 66 livros");
-    await rodada3Joao("pc", true);
+    conferir(await js("document.querySelectorAll('#telaLivros .livro').length") === 66, "Por libro: 66 libros");
+    await rodada3Juan("pc", false);
     await clicar("#btnOutro");
     await espera(300);
-    conferir(await js("location.pathname + location.hash") === "/bible-quiz/index.html#livros" && await js(texto('.livro-feito[data-num="64"]')) === "✓ 5/6",
-      "Choose another book: volta à lista com '✓ 5/6' em 3 John");
+    conferir(await js("location.pathname + location.hash") === "/preguntas-biblicas/index.html#livros" && await js(texto('.livro-feito[data-num="64"]')) === "✓ 5/6",
+      "Elegir otro libro: vuelve a la lista con '✓ 5/6' en 3 Juan");
     // Geral
     await abrir(ORIGEM + "#quiz/geral");
-    conferir(/^General · 1 of 1,338$/.test(await js(texto("#indicador"))), "General: " + await js(texto("#indicador")));
-    conferir(/^Book: /.test(await js(texto("#livroDaPergunta"))), "General mostra o livro da pergunta: " + await js(texto("#livroDaPergunta")));
+    conferir(/^General · 1 de 1338$/.test(await js(texto("#indicador"))), "General: " + await js(texto("#indicador")));
+    conferir(/^Libro: /.test(await js(texto("#livroDaPergunta"))), "General muestra el libro de la pregunta: " + await js(texto("#livroDaPergunta")));
     await responder(true);
-    conferir(await js(texto("#placar")) === "Correct: 1 of 1", "General: placar depois de 1 certa");
+    conferir(await js(texto("#placar")) === "Aciertos: 1 de 1", "General: marcador después de 1 correcta");
+    // Pergunta com ref próprio (numeração RV1909): Jonás 2:1
+    await abrir(ORIGEM + "jonas/preguntas-de-jonas.html?q=JON-005&dica=1#quiz");
+    conferir(await js(texto("#dicaRef")) === "Jonás 2:1" && await js(texto("#textoDica")) === "Pista: lea Jonás 2:1" && (await js(texto("#dicaTexto"))).length > 20,
+      "pregunta con 'ref' (JON-005): Pista usa " + await js(texto("#dicaRef")));
     // cores
+    await abrir(ORIGEM);
     const seq = [];
     for (let i = 0; i < 4; i++) { await clicar("#btnCor"); seq.push(await js("document.documentElement.getAttribute('data-cor')")); }
-    conferir(seq.join(",") === "azul,vinho,verde,padrao", "botão de cor: " + seq.join(" → "));
+    conferir(seq.join(",") === "azul,vinho,verde,padrao", "botón de color: " + seq.join(" → "));
     await clicar("#btnCor");
-    conferir(await js("localStorage.getItem('arc1911-cor')") === "azul", "cor guardada (mesma chave dos sites em português): azul");
-    await abrir(ORIGEM + "about.html");
-    conferir(await js("document.documentElement.getAttribute('data-cor')") === "azul", "cor continua em outra página");
-    await captura("cor-azul-pc");
+    conferir(await js("localStorage.getItem('arc1911-cor')") === "azul", "color guardado (misma clave de los sitios en portugués): azul");
+    await abrir(ORIGEM + "acerca-de.html");
+    conferir(await js("document.documentElement.getAttribute('data-cor')") === "azul", "el color sigue en otra página");
     await clicar("#btnCor"); await clicar("#btnCor"); await clicar("#btnCor");
-    // About
-    conferir(await js("document.querySelector('main a[href=\"https://github.com/RomuloCSR\"]').textContent") === "Open GitHub", "About: botão Open GitHub");
-    conferir(/Voluntary donations to the ministry via PayPal: rocosari@gmail\.com/.test(await js("document.body.textContent")), "About: linha do PayPal");
-    conferir(!/PIX/.test(await js("document.body.textContent")), "About: sem PIX");
-    conferir(await js(BOTOES_APPS) === BOTOES_ESPERADO && await js(texto("#t-baixar")) === "Download Bible Quiz for free", "About: 3 botões de download: " + await js(BOTOES_APPS));
-    await captura("sobre-pc");
-    // Share no PC: copia
+    // Acerca de
+    conferir(await js("document.querySelector('main a[href=\"https://github.com/RomuloCSR\"]').textContent") === "Abrir GitHub", "Acerca de: botón Abrir GitHub");
+    conferir(!!(await js("document.querySelector('main a[href=\"https://github.com/RomuloCSR/preguntas-biblicas/issues\"]') && 1")), "Acerca de: errores solo por GitHub Issues");
+    conferir(/Donativos voluntarios al ministerio por PayPal: rocosari@gmail\.com/.test(await js("document.body.textContent")), "Acerca de: línea de PayPal");
+    conferir(!/PIX/.test(await js("document.body.textContent")) && await js(SEM_APPS), "Acerca de: sin PIX y sin apps");
+    // Compartir no PC: copia
     await js("window.__copiado=null; navigator.clipboard.writeText=function(t){window.__copiado=t;return Promise.resolve();}");
     await clicar(".js-indicar");
     const cop = await js("window.__copiado") || "";
-    // Só as 3 páginas dos apps são permitidas no texto (dono, 07/12/2026); "releases" e PIX continuam proibidos
-    const REPOS_APPS = ["Android (phone): https://github.com/RomuloCSR/bible-quiz-android-app-apk",
-      "Windows (computer): https://github.com/RomuloCSR/bible-quiz-windows-app",
-      "Linux (computer): https://github.com/RomuloCSR/bible-quiz-linux-app"];
-    const copSemApps = REPOS_APPS.reduce((t, l) => t.split(l + "\n").join(""), cop);
-    conferir(cop.includes("https://www.biblialivre.app.br/bible-quiz/") && cop.includes("PayPal: rocosari@gmail.com")
-      && REPOS_APPS.every(l => cop.includes(l + "\n")) && cop.indexOf(REPOS_APPS[2]) < cop.indexOf("https://www.biblialivre.app.br/bible-quiz/")
-      && !/apk|releases|PIX/i.test(copSemApps),
-      "Share (PC): copiou texto com os 3 apps (antes do site), o link do site e o PayPal, sem 'releases' e sem PIX");
-    conferir(/^Copied!/.test(await js(texto("#aviso-copiado"))), "Share (PC): aviso '" + await js(texto("#aviso-copiado")) + "'");
-    dizer("  texto do Share:\n    " + cop.split("\n").join("\n    "));
-    await abrir(ORIGEM + "privacy-policy.html");
-    conferir(/no ads/.test(await js("document.body.textContent")) && /rocosari@gmail\.com/.test(await js("document.body.textContent")), "Privacy Policy: sem anúncios, contato");
-    await captura("politica-pc");
+    const links = cop.match(/https?:\/\/\S+/g) || [];
+    conferir(links.length === 1 && links[0] === SITE_URL && cop.includes("PayPal: rocosari@gmail.com") && !/apk|releases|github|PIX|Android|Windows|Linux/i.test(cop),
+      "Compartir (PC): solo el enlace del sitio y el PayPal, sin apps");
+    conferir(/^¡Copiado!/.test(await js(texto("#aviso-copiado"))), "Compartir (PC): aviso '" + await js(texto("#aviso-copiado")) + "'");
+    dizer("  texto de Compartir:\n    " + cop.split("\n").join("\n    "));
+    await abrir(ORIGEM + "politica-de-privacidad.html");
+    conferir(/No muestra anuncios/.test(await js("document.body.textContent")) && /rocosari@gmail\.com/.test(await js("document.body.textContent")), "Política de privacidad: sin anuncios, contacto");
+    // 404
+    await abrir(ORIGEM + "404.html");
+    conferir(await js(texto("h1")) === "Página no encontrada" && await js("document.styleSheets.length>0 && document.styleSheets[0].cssRules.length>50"), "404: título y estilos cargados");
     // escuro
-    await abrir(ORIGEM + "john/john-quiz.html#quiz");
+    await abrir(ORIGEM + "juan/preguntas-de-juan.html#quiz");
     await clicar("#btnTema");
-    conferir(await js("document.documentElement.getAttribute('data-modo')") === "escuro" && await js("localStorage.getItem('arc1911-modo')") === "escuro", "modo escuro ligado e guardado");
+    conferir(await js("document.documentElement.getAttribute('data-modo')") === "escuro" && await js("localStorage.getItem('arc1911-modo')") === "escuro", "modo oscuro encendido y guardado");
     await responder(false);
-    await captura("escuro-pc");
     await clicar("#btnTema");
-    conferir(await js("document.documentElement.getAttribute('data-modo')") === "claro", "volta ao modo claro");
+    conferir(await js("document.documentElement.getAttribute('data-modo')") === "claro", "vuelve al modo claro");
 
-    // ===================== Celular 390x844 =====================
-    dizer("\nCelular 390x844");
+    // ===================== Celular 412x915 =====================
+    dizer(`\nCelular ${CEL.w}x${CEL.h}`);
     await tela("celular");
     await abrir(ORIGEM);
     await js("localStorage.clear()");
     await abrir(ORIGEM);
-    conferir(await js("innerWidth") === 390, "largura da tela: " + await js("innerWidth") + " px");
-    conferir(await js("document.documentElement.scrollWidth <= innerWidth"), "sem rolagem para o lado");
+    conferir(await js("innerWidth") === CEL.w, "ancho de la pantalla: " + await js("innerWidth") + " px");
+    conferir(await js("document.documentElement.scrollWidth <= innerWidth"), "sin desplazamiento lateral");
     await captura("inicio-celular");
-    await rodada3Joao("celular", true);
-    await abrir(ORIGEM + "about.html");
-    await captura("sobre-celular");
+    await rodada3Juan("celular", true);
+    await abrir(ORIGEM + "acerca-de.html");
+    conferir(await js("document.documentElement.scrollWidth <= innerWidth"), "Acerca de en el celular sin desplazamiento lateral");
+    await captura("acerca-de-celular");
     await js("window.__enviado=null; Object.defineProperty(navigator,'share',{configurable:true,value:function(d){window.__enviado=d;return Promise.resolve();}})");
     await clicar(".js-indicar");
     const env = await js("window.__enviado") || {};
-    conferir(env.title === "Bible Quiz" && (env.text || "").includes("https://www.biblialivre.app.br/bible-quiz/"),
-      "Share (celular): abriu o compartilhar (navigator.share) com o link");
-    await abrir(ORIGEM + "john/john-quiz.html#quiz");
+    conferir(env.title === "Preguntas Bíblicas" && (env.text || "").includes(SITE_URL),
+      "Compartir (celular): abrió el compartir (navigator.share) con el enlace");
+    await abrir(ORIGEM + "juan/preguntas-de-juan.html#quiz");
     await clicar("#btnTema");
     await responder(true);
-    await captura("escuro-celular");
     await clicar("#btnTema");
-    conferir(await js("document.documentElement.scrollWidth <= innerWidth"), "pergunta no celular sem rolagem para o lado");
+    conferir(await js("document.documentElement.scrollWidth <= innerWidth"), "pregunta en el celular sin desplazamiento lateral");
 
     // ===================== Sem JS =====================
-    dizer("\nSem JavaScript (PC)");
+    dizer("\nSin JavaScript (PC)");
     await tela("pc");
     await cdp("Emulation.setScriptExecutionDisabled", { value: true });
     await abrir(ORIGEM);
-    conferir(await js(visivel("#telaLivros")) && await js("document.querySelectorAll('#telaLivros .livro').length") === 66, "sem JS: os 66 livros aparecem como links");
+    conferir(await js(visivel("#telaLivros")) && await js("document.querySelectorAll('#telaLivros .livro').length") === 66, "sin JS: los 66 libros aparecen como enlaces");
     await cdp("Emulation.setScriptExecutionDisabled", { value: false });
 
-    dizer("\nErros de JavaScript na página: " + erros.length + (erros.length ? " " + erros.join(" | ") : ""));
+    dizer("\nErrores de JavaScript en la página: " + erros.length + (erros.length ? " " + erros.join(" | ") : ""));
     if (erros.length) falhas++;
   } finally {
     try { ws && ws.close(); } catch (e) { /* */ }
