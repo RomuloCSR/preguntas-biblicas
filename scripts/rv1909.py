@@ -60,7 +60,7 @@ def versiculo(rv, vpl, capvers):
     partes = []
     for v in range(ini, fim + 1):
         t = rv.get((vpl, cap, v))
-        if t is None:
+        if not t:  # falta ou linha vazia no VPL: a Pista nunca pode ficar vazia (dono, 09/12)
             return None
         partes.append(t)
     return " ".join(partes)

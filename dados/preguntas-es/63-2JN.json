@@ -1,0 +1,8 @@
+[
+ {"id": "2JN-001", "question": "¿A quién escribe el anciano la segunda carta de Juan?", "options": ["A la señora elegida y a sus hijos", "Al amado Gaio", "A Timoteo"], "correct": "A", "lesson": "Lea 2 Juan 1 y vea el amor en la verdad."},
+ {"id": "2JN-002", "question": "¿De qué se gozó mucho el anciano?", "options": ["De hallar hijos de ella que andan en verdad", "De recibir una ofrenda", "De ver un templo nuevo"], "correct": "A", "lesson": "Lea 2 Juan 1 y vea el mandamiento del Padre."},
+ {"id": "2JN-003", "question": "¿Qué mandamiento, tenido desde el principio, recuerda el anciano a la señora?", "options": ["Que guardemos oro", "Que dejemos la ciudad", "Que nos amemos unos a otros"], "correct": "C", "lesson": "Lea 2 Juan 1 y vea el mandamiento que no es nuevo."},
+ {"id": "2JN-004", "question": "¿Qué es el amor, según 2 Juan 1:6?", "options": ["Hacer fiestas", "Hablar bonito", "Que andemos según sus mandamientos"], "correct": "C", "lesson": "Lea 2 Juan 1 y vea cómo andar en el mandamiento.", "note": "RV1909 dice amor (ARC caridade)."},
+ {"id": "2JN-005", "question": "¿A quién llama el anciano engañador y anticristo?", "options": ["Al que trabaja mucho", "Al que no confiesa que Jesucristo ha venido en carne", "Al que es pobre"], "correct": "B", "lesson": "Lea 2 Juan 1 y vea por qué mirar por nosotros mismos."},
+ {"id": "2JN-006", "question": "¿Por qué el anciano no quiso escribir más por medio de papel y tinta?", "options": ["No sabía escribir", "Esperaba ir y hablar boca a boca", "No tenía dinero"], "correct": "B", "lesson": "Lea 2 Juan 1 y vea el gozo que deseaba cumplido."}
+]

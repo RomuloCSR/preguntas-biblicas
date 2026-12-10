@@ -1,0 +1,8 @@
+[
+ {"id": "PHM-001", "question": "¿Dónde estaba la iglesia saludada en la carta a Filemón?", "options": ["En el templo de Jerusalén", "En la sinagoga", "En la casa de Filemón"], "correct": "C", "lesson": "Lea Filemón 1 y vea a quién escribió Pablo esta carta."},
+ {"id": "PHM-002", "question": "¿Por quién ruega Pablo a Filemón?", "options": ["Por Timoteo", "Por Epafras", "Por Onésimo"], "correct": "C", "lesson": "Lea Filemón 1 y vea el ruego de Pablo hecho por amor."},
+ {"id": "PHM-003", "question": "Pablo dice que Onésimo antes fue inútil. ¿Y ahora?", "options": ["Útil a Filemón y a Pablo", "Rico y famoso", "Todavía más inútil"], "correct": "A", "lesson": "Lea Filemón 1 y vea el cambio en la vida de Onésimo.", "note": "RV1909 dice útil, sin 'muy' (ARC muito útil)."},
+ {"id": "PHM-004", "question": "¿Cómo pide Pablo que Filemón reciba a Onésimo?", "options": ["Como al mismo Pablo", "Como a un extraño", "Como a un enemigo"], "correct": "A", "lesson": "Lea Filemón 1 y vea a Onésimo como hermano amado."},
+ {"id": "PHM-005", "question": "¿Qué dice Pablo sobre algún daño o deuda de Onésimo?", "options": ["Cóbraselo al doble", "Ponlo a mi cuenta", "Llévalo al juez"], "correct": "B", "lesson": "Lea Filemón 1 y vea cómo Pablo se ofreció a pagar."},
+ {"id": "PHM-006", "question": "¿Qué pide Pablo que Filemón le prepare?", "options": ["Un banquete", "Alojamiento", "Un barco"], "correct": "B", "lesson": "Lea Filemón 1 y vea la esperanza de Pablo en las oraciones de la iglesia."}
+]

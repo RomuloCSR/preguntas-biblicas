@@ -1,0 +1,8 @@
+[
+ {"id": "JUD-001", "question": "¿Cómo se presenta Judas al comienzo de la carta?", "options": ["Hermano de Pedro", "Siervo de Jesucristo y hermano de Jacobo", "Hijo de Zebedeo"], "correct": "B", "lesson": "Lea Judas 1 y vea a quiénes escribió Judas.", "note": "RV1909 dice Jacobo (ARC Tiago)."},
+ {"id": "JUD-002", "question": "¿Por qué exhorta Judas a contender eficazmente?", "options": ["Por la tierra de Israel", "Por las riquezas", "Por la fe que ha sido una vez dada a los santos"], "correct": "C", "lesson": "Lea Judas 1 y vea por qué Judas tuvo necesidad de escribir."},
+ {"id": "JUD-003", "question": "¿Quién contendía con el diablo, disputando sobre el cuerpo de Moisés?", "options": ["El arcángel Miguel", "El ángel Gabriel", "El profeta Elías"], "correct": "A", "lesson": "Lea Judas 1 y vea lo que dijo Miguel: El Señor te reprenda."},
+ {"id": "JUD-004", "question": "¿Qué camino, dice Judas, han seguido esos hombres impíos?", "options": ["El camino de Caín", "El camino de Abel", "El camino de Enoc"], "correct": "A", "lesson": "Lea Judas 1 y vea el aviso: ¡Ay de ellos!"},
+ {"id": "JUD-005", "question": "¿Quién, séptimo desde Adam, también profetizó de esos hombres?", "options": ["Noé", "Enoc", "Matusalén"], "correct": "B", "lesson": "Lea Judas 1 y vea la profecía: el Señor es venido con sus santos."},
+ {"id": "JUD-006", "question": "¿Sobre qué deben edificarse los amados, orando por el Espíritu Santo?", "options": ["Sobre las riquezas", "Sobre tradiciones de hombres", "Sobre su santísima fe"], "correct": "C", "lesson": "Lea Judas 1 y vea cómo conservarse en el amor de Dios."}
+]

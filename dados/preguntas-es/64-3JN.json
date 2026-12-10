@@ -1,0 +1,8 @@
+[
+ {"id": "3JN-001", "question": "¿A quién escribe el anciano la tercera carta de Juan?", "options": ["A la señora elegida", "A Diótrefes", "Al muy amado Gaio"], "correct": "C", "lesson": "Lea 3 Juan 1 y vea el amor del anciano en verdad."},
+ {"id": "3JN-002", "question": "¿Qué desea el anciano a Gaio?", "options": ["Que sea prosperado en todas las cosas y tenga salud, como su alma está en prosperidad", "Que se haga rico", "Que se cambie de ciudad"], "correct": "A", "lesson": "Lea 3 Juan 1 y vea lo que el anciano deseaba a Gaio.", "note": "RV1909 dice prosperado en todas cosas (ARC que te vá bem, antes de tudo)."},
+ {"id": "3JN-003", "question": "¿Cuál es el mayor gozo del anciano?", "options": ["Oír que sus hijos andan en la verdad", "Tener muchos bienes", "Ser el primero en la iglesia"], "correct": "A", "lesson": "Lea 3 Juan 1 y vea el testimonio de los hermanos sobre Gaio."},
+ {"id": "3JN-004", "question": "¿Quién amaba tener el primado y no recibía al anciano?", "options": ["Demetrio", "Diótrefes", "Gaio"], "correct": "B", "lesson": "Lea 3 Juan 1 y vea lo que hacía Diótrefes con los hermanos."},
+ {"id": "3JN-005", "question": "¿Qué dice el anciano del que hace bien?", "options": ["Es del mundo", "Es de Dios", "Es más sabio que los demás"], "correct": "B", "lesson": "Lea 3 Juan 1 y vea por qué seguir lo bueno y no lo malo."},
+ {"id": "3JN-006", "question": "¿De quién dan todos testimonio, y aun la misma verdad?", "options": ["De Diótrefes", "De Alejandro", "De Demetrio"], "correct": "C", "lesson": "Lea 3 Juan 1 y vea el testimonio verdadero."}
+]
