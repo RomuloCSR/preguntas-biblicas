@@ -1,0 +1,452 @@
+[
+  {
+    "id": "JOB-001",
+    "livro": "Jó",
+    "pergunta": "Como o texto descreve Jó, homem da terra de Uz?",
+    "opcoes": [
+      "Rico, mas sem temor de Deus",
+      "Rei poderoso de Edom",
+      "Sincero, reto, temente a Deus e desviando-se do mal"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Jó 1:1",
+    "versiculo": "Jó 1:1",
+    "texto": "Havia um homem na terra de Uz, cujo nome era Jó: e era este homem sincero, reto e temente a Deus e desviando-se do mal.",
+    "aprendizado": "Leia Jó 1 e veja quem era Jó antes das provações."
+  },
+  {
+    "id": "JOB-002",
+    "livro": "Jó",
+    "pergunta": "O que Jó fazia depois dos dias de banquete dos seus filhos?",
+    "opcoes": [
+      "Repartia os bens entre eles",
+      "Oferecia holocaustos por eles",
+      "Mandava-os para longe"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Jó 1:5",
+    "versiculo": "Jó 1:5",
+    "texto": "Sucedeu pois que, tendo decorrido o turno de dias de seus banquetes, enviava Jó, e os santificava, e se levantava de madrugada, e oferecia holocaustos segundo o número de todos eles; porque dizia Jó: Porventura pecaram meus filhos, e amaldiçoaram a Deus no seu coração. Assim o fazia Jó continuamente.",
+    "aprendizado": "Leia Jó 1 e veja que Jó fazia assim continuamente."
+  },
+  {
+    "id": "JOB-003",
+    "livro": "Jó",
+    "pergunta": "Que pergunta Satanás fez ao Senhor sobre Jó?",
+    "opcoes": [
+      "Por que Jó é tão pobre?",
+      "Acaso teme Jó a Deus debalde?",
+      "Onde está Jó agora?"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Jó 1:9-10",
+    "versiculo": "Jó 1:9-10",
+    "texto": "9 Então respondeu Satanás ao Senhor, e disse: Acaso teme Jó a Deus debalde? 10 Acaso não o circunvalaste tu a ele, e a sua casa, e a tudo quanto tem? A obra de suas mãos abençoaste e o seu gado está aumentado na terra.",
+    "aprendizado": "Leia Jó 1 e veja o que o texto conta antes de Jó perder tudo."
+  },
+  {
+    "id": "JOB-004",
+    "livro": "Jó",
+    "pergunta": "Segundo Jó 1:3, como era Jó comparado a todos os do oriente?",
+    "opcoes": [
+      "Maior do que todos",
+      "Mais novo do que todos",
+      "Menos conhecido do que todos"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Jó 1:3",
+    "versiculo": "Jó 1:3",
+    "texto": "E era o seu gado sete mil ovelhas, e três mil camelos, e quinhentas juntas de bois, e quinhentas jumentas; era também muitíssima a gente ao seu serviço, de maneira que era este homem maior do que todos os do oriente.",
+    "aprendizado": "Leia Jó 1 e veja que Jó era maior do que todos os do oriente."
+  },
+  {
+    "id": "JOB-005",
+    "livro": "Jó",
+    "pergunta": "O que o texto diz sobre Jó em tudo isto?",
+    "opcoes": [
+      "Não pecou, nem atribuiu a Deus falta alguma",
+      "Pecou contra Deus com raiva",
+      "Fugiu da terra de Uz"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Jó 1:22",
+    "versiculo": "Jó 1:22",
+    "texto": "Em tudo isto Jó não pecou, nem atribuiu a Deus falta alguma.",
+    "aprendizado": "Leia Jó 1 e veja a resposta de Jó às perdas."
+  },
+  {
+    "id": "JOB-006",
+    "livro": "Jó",
+    "pergunta": "De onde Satanás disse que vinha?",
+    "opcoes": [
+      "De rodear a terra e passear por ela",
+      "Do Egito",
+      "Da terra de Uz"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Jó 2:2",
+    "versiculo": "Jó 2:2",
+    "texto": "Então o Senhor disse a Satanás: Donde vens? E respondeu Satanás ao Senhor, e disse: De rodear a terra, e passear por ela.",
+    "aprendizado": "Leia Jó 2 e veja a resposta de Satanás quando o Senhor perguntou de onde ele vinha."
+  },
+  {
+    "id": "JOB-007",
+    "livro": "Jó",
+    "pergunta": "Para que vieram os três amigos de Jó?",
+    "opcoes": [
+      "Para cobrar dívidas",
+      "Para tomar os seus bens",
+      "Para se condoerem dele e o consolarem"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Jó 2:11",
+    "versiculo": "Jó 2:11",
+    "texto": "Ouvindo pois três amigos de Jó todo este mal que tinha vindo sobre ele, vieram cada um do seu lugar; Elifaz o temanita, e Bildade o suhita, e Sofar o naamatita; e concertaram juntamente de virem condoer-se dele, e para o consolarem.",
+    "aprendizado": "Leia Jó 2 e veja quem eram Elifaz, Bildade e Sofar."
+  },
+  {
+    "id": "JOB-008",
+    "livro": "Jó",
+    "pergunta": "Quanto tempo os amigos ficaram com Jó sem dizer palavra?",
+    "opcoes": [
+      "Um dia",
+      "Sete dias e sete noites",
+      "Quarenta dias"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Jó 2:13",
+    "versiculo": "Jó 2:13",
+    "texto": "E se assentaram juntamente com ele na terra, sete dias e sete noites: e nenhum lhe dizia palavra alguma, porque viam que a dor era mui grande.",
+    "aprendizado": "Leia Jó 2 e veja que eles viam que a dor era mui grande."
+  },
+  {
+    "id": "JOB-009",
+    "livro": "Jó",
+    "pergunta": "A que Jó compara os seus dias?",
+    "opcoes": [
+      "À lançadeira do tecelão",
+      "A uma torre forte",
+      "A um rio largo"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Jó 7:6",
+    "versiculo": "Jó 7:6",
+    "texto": "Os meus dias são mais velozes do que a lançadeira do tecelão, e pereceram sem esperança.",
+    "aprendizado": "Leia Jó 7 e veja a queixa de Jó sobre a brevidade da vida."
+  },
+  {
+    "id": "JOB-010",
+    "livro": "Jó",
+    "pergunta": "Com quem Jó disse que falaria?",
+    "opcoes": [
+      "Com o Todo-Poderoso",
+      "Com o rei",
+      "Com os sabeus"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Jó 13:3",
+    "versiculo": "Jó 13:3",
+    "texto": "Mas eu falarei ao Todo-Poderoso, e quero defender-me para com Deus.",
+    "aprendizado": "Leia Jó 13 e veja que Jó disse que falaria ao Todo-Poderoso."
+  },
+  {
+    "id": "JOB-011",
+    "livro": "Jó",
+    "pergunta": "Como Jó descreve o homem nascido da mulher?",
+    "opcoes": [
+      "Forte como o leão",
+      "Rico de dias e de paz",
+      "Curto de dias e farto de inquietação"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Jó 14:1",
+    "versiculo": "Jó 14:1",
+    "texto": "O homem nascido da mulher é curto de dias e farto de inquietação.",
+    "aprendizado": "Leia Jó 14 e veja as palavras de Jó sobre a vida do homem."
+  },
+  {
+    "id": "JOB-012",
+    "livro": "Jó",
+    "pergunta": "Como Jó chamou os amigos que falavam com ele?",
+    "opcoes": [
+      "Sábios verdadeiros",
+      "Irmãos fiéis",
+      "Consoladores molestos"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Jó 16:2",
+    "versiculo": "Jó 16:2",
+    "texto": "Tenho ouvido muitas coisas como estas: todos vós sois consoladores molestos.",
+    "aprendizado": "Leia Jó 16 e veja a resposta de Jó aos seus amigos."
+  },
+  {
+    "id": "JOB-013",
+    "livro": "Jó",
+    "pergunta": "O que Jó afirma saber sobre o seu Redentor?",
+    "opcoes": [
+      "Que ele ainda vai nascer",
+      "Que ele vive",
+      "Que ele o esqueceu"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Jó 19:25",
+    "versiculo": "Jó 19:25",
+    "texto": "Porque eu sei que o meu Redentor vive, e que estará em pé no derradeiro dia sobre o pó.",
+    "aprendizado": "Leia Jó 19 e veja a esperança de Jó no meio do abandono."
+  },
+  {
+    "id": "JOB-014",
+    "livro": "Jó",
+    "pergunta": "O que Jó diz que acontecerá se Deus o provar?",
+    "opcoes": [
+      "Será esquecido",
+      "Sairá como o ouro",
+      "Ficará mais rico"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Jó 23:10",
+    "versiculo": "Jó 23:10",
+    "texto": "Porém ele sabe o meu caminho: prove-me, e sairei como o ouro.",
+    "aprendizado": "Leia Jó 23 e veja que Jó guardou as palavras da boca de Deus."
+  },
+  {
+    "id": "JOB-015",
+    "livro": "Jó",
+    "pergunta": "Segundo Jó 26:7, sobre o que pendura a terra?",
+    "opcoes": [
+      "Sobre colunas de pedra",
+      "Sobre o nada",
+      "Sobre as águas do mar"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Jó 26:7",
+    "versiculo": "Jó 26:7",
+    "texto": "O norte estende sobre o vazio: a terra pendura sobre o nada.",
+    "aprendizado": "Leia Jó 26 e veja como Jó fala do poder de Deus."
+  },
+  {
+    "id": "JOB-016",
+    "livro": "Jó",
+    "pergunta": "Pode a sabedoria ser comprada com ouro fino ou prata?",
+    "opcoes": [
+      "Sim, com muito ouro",
+      "Não, não se dará por ela ouro fino",
+      "Sim, só com prata pesada"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Jó 28:15",
+    "versiculo": "Jó 28:15",
+    "texto": "Não se dará por ela ouro fino, nem se pesará prata em câmbio dela.",
+    "aprendizado": "Leia Jó 28 e veja onde se acha a sabedoria."
+  },
+  {
+    "id": "JOB-017",
+    "livro": "Jó",
+    "pergunta": "O que Deus disse ao homem que é a sabedoria?",
+    "opcoes": [
+      "O temor do Senhor",
+      "Muitas riquezas",
+      "Ter muitos anos"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Jó 28:28",
+    "versiculo": "Jó 28:28",
+    "texto": "Porém disse ao homem: Eis que o temor do Senhor é a sabedoria, e apartar-se do mal, a inteligência.",
+    "aprendizado": "Leia Jó 28 e veja que apartar-se do mal é a inteligência."
+  },
+  {
+    "id": "JOB-018",
+    "livro": "Jó",
+    "pergunta": "Como Jó descreve a ajuda que dava a outros?",
+    "opcoes": [
+      "Fui rei sobre muitos povos",
+      "Fui o olho do cego e os pés do coxo",
+      "Fui juiz dos príncipes"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Jó 29:15",
+    "versiculo": "Jó 29:15",
+    "texto": "Eu fui o olho do cego, como também os pés do coxo:",
+    "aprendizado": "Leia Jó 29 e veja como Jó ajudava o órfão e a viúva."
+  },
+  {
+    "id": "JOB-019",
+    "livro": "Jó",
+    "pergunta": "O que Jó fazia com o estrangeiro e o viandante?",
+    "opcoes": [
+      "Mandava-os embora",
+      "Cobrava-lhes pousada",
+      "Abria-lhes as suas portas"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Jó 31:32",
+    "versiculo": "Jó 31:32",
+    "texto": "O estrangeiro não passava a noite na rua; as minhas portas abria ao viandante.",
+    "aprendizado": "Leia Jó 31 e veja como Jó defende a sua integridade."
+  },
+  {
+    "id": "JOB-020",
+    "livro": "Jó",
+    "pergunta": "Por que Elihu esperou para falar a Jó?",
+    "opcoes": [
+      "Porque estava doente",
+      "Porque os outros tinham mais idade do que ele",
+      "Porque chegou depois de todos"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Jó 32:4",
+    "versiculo": "Jó 32:4",
+    "texto": "Elihu porém esperou que Jó falasse; porque tinham mais idade do que ele.",
+    "aprendizado": "Leia Jó 32 e veja por que a ira de Elihu se acendeu."
+  },
+  {
+    "id": "JOB-021",
+    "livro": "Jó",
+    "pergunta": "O que Elihu diz de Deus em Jó 36:5?",
+    "opcoes": [
+      "Deus está longe dos homens",
+      "Deus é mui grande, contudo a ninguém despreza",
+      "Deus só ouve os reis"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Jó 36:5",
+    "versiculo": "Jó 36:5",
+    "texto": "Eis que Deus é mui grande, contudo a ninguém despreza: grande é em força de coração.",
+    "aprendizado": "Leia Jó 36 e veja que Deus não tira os olhos do justo."
+  },
+  {
+    "id": "JOB-022",
+    "livro": "Jó",
+    "pergunta": "O que Elihu pede a Jó que considere?",
+    "opcoes": [
+      "As maravilhas de Deus",
+      "As riquezas que perdeu",
+      "Os erros dos amigos"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Jó 37:14",
+    "versiculo": "Jó 37:14",
+    "texto": "A isto, ó Jó, inclina os teus ouvidos: põe-te em pé, e considera as maravilhas de Deus.",
+    "aprendizado": "Leia Jó 37 e veja a neve, o trovão e as nuvens que Elihu descreve."
+  },
+  {
+    "id": "JOB-023",
+    "livro": "Jó",
+    "pergunta": "De onde o Senhor respondeu a Jó?",
+    "opcoes": [
+      "De um redemoinho",
+      "De uma sarça ardente",
+      "De um sonho de noite"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Jó 38:1",
+    "versiculo": "Jó 38:1",
+    "texto": "Depois disto o Senhor respondeu a Jó de um redemoinho, e disse:",
+    "aprendizado": "Leia Jó 38 e veja as perguntas que o Senhor fez a Jó."
+  },
+  {
+    "id": "JOB-024",
+    "livro": "Jó",
+    "pergunta": "Que pergunta o Senhor fez a Jó sobre a fundação da terra?",
+    "opcoes": [
+      "Onde estavas tu, quando eu fundava a terra?",
+      "Quem te ensinou a edificar?",
+      "Quantos dias levou a terra?"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Jó 38:4",
+    "versiculo": "Jó 38:4",
+    "texto": "Onde estavas tu, quando eu fundava a terra? faze-mo saber, se tens inteligência.",
+    "aprendizado": "Leia Jó 38 e veja o mar, a luz e a chuva nas perguntas do Senhor."
+  },
+  {
+    "id": "JOB-025",
+    "livro": "Jó",
+    "pergunta": "Segundo Jó 38:7, o que faziam as estrelas da alva quando a terra foi fundada?",
+    "opcoes": [
+      "Choravam em silêncio",
+      "Cantavam juntas alegremente",
+      "Caíam do céu"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Jó 38:7",
+    "versiculo": "Jó 38:7",
+    "texto": "Quando as estrelas da alva juntas alegremente cantavam, e todos os filhos de Deus jubilavam?",
+    "aprendizado": "Leia Jó 38 e veja como o Senhor fala da criação."
+  },
+  {
+    "id": "JOB-026",
+    "livro": "Jó",
+    "pergunta": "Que ave o Senhor cita perguntando quem lhe prepara o alimento?",
+    "opcoes": [
+      "A pomba",
+      "O corvo",
+      "A águia"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Jó 38:41",
+    "versiculo": "Jó 38:41",
+    "texto": "Quem prepara aos corvos o seu alimento, quando os seus pintainhos gritam a Deus e andam vagueando, por não terem de comer?",
+    "aprendizado": "Leia Jó 38 e veja que Deus prepara o alimento dos corvos e dos seus pintainhos."
+  },
+  {
+    "id": "JOB-027",
+    "livro": "Jó",
+    "pergunta": "O que Jó fez com a mão depois que o Senhor falou?",
+    "opcoes": [
+      "Pôs a mão na boca",
+      "Levantou a mão contra os amigos",
+      "Escreveu num livro"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Jó 40:4",
+    "versiculo": "Jó 40:4",
+    "texto": "Eis que sou vil; que te responderia eu? a minha mão ponho na minha boca.",
+    "aprendizado": "Leia Jó 40 e veja que Jó disse: Eis que sou vil."
+  },
+  {
+    "id": "JOB-028",
+    "livro": "Jó",
+    "pergunta": "O que Jó disse ao Senhor no fim do livro?",
+    "opcoes": [
+      "Agora sei mais do que os amigos",
+      "Nunca mais falarei contigo",
+      "Com o ouvido te ouvi, mas agora te vê o meu olho"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Jó 42:5",
+    "versiculo": "Jó 42:5",
+    "texto": "Com o ouvido das orelhas te ouvi, mas agora te vê o meu olho.",
+    "aprendizado": "Leia Jó 42 e veja que Jó reconheceu que Deus tudo pode."
+  },
+  {
+    "id": "JOB-029",
+    "livro": "Jó",
+    "pergunta": "Quando o Senhor virou o cativeiro de Jó?",
+    "opcoes": [
+      "Quando ele orava pelos seus amigos",
+      "Quando ele ofereceu ouro",
+      "Quando os amigos foram embora"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Jó 42:10",
+    "versiculo": "Jó 42:10",
+    "texto": "E o Senhor virou o cativeiro de Jó, quando orava pelos seus amigos: e o Senhor acrescentou a Jó outro tanto em dobro, a tudo quanto de antes possuía.",
+    "aprendizado": "Leia Jó 42 e veja que o Senhor deu a Jó em dobro."
+  },
+  {
+    "id": "JOB-030",
+    "livro": "Jó",
+    "pergunta": "Quanto tempo Jó viveu depois disto?",
+    "opcoes": [
+      "Setenta anos",
+      "Trezentos anos",
+      "Cento e quarenta anos"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Jó 42:16-17",
+    "versiculo": "Jó 42:16-17",
+    "texto": "16 E depois disto viveu Jó cento e quarenta anos: e viu a seus filhos, e aos filhos de seus filhos, até à quarta geração. 17 Então morreu Jó, velho e farto de dias.",
+    "aprendizado": "Leia Jó 42 e veja que Jó morreu velho e farto de dias."
+  }
+]

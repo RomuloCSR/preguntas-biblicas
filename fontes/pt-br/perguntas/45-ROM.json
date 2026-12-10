@@ -1,0 +1,302 @@
+[
+  {
+    "id": "ROM-001",
+    "livro": "Romanos",
+    "pergunta": "A quem Paulo escreveu esta carta?",
+    "opcoes": [
+      "Aos que estão em Roma",
+      "Às igrejas da Galácia",
+      "Aos de Corinto"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Rm 1:7",
+    "versiculo": "Romanos 1:7",
+    "texto": "A todos os que estais em Roma, amados de Deus, chamados santos: Graça e paz de Deus nosso pai, e do Senhor Jesus Cristo.",
+    "aprendizado": "Leia Romanos 1 e veja a saudação de Paulo aos amados de Deus em Roma."
+  },
+  {
+    "id": "ROM-002",
+    "livro": "Romanos",
+    "pergunta": "Por que Paulo não se envergonhava do evangelho de Cristo?",
+    "opcoes": [
+      "Porque era fácil de entender",
+      "Porque é o poder de Deus para salvação",
+      "Porque os romanos o aprovavam"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Rm 1:16",
+    "versiculo": "Romanos 1:16",
+    "texto": "Porque não me envergonho do evangelho de Cristo, pois é o poder de Deus para salvação a todo aquele que crê; primeiro ao judeu, e também ao grego.",
+    "aprendizado": "Leia Romanos 1 e veja que o evangelho é para todo aquele que crê."
+  },
+  {
+    "id": "ROM-003",
+    "livro": "Romanos",
+    "pergunta": "Segundo o que está escrito, de que viverá o justo?",
+    "opcoes": [
+      "Das suas obras",
+      "Da lei",
+      "Da fé"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Rm 1:17",
+    "versiculo": "Romanos 1:17",
+    "texto": "Porque nele se descobre a justiça de Deus de fé em fé, como está escrito: Mas o justo viverá da fé.",
+    "aprendizado": "Leia Romanos 1 e veja como a justiça de Deus se descobre no evangelho."
+  },
+  {
+    "id": "ROM-004",
+    "livro": "Romanos",
+    "pergunta": "Segundo Paulo, quem pecou e está destituído da glória de Deus?",
+    "opcoes": [
+      "Todos",
+      "Só os gentios",
+      "Só os que não iam ao templo"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Rm 3:23",
+    "versiculo": "Romanos 3:23",
+    "texto": "Porque todos pecaram e destituídos estão da glória de Deus;",
+    "aprendizado": "Leia Romanos 3 e veja como Deus justifica pela fé em Jesus Cristo."
+  },
+  {
+    "id": "ROM-005",
+    "livro": "Romanos",
+    "pergunta": "Que foi imputado a Abraão como justiça?",
+    "opcoes": [
+      "A sua circuncisão",
+      "Ter crido a Deus",
+      "As suas muitas ofertas"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Rm 4:3",
+    "versiculo": "Romanos 4:3",
+    "texto": "Pois, que diz a Escritura? Creu Abraão a Deus, e isso lhe foi imputado como justiça.",
+    "aprendizado": "Leia Romanos 4 e veja o exemplo da fé de Abraão."
+  },
+  {
+    "id": "ROM-006",
+    "livro": "Romanos",
+    "pergunta": "Sendo justificados pela fé, que temos com Deus?",
+    "opcoes": [
+      "Medo",
+      "Uma dívida",
+      "Paz"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Rm 5:1",
+    "versiculo": "Romanos 5:1",
+    "texto": "Sendo pois justificados pela fé, temos paz com Deus, por nosso Senhor Jesus Cristo;",
+    "aprendizado": "Leia Romanos 5 e veja o que temos por nosso Senhor Jesus Cristo."
+  },
+  {
+    "id": "ROM-007",
+    "livro": "Romanos",
+    "pergunta": "Como Deus recomenda o seu amor para conosco?",
+    "opcoes": [
+      "Cristo morreu por nós, sendo nós ainda pecadores",
+      "Dando riquezas aos bons",
+      "Esperando que fôssemos perfeitos"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Rm 5:8",
+    "versiculo": "Romanos 5:8",
+    "texto": "Mas Deus recomenda o seu amor para conosco, em que Cristo morreu por nós, sendo nós ainda pecadores.",
+    "aprendizado": "Leia Romanos 5 e veja o grande amor de Deus por nós."
+  },
+  {
+    "id": "ROM-008",
+    "livro": "Romanos",
+    "pergunta": "Qual é o dom gratuito de Deus?",
+    "opcoes": [
+      "Uma vida sem trabalho",
+      "A vida eterna, por Cristo Jesus",
+      "O salário do pecado"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Rm 6:23",
+    "versiculo": "Romanos 6:23",
+    "texto": "Porque o salário do pecado é a morte, mas o dom gratuito de Deus é a vida eterna, por Cristo Jesus nosso Senhor.",
+    "aprendizado": "Leia Romanos 6 e veja a diferença entre o salário do pecado e o dom de Deus."
+  },
+  {
+    "id": "ROM-009",
+    "livro": "Romanos",
+    "pergunta": "Segundo Paulo, o que não há para os que estão em Cristo Jesus e não andam segundo a carne?",
+    "opcoes": [
+      "Lutas",
+      "Tristeza",
+      "Nenhuma condenação"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Rm 8:1",
+    "versiculo": "Romanos 8:1",
+    "texto": "Assim que agora nenhuma condenação há para os que estão em Cristo Jesus, que não andam segundo a carne, mas segundo o espírito.",
+    "aprendizado": "Leia Romanos 8 e veja a vida segundo o espírito."
+  },
+  {
+    "id": "ROM-010",
+    "livro": "Romanos",
+    "pergunta": "Para quem todas as coisas contribuem juntamente para o bem?",
+    "opcoes": [
+      "Para os que amam a Deus",
+      "Para os mais ricos",
+      "Para os que nunca erram"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Rm 8:28",
+    "versiculo": "Romanos 8:28",
+    "texto": "E sabemos que todas as coisas contribuem juntamente para o bem daqueles que amam a Deus, daqueles que são chamados por seu decreto.",
+    "aprendizado": "Leia Romanos 8 e veja a esperança dos que são chamados por Deus."
+  },
+  {
+    "id": "ROM-011",
+    "livro": "Romanos",
+    "pergunta": "Segundo Paulo, o que nos poderá separar do amor de Deus que está em Cristo?",
+    "opcoes": [
+      "Só a morte",
+      "Nada: nem a morte, nem a vida, nem alguma outra criatura",
+      "Só os principados"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Rm 8:38-39",
+    "versiculo": "Romanos 8:38-39",
+    "texto": "38 Porque estou certo de que, nem a morte, nem a vida, nem os anjos, nem os principados, nem as potestades, nem o presente, nem o porvir, 39 Nem a altura, nem a profundidade, nem alguma outra criatura nos poderá separar do amor de Deus, que está em Cristo Jesus nosso Senhor.",
+    "aprendizado": "Leia Romanos 8 e veja que nada nos separa do amor de Deus."
+  },
+  {
+    "id": "ROM-012",
+    "livro": "Romanos",
+    "pergunta": "Que acontece a quem confessa ao Senhor Jesus e crê que Deus o ressuscitou?",
+    "opcoes": [
+      "Fica livre de toda prova",
+      "Torna-se perfeito logo",
+      "Será salvo"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Rm 10:9",
+    "versiculo": "Romanos 10:9",
+    "texto": "A saber: Se com a tua boca confessares ao Senhor Jesus, e em teu coração creres que Deus o ressuscitou dos mortos, serás salvo.",
+    "aprendizado": "Leia Romanos 10 e veja o que dizem a boca e o coração de quem crê."
+  },
+  {
+    "id": "ROM-013",
+    "livro": "Romanos",
+    "pergunta": "Segundo Paulo, de onde vem a fé?",
+    "opcoes": [
+      "Do ouvir a palavra de Deus",
+      "Do ver milagres",
+      "Dos sonhos"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Rm 10:17",
+    "versiculo": "Romanos 10:17",
+    "texto": "De modo que a fé é pelo ouvir, e o ouvir pela palavra de Deus.",
+    "aprendizado": "Leia Romanos 10 e veja por que é preciso anunciar a palavra."
+  },
+  {
+    "id": "ROM-014",
+    "livro": "Romanos",
+    "pergunta": "Em vez de se conformar com este mundo, que Paulo pede?",
+    "opcoes": [
+      "Fugir das cidades",
+      "Transformar-se pela renovação do entendimento",
+      "Imitar os costumes de Roma"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Rm 12:2",
+    "versiculo": "Romanos 12:2",
+    "texto": "E não vos conformeis com este mundo, mas transformai-vos pela renovação do vosso entendimento, para que experimenteis qual seja a boa, agradável, e perfeita vontade de Deus.",
+    "aprendizado": "Leia Romanos 12 e veja qual é a boa, agradável e perfeita vontade de Deus."
+  },
+  {
+    "id": "ROM-015",
+    "livro": "Romanos",
+    "pergunta": "Que pede Paulo para com os que choram?",
+    "opcoes": [
+      "Que os evitemos",
+      "Que os corrijamos",
+      "Que choremos com eles"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Rm 12:15",
+    "versiculo": "Romanos 12:15",
+    "texto": "Alegrai-vos com os que se alegram; e chorai com os que choram;",
+    "aprendizado": "Leia Romanos 12 e veja como viver em amor uns com os outros."
+  },
+  {
+    "id": "ROM-016",
+    "livro": "Romanos",
+    "pergunta": "Como Paulo ensina a vencer o mal?",
+    "opcoes": [
+      "Com o bem",
+      "Com vingança",
+      "Com silêncio"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Rm 12:21",
+    "versiculo": "Romanos 12:21",
+    "texto": "Não te deixes vencer do mal, mas vence o mal com o bem.",
+    "aprendizado": "Leia Romanos 12 e veja como tratar quem nos faz mal."
+  },
+  {
+    "id": "ROM-017",
+    "livro": "Romanos",
+    "pergunta": "Segundo Paulo, qual é o cumprimento da lei?",
+    "opcoes": [
+      "Os sacrifícios",
+      "O amor",
+      "O jejum"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Rm 13:10",
+    "versiculo": "Romanos 13:10",
+    "texto": "O amor não faz mal ao próximo. De modo que o cumprimento da lei é o amor.",
+    "aprendizado": "Leia Romanos 13 e veja que o amor não faz mal ao próximo."
+  },
+  {
+    "id": "ROM-018",
+    "livro": "Romanos",
+    "pergunta": "Para que foram escritas as coisas que de antes foram escritas?",
+    "opcoes": [
+      "Para condenar o povo",
+      "Só para os sábios",
+      "Para nosso ensino, para termos esperança"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Rm 15:4",
+    "versiculo": "Romanos 15:4",
+    "texto": "Porque todas as coisas que de antes foram escritas, para nosso ensino foram escritas, para que pela paciência e consolação das Escrituras tenhamos esperança.",
+    "aprendizado": "Leia Romanos 15 e veja a consolação que as Escrituras dão."
+  },
+  {
+    "id": "ROM-019",
+    "livro": "Romanos",
+    "pergunta": "Que irmã Paulo recomendou, que servia na igreja em Cenchrea?",
+    "opcoes": [
+      "Febe",
+      "Lídia",
+      "Priscila"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Rm 16:1",
+    "versiculo": "Romanos 16:1",
+    "texto": "Recomendo-vos pois Febe, nossa irmã, a qual serve na igreja que está em Cenchrea.",
+    "aprendizado": "Leia Romanos 16 e veja os muitos irmãos e irmãs que Paulo saudou."
+  },
+  {
+    "id": "ROM-020",
+    "livro": "Romanos",
+    "pergunta": "Quem escreveu esta carta com a sua mão e também saudou os irmãos?",
+    "opcoes": [
+      "Lucas",
+      "Tércio",
+      "Silas"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Rm 16:22",
+    "versiculo": "Romanos 16:22",
+    "texto": "Eu, Tércio, que esta carta escrevi, vos saúdo no Senhor.",
+    "aprendizado": "Leia Romanos 16 e veja as saudações no fim da carta."
+  }
+]

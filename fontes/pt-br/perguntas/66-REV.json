@@ -1,0 +1,452 @@
+[
+  {
+    "id": "REV-001",
+    "livro": "Apocalipse",
+    "pergunta": "Em que ilha João estava quando teve a revelação?",
+    "opcoes": [
+      "Na ilha chamada Patmos",
+      "Na ilha de Creta",
+      "Na ilha de Chipre"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Ap 1:9",
+    "versiculo": "Apocalipse 1:9",
+    "texto": "Eu, João, que também sou vosso irmão, e companheiro na aflição, e no reino, e paciência de Jesus Cristo, estava na ilha chamada Patmos, por causa da palavra de Deus, e pelo testemunho de Jesus Cristo.",
+    "aprendizado": "Leia Apocalipse 1 e veja por que João estava ali."
+  },
+  {
+    "id": "REV-002",
+    "livro": "Apocalipse",
+    "pergunta": "Qual destas cidades está entre as igrejas a que João devia enviar o livro?",
+    "opcoes": [
+      "Laodiceia",
+      "Jerusalém",
+      "Antioquia"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Ap 1:11",
+    "versiculo": "Apocalipse 1:11",
+    "texto": "Que dizia: O que vês, escreve-o num livro, e envia-o às sete igrejas que estão na Ásia: a Éfeso, e a Esmirna, e a Pérgamo, e a Tiatira, e a Sardo, e a Filadélfia, e a Laodiceia.",
+    "aprendizado": "Leia Apocalipse 1 e veja os nomes das igrejas que estão na Ásia."
+  },
+  {
+    "id": "REV-003",
+    "livro": "Apocalipse",
+    "pergunta": "Quando João caiu como morto, o que ouviu daquele que pôs sobre ele a destra?",
+    "opcoes": [
+      "Levanta-te e foge",
+      "Cala-te",
+      "Não temas"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Ap 1:17",
+    "versiculo": "Apocalipse 1:17",
+    "texto": "E eu, quando o vi, caí a seus pés como morto; e ele pôs sobre mim a sua destra, dizendo-me: Não temas; Eu sou o primeiro e o derradeiro;",
+    "aprendizado": "Leia Apocalipse 1 e veja quem é o primeiro e o derradeiro."
+  },
+  {
+    "id": "REV-004",
+    "livro": "Apocalipse",
+    "pergunta": "O que Jesus tinha contra a igreja em Éfeso?",
+    "opcoes": [
+      "Que não trabalhava",
+      "Que deixou a sua primeira caridade",
+      "Que era muito pobre"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Ap 2:4",
+    "versiculo": "Apocalipse 2:4",
+    "texto": "Porém tenho contra ti que deixaste a tua primeira caridade.",
+    "aprendizado": "Leia Apocalipse 2 e veja o chamado a lembrar e arrepender-se."
+  },
+  {
+    "id": "REV-005",
+    "livro": "Apocalipse",
+    "pergunta": "O que Jesus promete à igreja em Esmirna, se for fiel até à morte?",
+    "opcoes": [
+      "Muitas riquezas",
+      "A coroa da vida",
+      "Um grande templo"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Ap 2:10",
+    "versiculo": "Apocalipse 2:10",
+    "texto": "Nada temas das coisas que hás de padecer. Eis que o diabo lançará alguns de vós na prisão, para que sejais tentados; e tereis tribulação de dez dias. Sê fiel até à morte, e dar-te-ei a coroa da vida.",
+    "aprendizado": "Leia Apocalipse 2 e veja as palavras ditas à igreja em Esmirna."
+  },
+  {
+    "id": "REV-006",
+    "livro": "Apocalipse",
+    "pergunta": "O que Jesus promete dar ao que vencer, na carta a Pérgamo?",
+    "opcoes": [
+      "Uma espada de ouro",
+      "Um trono em Pérgamo",
+      "Do maná escondido e um seixo branco com um novo nome"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Ap 2:17",
+    "versiculo": "Apocalipse 2:17",
+    "texto": "Quem tem ouvidos, ouça o que o Espírito diz às igrejas: Ao que vencer darei eu a comer do maná escondido, e dar-lhe-ei um seixo branco, e um novo nome escrito no seixo, o qual ninguém conhece senão aquele que o recebe.",
+    "aprendizado": "Leia Apocalipse 2 e veja o que o Espírito diz às igrejas."
+  },
+  {
+    "id": "REV-007",
+    "livro": "Apocalipse",
+    "pergunta": "O que Jesus pôs diante da igreja em Filadélfia?",
+    "opcoes": [
+      "Uma porta aberta que ninguém pode cerrar",
+      "Um muro alto",
+      "Um rio largo"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Ap 3:8",
+    "versiculo": "Apocalipse 3:8",
+    "texto": "Eu sei as tuas obras: eis que diante de ti pus uma porta aberta, e ninguém a pode cerrar: porque tens pouca força, e guardaste a minha palavra, e não negaste o meu nome.",
+    "aprendizado": "Leia Apocalipse 3 e veja a igreja que guardou a palavra."
+  },
+  {
+    "id": "REV-008",
+    "livro": "Apocalipse",
+    "pergunta": "Como Jesus descreve as obras da igreja em Laodiceia?",
+    "opcoes": [
+      "Muito quente",
+      "Muito fria",
+      "Nem fria nem quente: morna"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Ap 3:15-16",
+    "versiculo": "Apocalipse 3:15-16",
+    "texto": "15 Eu sei as tuas obras, que nem és frio nem quente: oxalá foras frio ou quente! 16 Assim, pois que és morno, e nem és frio nem quente, vomitar-te-ei da minha boca.",
+    "aprendizado": "Leia Apocalipse 3 e veja o conselho de Jesus a essa igreja."
+  },
+  {
+    "id": "REV-009",
+    "livro": "Apocalipse",
+    "pergunta": "O que Jesus promete a quem ouvir a sua voz e abrir a porta?",
+    "opcoes": [
+      "Entrará em sua casa e cearão juntos",
+      "Mandará um anjo",
+      "Dará ouro"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Ap 3:20",
+    "versiculo": "Apocalipse 3:20",
+    "texto": "Eis que estou à porta, e bato: se alguém ouvir a minha voz, e abrir a porta, entrarei em sua casa, e com ele cearei, e ele comigo.",
+    "aprendizado": "Leia Apocalipse 3 e veja quem está à porta e bate."
+  },
+  {
+    "id": "REV-010",
+    "livro": "Apocalipse",
+    "pergunta": "Quantos anciãos João viu assentados ao redor do trono?",
+    "opcoes": [
+      "Doze",
+      "Vinte e quatro",
+      "Setenta"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Ap 4:4",
+    "versiculo": "Apocalipse 4:4",
+    "texto": "E ao redor do trono havia vinte e quatro tronos; e vi assentados sobre os tronos vinte e quatro anciãos vestidos de vestidos brancos; e tinham sobre suas cabeças coroas de ouro.",
+    "aprendizado": "Leia Apocalipse 4 e veja como era o trono no céu."
+  },
+  {
+    "id": "REV-011",
+    "livro": "Apocalipse",
+    "pergunta": "O que os quatro animais diziam, sem descansar de dia e de noite?",
+    "opcoes": [
+      "Santo, Santo, Santo é o Senhor Deus, o Todo-Poderoso",
+      "Ai, ai dos que habitam na terra",
+      "Vem, e vê"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Ap 4:8",
+    "versiculo": "Apocalipse 4:8",
+    "texto": "E os quatro animais tinham cada um de per si seis asas ao redor, e por dentro estavam cheios de olhos; e não descansam nem de dia nem de noite, dizendo: Santo, Santo, Santo é o Senhor Deus, o Todo-Poderoso, que era, e que é, e que há de vir.",
+    "aprendizado": "Leia Apocalipse 4 e veja a adoração ao redor do trono."
+  },
+  {
+    "id": "REV-012",
+    "livro": "Apocalipse",
+    "pergunta": "Por que João chorava muito, diante do livro selado?",
+    "opcoes": [
+      "Porque o livro se perdeu",
+      "Porque ninguém foi achado digno de abrir o livro",
+      "Porque estava com fome"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Ap 5:4",
+    "versiculo": "Apocalipse 5:4",
+    "texto": "E eu chorava muito, porque ninguém fora achado digno de abrir o livro, nem de o ler, nem de olhar para ele.",
+    "aprendizado": "Leia Apocalipse 5 e veja quem foi achado digno de abrir o livro."
+  },
+  {
+    "id": "REV-013",
+    "livro": "Apocalipse",
+    "pergunta": "Quem, disse um dos anciãos, venceu para abrir o livro e os sete selos?",
+    "opcoes": [
+      "Um anjo forte",
+      "O próprio João",
+      "O Leão da tribo de Judá, a raiz de Davi"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Ap 5:5",
+    "versiculo": "Apocalipse 5:5",
+    "texto": "E disse-me um dos anciãos: Não chores: eis aqui, o Leão da tribo de Judá, a raiz de Davi, que venceu, para abrir o livro e desatar os seus sete selos.",
+    "aprendizado": "Leia Apocalipse 5 e veja o Cordeiro que tomou o livro."
+  },
+  {
+    "id": "REV-014",
+    "livro": "Apocalipse",
+    "pergunta": "Segundo o texto, o que são as salvas de ouro cheias de incenso?",
+    "opcoes": [
+      "As orações dos santos",
+      "As riquezas do mundo",
+      "As lágrimas de João"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Ap 5:8",
+    "versiculo": "Apocalipse 5:8",
+    "texto": "E, havendo tomado o livro, os quatro animais e os vinte e quatro anciãos prostraram-se diante do Cordeiro, tendo todos eles harpas e salvas de ouro cheias de incenso, que são as orações dos santos.",
+    "aprendizado": "Leia Apocalipse 5 e veja o novo cântico ao Cordeiro."
+  },
+  {
+    "id": "REV-015",
+    "livro": "Apocalipse",
+    "pergunta": "De onde era a grande multidão que estava diante do trono, de vestidos brancos?",
+    "opcoes": [
+      "Somente de Israel",
+      "De todas as nações, tribos, povos e línguas",
+      "Somente de Roma"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Ap 7:9",
+    "versiculo": "Apocalipse 7:9",
+    "texto": "Depois destas coisas olhei, e eis aqui uma multidão, a qual ninguém podia contar, de todas as nações, e tribos, e povos, e línguas, que estavam diante do trono, e perante o Cordeiro, trajando vestidos brancos e com palmas nas suas mãos:",
+    "aprendizado": "Leia Apocalipse 7 e veja o louvor da grande multidão."
+  },
+  {
+    "id": "REV-016",
+    "livro": "Apocalipse",
+    "pergunta": "O que o texto diz da grande multidão diante do trono?",
+    "opcoes": [
+      "Terão de lutar sempre",
+      "Não mais terão fome, nem mais terão sede",
+      "Voltarão para a terra"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Ap 7:16",
+    "versiculo": "Apocalipse 7:16",
+    "texto": "Não mais terão fome, nem mais terão sede; nem sol nem calma alguma cairá sobre eles.",
+    "aprendizado": "Leia Apocalipse 7 e veja quem os apascentará."
+  },
+  {
+    "id": "REV-017",
+    "livro": "Apocalipse",
+    "pergunta": "O que houve no céu quando foi aberto o sétimo selo?",
+    "opcoes": [
+      "Uma grande festa",
+      "Silêncio quase por meia hora",
+      "Um grande cântico"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Ap 8:1",
+    "versiculo": "Apocalipse 8:1",
+    "texto": "E, havendo aberto o sétimo selo, fez-se silêncio no céu quase por meia hora.",
+    "aprendizado": "Leia Apocalipse 8 e veja o incenso com as orações dos santos."
+  },
+  {
+    "id": "REV-018",
+    "livro": "Apocalipse",
+    "pergunta": "O que João comeu, que foi doce na boca e amargo no ventre?",
+    "opcoes": [
+      "Um pão do céu",
+      "O livrinho que estava na mão do anjo",
+      "Um fruto da árvore"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Ap 10:9-10",
+    "versiculo": "Apocalipse 10:9-10",
+    "texto": "9 E fui ao anjo, dizendo-lhe: Dá-me o livrinho. E ele disse-me: Toma-o, e come-o, e fará amargo o teu ventre, porém na tua boca será doce como mel. 10 E tomei o livrinho da mão do anjo, e comi-o; e na minha boca era doce como mel; e, havendo-o comido, o meu ventre ficou amargo.",
+    "aprendizado": "Leia Apocalipse 10 e veja o que João devia fazer depois."
+  },
+  {
+    "id": "REV-019",
+    "livro": "Apocalipse",
+    "pergunta": "O que disseram as grandes vozes no céu, quando tocou o sétimo anjo?",
+    "opcoes": [
+      "É caída Babilônia",
+      "Os reinos do mundo tornaram-se no reino de nosso Senhor e do seu Cristo",
+      "Vem, e vê"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Ap 11:15",
+    "versiculo": "Apocalipse 11:15",
+    "texto": "E tocou o sétimo anjo a sua trombeta, e houve no céu grandes vozes, que diziam: Os reinos do mundo tornaram-se no reino de nosso Senhor e do seu Cristo, e ele reinará para todo o sempre.",
+    "aprendizado": "Leia Apocalipse 11 e veja a adoração dos vinte e quatro anciãos."
+  },
+  {
+    "id": "REV-020",
+    "livro": "Apocalipse",
+    "pergunta": "Quem, com os seus anjos, batalhava contra o dragão no céu?",
+    "opcoes": [
+      "Miguel",
+      "Gabriel",
+      "João"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Ap 12:7",
+    "versiculo": "Apocalipse 12:7",
+    "texto": "E houve batalha no céu: Miguel e os seus anjos batalhavam contra o dragão, e batalhava o dragão e os seus anjos;",
+    "aprendizado": "Leia Apocalipse 12 e veja a batalha no céu."
+  },
+  {
+    "id": "REV-021",
+    "livro": "Apocalipse",
+    "pergunta": "Como os irmãos venceram o acusador, segundo o texto?",
+    "opcoes": [
+      "Pelo sangue do Cordeiro e pela palavra do seu testemunho",
+      "Com espadas e lanças",
+      "Com ouro e prata"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Ap 12:11",
+    "versiculo": "Apocalipse 12:11",
+    "texto": "E eles o venceram pelo sangue do Cordeiro e pela palavra do seu testemunho; e não amaram as suas vidas até à morte.",
+    "aprendizado": "Leia Apocalipse 12 e veja a grande voz que se ouviu no céu."
+  },
+  {
+    "id": "REV-022",
+    "livro": "Apocalipse",
+    "pergunta": "O que tinha o anjo que voava pelo meio do céu, para proclamar aos que habitam na terra?",
+    "opcoes": [
+      "Uma espada",
+      "Uma balança",
+      "O evangelho eterno"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Ap 14:6",
+    "versiculo": "Apocalipse 14:6",
+    "texto": "E vi outro anjo voar pelo meio do céu, e tinha o evangelho eterno, para proclamá-lo aos que habitam sobre a terra, e a toda a nação, e tribo, e língua, e povo.",
+    "aprendizado": "Leia Apocalipse 14 e veja o chamado: Temei a Deus, e dai-lhe glória."
+  },
+  {
+    "id": "REV-023",
+    "livro": "Apocalipse",
+    "pergunta": "Que cântico cantavam os vitoriosos junto ao mar de vidro?",
+    "opcoes": [
+      "O cântico de Davi e de Salomão",
+      "Um cântico sem palavras",
+      "O cântico de Moisés e o cântico do Cordeiro"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Ap 15:3",
+    "versiculo": "Apocalipse 15:3",
+    "texto": "E cantavam o cântico de Moisés, o servo de Deus, e o cântico do Cordeiro, dizendo: Grandes e maravilhosas são as tuas obras, Senhor Deus Todo-Poderoso! justos e verdadeiros são os teus caminhos, ó Rei dos santos.",
+    "aprendizado": "Leia Apocalipse 15 e veja as obras grandes e maravilhosas de Deus."
+  },
+  {
+    "id": "REV-024",
+    "livro": "Apocalipse",
+    "pergunta": "O que dizia a outra voz do céu ao povo de Deus, sobre a grande Babilônia?",
+    "opcoes": [
+      "Fica nela, povo meu",
+      "Edifica-a de novo",
+      "Sai dela, povo meu"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Ap 18:4",
+    "versiculo": "Apocalipse 18:4",
+    "texto": "E ouvi outra voz do céu, que dizia: Sai dela, povo meu, para que não sejas participante dos seus pecados, e para que não recebas das suas pragas.",
+    "aprendizado": "Leia Apocalipse 18 e veja por que sair dela."
+  },
+  {
+    "id": "REV-025",
+    "livro": "Apocalipse",
+    "pergunta": "Que nome está escrito no vestido e na coxa do que estava sobre o cavalo branco?",
+    "opcoes": [
+      "Rei dos reis, e Senhor dos senhores",
+      "Rei de Salém",
+      "Mestre de Israel"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Ap 19:16",
+    "versiculo": "Apocalipse 19:16",
+    "texto": "E no vestido e na sua coxa tem escrito este nome: Rei dos reis, e Senhor dos senhores.",
+    "aprendizado": "Leia Apocalipse 19 e veja o cavaleiro chamado Fiel e Verdadeiro."
+  },
+  {
+    "id": "REV-026",
+    "livro": "Apocalipse",
+    "pergunta": "Segundo o texto, como foram julgados os mortos diante do grande trono branco?",
+    "opcoes": [
+      "Segundo as suas obras, pelo que estava escrito nos livros",
+      "Segundo a sua riqueza",
+      "Segundo o seu nome de família"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Ap 20:12",
+    "versiculo": "Apocalipse 20:12",
+    "texto": "E vi os mortos, grandes e pequenos, que estavam diante de Deus; e abriram-se os livros; e abriu-se outro livro, que é o da vida; e os mortos foram julgados pelas coisas que estavam escritas nos livros, segundo as suas obras.",
+    "aprendizado": "Leia Apocalipse 20 e veja os livros que foram abertos."
+  },
+  {
+    "id": "REV-027",
+    "livro": "Apocalipse",
+    "pergunta": "O que disse o que estava assentado sobre o trono, em Apocalipse 21:5?",
+    "opcoes": [
+      "Está tudo perdido",
+      "Eis que faço novas todas as coisas",
+      "Esperai mil anos"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Ap 21:5",
+    "versiculo": "Apocalipse 21:5",
+    "texto": "E o que estava assentado sobre o trono disse: Eis que faço novas todas as coisas. E disse-me: Escreve: porque estas palavras são verdadeiras e fiéis.",
+    "aprendizado": "Leia Apocalipse 21 e veja o novo céu e a nova terra."
+  },
+  {
+    "id": "REV-028",
+    "livro": "Apocalipse",
+    "pergunta": "Por que a cidade não necessita de sol nem de lua?",
+    "opcoes": [
+      "Porque fica debaixo da terra",
+      "Porque tem muitas candeias",
+      "Porque a glória de Deus a tem alumiado, e o Cordeiro é a sua lâmpada"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Ap 21:23",
+    "versiculo": "Apocalipse 21:23",
+    "texto": "E a cidade não necessita de sol nem de lua, para que nela resplandeçam, porque a glória de Deus a tem alumiado, e o Cordeiro é a sua lâmpada.",
+    "aprendizado": "Leia Apocalipse 21 e veja como é a santa cidade, a nova Jerusalém."
+  },
+  {
+    "id": "REV-029",
+    "livro": "Apocalipse",
+    "pergunta": "O que João viu proceder do trono de Deus e do Cordeiro?",
+    "opcoes": [
+      "Um fogo consumidor",
+      "Um mar de sangue",
+      "O rio puro da água da vida"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Ap 22:1",
+    "versiculo": "Apocalipse 22:1",
+    "texto": "E mostrou-me o rio puro da água da vida, claro como cristal, que procedia do trono de Deus e do Cordeiro.",
+    "aprendizado": "Leia Apocalipse 22 e veja a árvore da vida e os seus frutos."
+  },
+  {
+    "id": "REV-030",
+    "livro": "Apocalipse",
+    "pergunta": "O que dizem o Espírito e a esposa, no fim do livro?",
+    "opcoes": [
+      "Fugi",
+      "Esperai",
+      "Vem"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Ap 22:17",
+    "versiculo": "Apocalipse 22:17",
+    "texto": "E o Espírito e a esposa dizem: Vem. E quem o ouve, diga: Vem. E quem tem sede, venha; e quem quiser, tome de graça da água da vida.",
+    "aprendizado": "Leia Apocalipse 22 e veja quem pode tomar de graça da água da vida."
+  }
+]

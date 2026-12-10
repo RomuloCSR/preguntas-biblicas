@@ -1,0 +1,182 @@
+[
+  {
+    "id": "TIT-001",
+    "livro": "Tito",
+    "pergunta": "Onde Paulo deixou Tito?",
+    "opcoes": [
+      "Em Éfeso",
+      "Em Roma",
+      "Em Creta"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Tt 1:5",
+    "versiculo": "Tito 1:5",
+    "texto": "Por esta causa te deixei em Creta, para que pusesses em boa ordem as coisas que ainda restam, e de cidade em cidade estabelecesses anciãos, como já te mandei:",
+    "aprendizado": "Leia Tito 1 e veja o trabalho que Tito devia fazer ali."
+  },
+  {
+    "id": "TIT-002",
+    "livro": "Tito",
+    "pergunta": "O que Deus, que não pode mentir, prometeu antes dos tempos dos séculos?",
+    "opcoes": [
+      "Uma terra rica",
+      "Um reino na terra",
+      "A vida eterna"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Tt 1:2",
+    "versiculo": "Tito 1:2",
+    "texto": "Em esperança da vida eterna, a qual Deus, que não pode mentir, prometeu antes dos tempos dos séculos;",
+    "aprendizado": "Leia Tito 1 e veja a esperança da vida eterna."
+  },
+  {
+    "id": "TIT-003",
+    "livro": "Tito",
+    "pergunta": "Como deve ser o bispo, como dispenseiro da casa de Deus?",
+    "opcoes": [
+      "Irrepreensível",
+      "Rico",
+      "Famoso"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Tt 1:7",
+    "versiculo": "Tito 1:7",
+    "texto": "Porque convém que o bispo seja irrepreensível, como dispenseiro da casa de Deus, não soberbo, nem iracundo, nem violento, nem espancador, nem cobiçoso de torpe ganância;",
+    "aprendizado": "Leia Tito 1 e veja as qualidades do bispo."
+  },
+  {
+    "id": "TIT-004",
+    "livro": "Tito",
+    "pergunta": "Como alguns negam a Deus, mesmo dizendo que o conhecem?",
+    "opcoes": [
+      "Com o jejum",
+      "Com as obras",
+      "Com os cânticos"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Tt 1:16",
+    "versiculo": "Tito 1:16",
+    "texto": "Confessam que conhecem a Deus, porém o negam com as obras, sendo abomináveis, e desobedientes, e reprovados para toda a boa obra.",
+    "aprendizado": "Leia Tito 1 e veja a diferença entre dizer e fazer."
+  },
+  {
+    "id": "TIT-005",
+    "livro": "Tito",
+    "pergunta": "A que Tito devia exortar os mancebos?",
+    "opcoes": [
+      "A que sejam ricos",
+      "A que sejam moderados",
+      "A que deixem o trabalho"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Tt 2:6",
+    "versiculo": "Tito 2:6",
+    "texto": "Exorta semelhantemente os mancebos a que sejam moderados.",
+    "aprendizado": "Leia Tito 2 e veja os conselhos para cada idade."
+  },
+  {
+    "id": "TIT-006",
+    "livro": "Tito",
+    "pergunta": "Em tudo, como Tito devia se dar?",
+    "opcoes": [
+      "Por juiz dos outros",
+      "Por senhor da igreja",
+      "Por exemplo de boas obras"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Tt 2:7",
+    "versiculo": "Tito 2:7",
+    "texto": "Em tudo te dá por exemplo de boas obras; na doutrina mostra incorrupção, gravidade, sinceridade,",
+    "aprendizado": "Leia Tito 2 e veja a palavra sã e irrepreensível."
+  },
+  {
+    "id": "TIT-007",
+    "livro": "Tito",
+    "pergunta": "O que a graça de Deus trouxe a todos os homens?",
+    "opcoes": [
+      "Riquezas",
+      "Salvação",
+      "Guerra"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Tt 2:11",
+    "versiculo": "Tito 2:11",
+    "texto": "Porque a graça de Deus se há manifestado, trazendo salvação a todos os homens,",
+    "aprendizado": "Leia Tito 2 e veja o que a graça nos ensina."
+  },
+  {
+    "id": "TIT-008",
+    "livro": "Tito",
+    "pergunta": "Para que Cristo se deu a si mesmo por nós?",
+    "opcoes": [
+      "Para nos remir de toda a iniquidade",
+      "Para ser rei em Roma",
+      "Para abolir o trabalho"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Tt 2:14",
+    "versiculo": "Tito 2:14",
+    "texto": "O qual se deu a si mesmo por nós para nos remir de toda a iniquidade, e purificar para si mesmo um povo particular, zeloso de boas obras.",
+    "aprendizado": "Leia Tito 2 e veja o povo zeloso de boas obras."
+  },
+  {
+    "id": "TIT-009",
+    "livro": "Tito",
+    "pergunta": "Segundo o texto, pelo que Deus nos salvou?",
+    "opcoes": [
+      "Pelas obras de justiça que fizemos",
+      "Segundo a sua misericórdia",
+      "Pelas nossas riquezas"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Tt 3:5",
+    "versiculo": "Tito 3:5",
+    "texto": "Não pelas obras de justiça que houvéssemos feito, mas segundo a sua misericórdia, nos salvou pela lavagem da regeneração e da renovação do Espírito Santo;",
+    "aprendizado": "Leia Tito 3 e veja a renovação do Espírito Santo."
+  },
+  {
+    "id": "TIT-010",
+    "livro": "Tito",
+    "pergunta": "A que coisas Tito devia resistir, por serem inúteis e vãs?",
+    "opcoes": [
+      "Questões loucas, genealogias e contendas",
+      "Às boas obras",
+      "Às orações"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Tt 3:9",
+    "versiculo": "Tito 3:9",
+    "texto": "Mas resiste às questões loucas, e às genealogias e contendas, e aos debates acerca da lei; porque são inúteis e vãos.",
+    "aprendizado": "Leia Tito 3 e veja o que é bom e proveitoso aos homens."
+  },
+  {
+    "id": "TIT-011",
+    "livro": "Tito",
+    "pergunta": "Sendo justificados pela sua graça, o que somos feitos?",
+    "opcoes": [
+      "Senhores da terra",
+      "Sacerdotes do templo",
+      "Herdeiros segundo a esperança da vida eterna"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Tt 3:7",
+    "versiculo": "Tito 3:7",
+    "texto": "Para que, sendo justificados pela sua graça, sejamos feitos herdeiros segundo a esperança da vida eterna.",
+    "aprendizado": "Leia Tito 3 e veja o que Deus derramou por Jesus Cristo."
+  },
+  {
+    "id": "TIT-012",
+    "livro": "Tito",
+    "pergunta": "Onde Paulo decidiu passar o inverno?",
+    "opcoes": [
+      "Em Nicópolis",
+      "Em Creta",
+      "Em Corinto"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Tt 3:12",
+    "versiculo": "Tito 3:12",
+    "texto": "Quando te enviar Artemas, ou Tíquico, procura vir ter comigo a Nicópolis; porque deliberei invernar ali.",
+    "aprendizado": "Leia Tito 3 e veja as últimas recomendações a Tito."
+  }
+]

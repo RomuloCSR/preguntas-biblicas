@@ -1,0 +1,302 @@
+[
+  {
+    "id": "EZR-001",
+    "livro": "Esdras",
+    "pergunta": "De quem o Senhor despertou o espírito no primeiro ano do seu reinado?",
+    "opcoes": [
+      "De Dario, rei da Pérsia",
+      "De Ciro, rei da Pérsia",
+      "De Nabucodonosor"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Ed 1:1",
+    "versiculo": "Esdras 1:1",
+    "texto": "No primeiro ano de Ciro, rei da Pérsia (para que se cumprisse a palavra do Senhor, por boca de Jeremias) despertou o Senhor o espírito de Ciro, rei da Pérsia o qual fez passar pregão por todo o seu reino, como também por escrito, dizendo:",
+    "aprendizado": "Leia Esdras 1 e veja como se cumpriu a palavra do Senhor por boca de Jeremias."
+  },
+  {
+    "id": "EZR-002",
+    "livro": "Esdras",
+    "pergunta": "O que o rei Ciro tirou e devolveu para a casa do Senhor?",
+    "opcoes": [
+      "Os vasos que Nabucodonosor tinha trazido de Jerusalém",
+      "As armas do exército da Pérsia",
+      "As colunas do templo antigo"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Ed 1:7",
+    "versiculo": "Esdras 1:7",
+    "texto": "Também o rei Ciro tirou os vasos da casa do Senhor, que Nabucodonosor tinha trazido de Jerusalém, e que tinha posto na casa de seus deuses.",
+    "aprendizado": "Leia Esdras 1 e veja os que se levantaram para subir a Jerusalém."
+  },
+  {
+    "id": "EZR-003",
+    "livro": "Esdras",
+    "pergunta": "O que alguns chefes dos pais fizeram ao chegar à casa do Senhor em Jerusalém?",
+    "opcoes": [
+      "Voltaram logo para Babilônia",
+      "Deram ofertas voluntárias para a casa de Deus",
+      "Pediram terras ao governador"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Ed 2:68-69",
+    "versiculo": "Esdras 2:68-69",
+    "texto": "68 E alguns dos chefes dos pais, vindo à casa do Senhor, que habita em Jerusalém, deram voluntárias ofertas para a casa de Deus, para a fundarem no seu lugar. 69 Conforme ao seu poder, deram para o tesouro da obra, em ouro, sessenta e um mil dracmas, e em prata cinco mil libras, e cem vestes sacerdotais.",
+    "aprendizado": "Leia Esdras 2 e veja as ofertas voluntárias dadas para fundar a casa de Deus."
+  },
+  {
+    "id": "EZR-004",
+    "livro": "Esdras",
+    "pergunta": "Quem se levantou para edificar o altar do Deus de Israel?",
+    "opcoes": [
+      "Josué, filho de Josadaque, e Zorobabel com seus irmãos",
+      "Esdras e Neemias",
+      "Ageu e Zacarias"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Ed 3:2",
+    "versiculo": "Esdras 3:2",
+    "texto": "E levantou-se Josué, filho de Josadaque, e seus irmãos, os sacerdotes, e Zorobabel, filho de Sealtiel, e seus irmãos, e edificaram o altar do Deus de Israel, para oferecerem sobre ele holocausto, como está escrito na lei de Moisés, o homem de Deus.",
+    "aprendizado": "Leia Esdras 3 e veja que fizeram como está escrito na lei de Moisés."
+  },
+  {
+    "id": "EZR-005",
+    "livro": "Esdras",
+    "pergunta": "O que fizeram, mesmo com o terror dos povos das terras sobre eles?",
+    "opcoes": [
+      "Pararam a obra e se esconderam",
+      "Pediram soldados ao rei",
+      "Firmaram o altar e ofereceram holocaustos de manhã e de tarde"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Ed 3:3",
+    "versiculo": "Esdras 3:3",
+    "texto": "E firmaram o altar sobre as suas bases, porque o terror estava sobre eles, por causa dos povos das terras: e ofereceram sobre ele holocaustos ao Senhor, holocaustos de manhã e de tarde.",
+    "aprendizado": "Leia Esdras 3 e veja que eles não deixaram de adorar ao Senhor."
+  },
+  {
+    "id": "EZR-006",
+    "livro": "Esdras",
+    "pergunta": "O que o povo cantava na fundação da casa do Senhor?",
+    "opcoes": [
+      "Que o rei Ciro era grande",
+      "Que a obra seria fácil",
+      "Que o Senhor é bom e a sua benignidade dura para sempre"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Ed 3:11",
+    "versiculo": "Esdras 3:11",
+    "texto": "E cantavam a revezes, louvando e celebrando ao Senhor; porque é bom; porque a sua benignidade dura para sempre sobre Israel. E todo o povo jubilou com grande júbilo, quando louvaram ao Senhor, pela fundação da casa do Senhor.",
+    "aprendizado": "Leia Esdras 3 e veja o grande júbilo quando lançaram os alicerces."
+  },
+  {
+    "id": "EZR-007",
+    "livro": "Esdras",
+    "pergunta": "Por que muitos sacerdotes e chefes já velhos choraram em altas vozes?",
+    "opcoes": [
+      "Porque a obra foi proibida",
+      "Porque não havia pedras",
+      "Porque tinham visto a primeira casa"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Ed 3:12-13",
+    "versiculo": "Esdras 3:12-13",
+    "texto": "12 Porém muitos dos sacerdotes, e levitas e chefes dos pais, já velhos, que viram a primeira casa, sobre o seu fundamento, vendo perante os seus olhos esta casa, choraram em altas vozes; mas muitos levantaram as vozes com júbilo e com alegria. 13 De maneira que não discernia o povo as vozes do júbilo de alegria, das vozes do choro do povo; porque o povo jubilava com tão grande júbilo, que as vozes se ouviam de mui longe.",
+    "aprendizado": "Leia Esdras 3 e veja que choro e júbilo se misturavam e se ouviam de longe."
+  },
+  {
+    "id": "EZR-008",
+    "livro": "Esdras",
+    "pergunta": "O que Zorobabel e os chefes responderam aos que queriam edificar junto com eles?",
+    "opcoes": [
+      "Que eles sós edificariam, como o rei Ciro ordenou",
+      "Que aceitavam a ajuda com alegria",
+      "Que esperariam a ordem de Dario"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Ed 4:1-3",
+    "versiculo": "Esdras 4:1-3",
+    "texto": "1 Ouvindo pois os adversários de Judá e Benjamin que os que tornaram do cativeiro, edificavam o templo ao Senhor Deus de Israel, 2 Chegaram-se a Zorobabel e aos chefes dos pais, e disseram-lhes: Deixai-nos edificar convosco, porque, como vós, buscaremos a vosso Deus; como também já lhe sacrificamos desde os dias de Asar-hadom, rei de Assur, que nos fez subir aqui. 3 Porém Zorobabel, e Josué, e os outros chefes dos pais de Israel lhes disseram: Não convém que vós e nós edifiquemos casa a nosso Deus; mas nós sós a edificaremos ao Senhor, Deus de Israel, como nos ordenou o rei Ciro, rei da Pérsia.",
+    "aprendizado": "Leia Esdras 4 e veja como o povo da terra inquietava os que edificavam."
+  },
+  {
+    "id": "EZR-009",
+    "livro": "Esdras",
+    "pergunta": "O que aconteceu à obra da casa de Deus por causa da oposição?",
+    "opcoes": [
+      "Cessou até o segundo ano de Dario",
+      "Foi terminada em poucos dias",
+      "Passou para outra cidade"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Ed 4:24",
+    "versiculo": "Esdras 4:24",
+    "texto": "Então cessou a obra da casa de Deus, que estava em Jerusalém: e cessou até ao ano segundo do reinado de Dario rei da Pérsia.",
+    "aprendizado": "Leia Esdras 4 e veja as cartas enviadas contra a obra."
+  },
+  {
+    "id": "EZR-010",
+    "livro": "Esdras",
+    "pergunta": "Quais profetas profetizaram aos judeus para retomarem a obra?",
+    "opcoes": [
+      "Isaías e Jeremias",
+      "Ageu e Zacarias, filho de Ido",
+      "Elias e Eliseu"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Ed 5:1-2",
+    "versiculo": "Esdras 5:1-2",
+    "texto": "1 E Ageu, profeta, e Zacarias, filho de Ido, profetas, profetizaram aos judeus que estavam em Judá, e em Jerusalém: em nome do Deus de Israel lhes profetizaram. 2 Então se levantaram Zorobabel, filho de Sealtiel, e Josué, filho de Josadaque, e começaram a edificar a casa de Deus, que está em Jerusalém; e com eles os profetas de Deus, que os ajudavam.",
+    "aprendizado": "Leia Esdras 5 e veja que Zorobabel e Josué recomeçaram a edificar com a ajuda dos profetas."
+  },
+  {
+    "id": "EZR-011",
+    "livro": "Esdras",
+    "pergunta": "Por que não impediram os anciãos dos judeus enquanto a carta ia a Dario?",
+    "opcoes": [
+      "Porque pagaram aos governadores",
+      "Porque os olhos de Deus estavam sobre eles",
+      "Porque o muro já estava pronto"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Ed 5:5",
+    "versiculo": "Esdras 5:5",
+    "texto": "Porém os olhos de Deus estavam sobre os anciãos dos judeus, e não os impediram, até que o negócio viesse a Dario, e então respondessem por carta sobre isso.",
+    "aprendizado": "Leia Esdras 5 e veja a carta enviada ao rei Dario."
+  },
+  {
+    "id": "EZR-012",
+    "livro": "Esdras",
+    "pergunta": "Onde se achou o rolo com a ordem do rei Ciro?",
+    "opcoes": [
+      "Em Jerusalém, no templo",
+      "Em Babilônia, no rio Quebar",
+      "Em Acmeta, na província de Média"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Ed 6:2-3",
+    "versiculo": "Esdras 6:2-3",
+    "texto": "2 E em Acmeta, no paço, que está na província de Média, se achou um rolo, e nele estava escrito um memorial que dizia assim: 3 No ano primeiro do rei Ciro, o rei Ciro deu esta ordem: A casa de Deus em Jerusalém, esta casa se edificará para lugar em que se ofereçam sacrifícios, e seus fundamentos serão firmes: a sua altura de sessenta côvados, e a sua largura de sessenta côvados;",
+    "aprendizado": "Leia Esdras 6 e veja como o rei Dario mandou ajudar a obra."
+  },
+  {
+    "id": "EZR-013",
+    "livro": "Esdras",
+    "pergunta": "Em que ano do reinado de Dario a casa foi acabada?",
+    "opcoes": [
+      "No primeiro ano",
+      "No vigésimo ano",
+      "No sexto ano"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Ed 6:14-15",
+    "versiculo": "Esdras 6:14-15",
+    "texto": "14 E os anciãos dos judeus iam edificando e prosperando pela profecia do profeta Ageu, e de Zacarias, filho de Ido: e a edificaram e aperfeiçoaram conforme ao mandado do Deus de Israel, e conforme ao mandado de Ciro e Dario, e de Artaxerxes rei da Pérsia. 15 E acabou-se esta casa no dia terceiro do mês de Adar que era o sexto ano do reinado do rei Dario.",
+    "aprendizado": "Leia Esdras 6 e veja que a obra prosperou pela profecia de Ageu e Zacarias."
+  },
+  {
+    "id": "EZR-014",
+    "livro": "Esdras",
+    "pergunta": "Por que celebraram a festa dos pães asmos com alegria?",
+    "opcoes": [
+      "Porque a colheita foi grande",
+      "Porque o Senhor os tinha alegrado e mudado o coração do rei",
+      "Porque voltaram ao Egito"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Ed 6:22",
+    "versiculo": "Esdras 6:22",
+    "texto": "E celebraram a festa dos pães asmos os sete dias com alegria, porque o Senhor os tinha alegrado, e tinha mudado o coração do rei de Assíria a favor deles; para lhes esforçar as mãos na obra da casa de Deus, o Deus de Israel.",
+    "aprendizado": "Leia Esdras 6 e veja a consagração da casa de Deus com alegria."
+  },
+  {
+    "id": "EZR-015",
+    "livro": "Esdras",
+    "pergunta": "Como o texto descreve Esdras?",
+    "opcoes": [
+      "Capitão do exército do rei",
+      "Escriba hábil na lei de Moisés",
+      "Governador da província"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Ed 7:6",
+    "versiculo": "Esdras 7:6",
+    "texto": "Este Esdras subiu de Babilônia; e era escriba hábil na lei de Moisés, que deu o Senhor Deus de Israel; e, segundo a mão do Senhor seu Deus, que estava sobre ele, o rei lhe deu tudo quanto lhe pedira.",
+    "aprendizado": "Leia Esdras 7 e veja que a mão do Senhor estava sobre Esdras."
+  },
+  {
+    "id": "EZR-016",
+    "livro": "Esdras",
+    "pergunta": "Para que Esdras tinha preparado o seu coração?",
+    "opcoes": [
+      "Para ser rei em Jerusalém",
+      "Para juntar riquezas",
+      "Para buscar a lei do Senhor, fazê-la e ensiná-la"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Ed 7:10",
+    "versiculo": "Esdras 7:10",
+    "texto": "Porque Esdras tinha preparado o seu coração para buscar a lei do Senhor e para fazê-la e para ensinar em Israel os seus estatutos e os seus direitos.",
+    "aprendizado": "Leia Esdras 7 e veja como o rei Artaxerxes lhe deu o que pediu."
+  },
+  {
+    "id": "EZR-017",
+    "livro": "Esdras",
+    "pergunta": "Por que Esdras se envergonhou de pedir soldados ao rei?",
+    "opcoes": [
+      "Porque o rei estava irado",
+      "Porque o caminho era curto",
+      "Porque dissera que a mão de Deus é sobre os que o buscam"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Ed 8:21-22",
+    "versiculo": "Esdras 8:21-22",
+    "texto": "21 Então apregoei ali um jejum junto ao rio Ahava, para nos humilharmos diante da face de nosso Deus, para lhe pedirmos caminho direito para nós, e para nossos filhos, e para toda a nossa fazenda. 22 Porque me envergonhei de pedir ao rei exército e cavaleiros para nos defenderem do inimigo no caminho: porque tínhamos falado ao rei, dizendo: A mão do nosso Deus é sobre todos os que o buscam para o bem deles, mas a sua força e a sua ira sobre todos os que o deixam.",
+    "aprendizado": "Leia Esdras 8 e veja que eles jejuaram e pediram caminho direito a Deus."
+  },
+  {
+    "id": "EZR-018",
+    "livro": "Esdras",
+    "pergunta": "O que a mão de Deus fez pelos que partiram do rio Ahava?",
+    "opcoes": [
+      "Livrou-os dos inimigos e das ciladas no caminho",
+      "Deu-lhes muitos cavalos",
+      "Fez o caminho mais curto"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Ed 8:31",
+    "versiculo": "Esdras 8:31",
+    "texto": "E partimos do rio de Ahava, no dia doze do primeiro mês, para irmos para Jerusalém: e a mão do nosso Deus estava sobre nós, e livrou-nos da mão dos inimigos, e dos que nos armavam ciladas no caminho.",
+    "aprendizado": "Leia Esdras 8 e veja como chegaram a Jerusalém."
+  },
+  {
+    "id": "EZR-019",
+    "livro": "Esdras",
+    "pergunta": "Como Esdras se pôs para orar perto do sacrifício da tarde?",
+    "opcoes": [
+      "De pé no meio da praça",
+      "Assentado à porta do templo",
+      "De joelhos, com as mãos estendidas ao Senhor"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Ed 9:5-6",
+    "versiculo": "Esdras 9:5-6",
+    "texto": "5 E perto do sacrifício da tarde me levantei da minha aflição, havendo já rasgado o meu vestido e o meu manto, e me pus de joelhos, e estendi as minhas mãos para o Senhor meu Deus; 6 E disse: Meu Deus! Estou confuso e envergonhado, de levantar a ti a minha face, meu Deus: porque as nossas iniquidades se multiplicaram sobre a nossa cabeça, e a nossa culpa tem crescido até aos céus.",
+    "aprendizado": "Leia Esdras 9 e veja a confissão de Esdras pelo povo."
+  },
+  {
+    "id": "EZR-020",
+    "livro": "Esdras",
+    "pergunta": "O que Secanias disse a Esdras depois de reconhecer a transgressão do povo?",
+    "opcoes": [
+      "Não há mais nada a fazer",
+      "Voltemos para Babilônia",
+      "Ainda há esperança para Israel"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Ed 10:2",
+    "versiculo": "Esdras 10:2",
+    "texto": "Então respondeu Secanias, filho de Jehiel, um dos filhos de Elam, e disse a Esdras: Nós temos transgredido contra o nosso Deus, e casamos com mulheres estranhas do povo da terra, mas, no tocante a isto, ainda há esperança para Israel.",
+    "aprendizado": "Leia Esdras 10 e veja que o povo chorou e decidiu obedecer à lei."
+  }
+]

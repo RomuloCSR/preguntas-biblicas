@@ -1,0 +1,182 @@
+[
+  {
+    "id": "COL-001",
+    "livro": "Colossenses",
+    "pergunta": "A quem foi escrita esta carta?",
+    "opcoes": [
+      "Aos irmãos fiéis que estão em Colossos",
+      "Aos de Tessalônica",
+      "Aos de Roma"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Cl 1:2",
+    "versiculo": "Colossenses 1:2",
+    "texto": "Aos santos e irmãos fiéis em Cristo, que estão em Colossos. Graça a vós, e paz da parte de Deus nosso Pai e da do Senhor Jesus Cristo.",
+    "aprendizado": "Leia Colossenses 1 e veja a saudação de Paulo e Timóteo."
+  },
+  {
+    "id": "COL-002",
+    "livro": "Colossenses",
+    "pergunta": "De quem os colossenses aprenderam a graça de Deus?",
+    "opcoes": [
+      "De Apolos",
+      "De Epafras",
+      "De Silas"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Cl 1:7",
+    "versiculo": "Colossenses 1:7",
+    "texto": "Como também o aprendestes de Epafras, nosso amado conservo, que para vós é um fiel ministro de Cristo.",
+    "aprendizado": "Leia Colossenses 1 e veja a oração de Paulo pelos colossenses."
+  },
+  {
+    "id": "COL-003",
+    "livro": "Colossenses",
+    "pergunta": "Segundo o texto, por quem e para quem foram criadas todas as coisas?",
+    "opcoes": [
+      "Pelos anjos e para eles",
+      "Pelos principados e para eles",
+      "Pelo Filho e para ele"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Cl 1:16",
+    "versiculo": "Colossenses 1:16",
+    "texto": "Porque por ele foram criadas todas as coisas que há nos céus e na terra, visíveis e invisíveis, sejam tronos, sejam dominações, sejam principados, sejam potestades: todas as coisas foram criadas por ele e para ele.",
+    "aprendizado": "Leia Colossenses 1 e veja quem é o Filho do amor de Deus."
+  },
+  {
+    "id": "COL-004",
+    "livro": "Colossenses",
+    "pergunta": "Como Paulo pede que estejamos em Cristo?",
+    "opcoes": [
+      "Arraigados e sobre-edificados nele",
+      "Soltos e livres de tudo",
+      "Escondidos do mundo"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Cl 2:7",
+    "versiculo": "Colossenses 2:7",
+    "texto": "Arraigados e sobre-edificados nele, e confirmados na fé, assim como fostes ensinados, abundando em ação de graças.",
+    "aprendizado": "Leia Colossenses 2 e veja o cuidado com a tradição dos homens."
+  },
+  {
+    "id": "COL-005",
+    "livro": "Colossenses",
+    "pergunta": "Segundo Paulo, em que coisas devemos pensar?",
+    "opcoes": [
+      "Nas que são da terra",
+      "Nas que são de cima",
+      "Nas riquezas"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Cl 3:2",
+    "versiculo": "Colossenses 3:2",
+    "texto": "Pensai nas coisas que são de cima, e não nas que são da terra;",
+    "aprendizado": "Leia Colossenses 3 e veja a nova vida com Cristo."
+  },
+  {
+    "id": "COL-006",
+    "livro": "Colossenses",
+    "pergunta": "Se alguém tiver queixa contra outro, que Paulo manda fazer?",
+    "opcoes": [
+      "Esperar que peça perdão",
+      "Contar a todos",
+      "Perdoar, assim como Cristo vos perdoou"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Cl 3:13",
+    "versiculo": "Colossenses 3:13",
+    "texto": "Suportando-vos uns aos outros, e perdoando-vos uns aos outros, se algum tiver queixa contra outro: assim como Cristo vos perdoou, assim o fazei vós também.",
+    "aprendizado": "Leia Colossenses 3 e veja como suportar uns aos outros."
+  },
+  {
+    "id": "COL-007",
+    "livro": "Colossenses",
+    "pergunta": "O que é o vínculo da perfeição?",
+    "opcoes": [
+      "A caridade",
+      "A ciência",
+      "A lei"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Cl 3:14",
+    "versiculo": "Colossenses 3:14",
+    "texto": "E, sobre tudo isto, revesti-vos de caridade, que é o vínculo da perfeição.",
+    "aprendizado": "Leia Colossenses 3 e veja com que devemos nos revestir."
+  },
+  {
+    "id": "COL-008",
+    "livro": "Colossenses",
+    "pergunta": "O que deve habitar em vós abundantemente?",
+    "opcoes": [
+      "A riqueza",
+      "A palavra de Cristo",
+      "O medo"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Cl 3:16",
+    "versiculo": "Colossenses 3:16",
+    "texto": "A palavra de Cristo habite em vós abundantemente, em toda a sabedoria, ensinando-vos e admoestando-vos uns aos outros, com palavras, hinos e cânticos espirituais, cantando ao Senhor com graça em vosso coração.",
+    "aprendizado": "Leia Colossenses 3 e veja o lugar dos hinos e cânticos espirituais."
+  },
+  {
+    "id": "COL-009",
+    "livro": "Colossenses",
+    "pergunta": "Como devemos fazer tudo quanto fizermos?",
+    "opcoes": [
+      "Para sermos vistos",
+      "Só quando alguém manda",
+      "Do coração, como ao Senhor"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Cl 3:23",
+    "versiculo": "Colossenses 3:23",
+    "texto": "E, tudo quanto fizerdes, fazei-o do coração, como ao Senhor, e não aos homens:",
+    "aprendizado": "Leia Colossenses 3 e veja como trabalhar de coração."
+  },
+  {
+    "id": "COL-010",
+    "livro": "Colossenses",
+    "pergunta": "Como deve ser a nossa palavra?",
+    "opcoes": [
+      "Sempre agradável, adubada com sal",
+      "Dura e sem graça",
+      "Muita e sem pensar"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Cl 4:6",
+    "versiculo": "Colossenses 4:6",
+    "texto": "A vossa palavra seja sempre agradável, adubada com sal, para que saibais como vos convém responder a cada um.",
+    "aprendizado": "Leia Colossenses 4 e veja como andar com sabedoria para com os de fora."
+  },
+  {
+    "id": "COL-011",
+    "livro": "Colossenses",
+    "pergunta": "Como Paulo chama a Lucas?",
+    "opcoes": [
+      "O pescador",
+      "O médico amado",
+      "O escriba"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Cl 4:14",
+    "versiculo": "Colossenses 4:14",
+    "texto": "Saúda-vos Lucas, o médico amado, e Damas.",
+    "aprendizado": "Leia Colossenses 4 e veja os irmãos que estavam com Paulo."
+  },
+  {
+    "id": "COL-012",
+    "livro": "Colossenses",
+    "pergunta": "Depois de lida a carta, o que Paulo manda fazer?",
+    "opcoes": [
+      "Guardá-la em segredo",
+      "Queimá-la",
+      "Lê-la também na igreja dos laodicenses"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Cl 4:16",
+    "versiculo": "Colossenses 4:16",
+    "texto": "E, quando esta epístola tiver sido lida entre vós, fazei que também seja lida na igreja dos laodicenses, e a que veio de Laodiceia lede-a vós também.",
+    "aprendizado": "Leia Colossenses 4 e veja as saudações no fim da carta."
+  }
+]

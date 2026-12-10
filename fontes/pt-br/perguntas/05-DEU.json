@@ -1,0 +1,452 @@
+[
+  {
+    "id": "DEU-001",
+    "livro": "Deuteronômio",
+    "pergunta": "Como o Senhor levou o povo no deserto?",
+    "opcoes": [
+      "Como um homem leva seu filho",
+      "Como um rei leva seus servos",
+      "Como um vento leva a palha"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Dt 1:31",
+    "versiculo": "Deuteronômio 1:31",
+    "texto": "Como também no deserto, onde viste que o Senhor teu Deus nele te levou, como um homem leva seu filho, por todo o caminho que andastes, até chegardes a este lugar.",
+    "aprendizado": "Leia Deuteronômio 1 e veja como Moisés lembrou o cuidado de Deus."
+  },
+  {
+    "id": "DEU-002",
+    "livro": "Deuteronômio",
+    "pergunta": "Por que Josué não devia temer os inimigos?",
+    "opcoes": [
+      "Porque os inimigos eram poucos",
+      "Porque o Senhor é o que peleja por vós",
+      "Porque Moisés iria à frente"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Dt 3:22",
+    "versiculo": "Deuteronômio 3:22",
+    "texto": "Não os temais: porque o Senhor vosso Deus é o que peleja por vós.",
+    "aprendizado": "Leia Deuteronômio 3 e veja a ordem de Moisés a Josué."
+  },
+  {
+    "id": "DEU-003",
+    "livro": "Deuteronômio",
+    "pergunta": "Que o povo não devia fazer à palavra que Moisés mandava?",
+    "opcoes": [
+      "Ler em voz alta",
+      "Ensinar aos filhos",
+      "Acrescentar ou diminuir"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Dt 4:2",
+    "versiculo": "Deuteronômio 4:2",
+    "texto": "Não acrescentareis à palavra que vos mando, nem diminuireis dela, para que guardeis os mandamentos do Senhor vosso Deus, que eu vos mando.",
+    "aprendizado": "Leia Deuteronômio 4 e veja como guardar os mandamentos do Senhor."
+  },
+  {
+    "id": "DEU-004",
+    "livro": "Deuteronômio",
+    "pergunta": "Quando o povo acharia o Senhor?",
+    "opcoes": [
+      "Só quando subisse ao monte",
+      "Só depois de muitas ofertas",
+      "Quando o buscasse de todo o coração e de toda a alma"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Dt 4:29",
+    "versiculo": "Deuteronômio 4:29",
+    "texto": "Então dali buscarás ao Senhor teu Deus, e o acharás, quando o buscares de todo o teu coração e de toda a tua alma.",
+    "aprendizado": "Leia Deuteronômio 4 e veja a promessa de achar o Senhor."
+  },
+  {
+    "id": "DEU-005",
+    "livro": "Deuteronômio",
+    "pergunta": "Como deve o povo amar o Senhor?",
+    "opcoes": [
+      "Só nos dias de festa",
+      "Com metade do coração",
+      "De todo o coração, de toda a alma e de todo o poder"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Dt 6:4-5",
+    "versiculo": "Deuteronômio 6:4-5",
+    "texto": "4 Ouve, Israel, o Senhor nosso Deus é o único Senhor. 5 Amarás pois o Senhor teu Deus de todo o teu coração, e de toda a tua alma, e de todo o teu poder.",
+    "aprendizado": "Leia Deuteronômio 6 e veja o mandamento Ouve, Israel."
+  },
+  {
+    "id": "DEU-006",
+    "livro": "Deuteronômio",
+    "pergunta": "Quando o filho perguntasse pelos estatutos, que diria o pai?",
+    "opcoes": [
+      "Pergunta ao sacerdote",
+      "Isso é coisa de outro tempo",
+      "Éramos servos de Faraó no Egito; porém o Senhor nos tirou"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Dt 6:20-21",
+    "versiculo": "Deuteronômio 6:20-21",
+    "texto": "20 Quando teu filho te perguntar pelo tempo adiante, dizendo: Quais são os testemunhos, e estatutos e juízos que o Senhor nosso Deus vos ordenou? 21 Então dirás a teu filho: Éramos servos de Faraó no Egito; porém o Senhor nos tirou com mão forte do Egito;",
+    "aprendizado": "Leia Deuteronômio 6 e veja como os pais deviam contar aos filhos."
+  },
+  {
+    "id": "DEU-007",
+    "livro": "Deuteronômio",
+    "pergunta": "Por que o Senhor escolheu Israel?",
+    "opcoes": [
+      "Porque eram o maior dos povos",
+      "Porque os amava e guardava o juramento aos pais",
+      "Porque eram mais justos"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Dt 7:7-8",
+    "versiculo": "Deuteronômio 7:7-8",
+    "texto": "7 O Senhor não tomou prazer em vós, nem vos escolheu, porque a vossa multidão era mais do que a de todos os outros povos, pois vós éreis menos em número do que todos os povos: 8 Mas porque o Senhor vos amava, e para guardar o juramento que jurara a vossos pais, o Senhor vos tirou com mão forte e vos resgatou da casa da servidão, da mão de Faraó, rei do Egito.",
+    "aprendizado": "Leia Deuteronômio 7 e veja por que Deus escolheu o seu povo."
+  },
+  {
+    "id": "DEU-008",
+    "livro": "Deuteronômio",
+    "pergunta": "Que quis o Senhor ensinar dando o maná?",
+    "opcoes": [
+      "Que o deserto era bom",
+      "Que não precisavam trabalhar",
+      "Que o homem não viverá só de pão"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Dt 8:3",
+    "versiculo": "Deuteronômio 8:3",
+    "texto": "E te humilhou, e te deixou ter fome, e te sustentou com o maná, que tu não conheceste, nem teus pais o conheceram: para te dar a entender que o homem não viverá só de pão, mas que de tudo o que sai da boca do Senhor viverá o homem.",
+    "aprendizado": "Leia Deuteronômio 8 e veja como Deus guiou o povo quarenta anos."
+  },
+  {
+    "id": "DEU-009",
+    "livro": "Deuteronômio",
+    "pergunta": "Que aconteceu ao vestido do povo nos quarenta anos?",
+    "opcoes": [
+      "Foi trocado a cada ano",
+      "Rasgou-se no primeiro ano",
+      "Nunca se envelheceu"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Dt 8:4",
+    "versiculo": "Deuteronômio 8:4",
+    "texto": "Nunca se envelheceu o teu vestido sobre ti, nem se inchou o teu pé estes quarenta anos.",
+    "aprendizado": "Leia Deuteronômio 8 e veja o cuidado de Deus no deserto."
+  },
+  {
+    "id": "DEU-010",
+    "livro": "Deuteronômio",
+    "pergunta": "Na fartura, de quem o povo devia lembrar que vem a força para adquirir poder?",
+    "opcoes": [
+      "Da força do seu braço",
+      "Do Senhor teu Deus",
+      "Dos reis vizinhos"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Dt 8:17-18",
+    "versiculo": "Deuteronômio 8:17-18",
+    "texto": "17 E digas no teu coração: A minha força, e a fortaleza de meu braço, me adquiriu este poder. 18 Antes te lembrarás do Senhor teu Deus, que ele é o que te dá força para adquirires poder; para confirmar o seu concerto, que jurou a teus pais; como se vê neste dia.",
+    "aprendizado": "Leia Deuteronômio 8 e veja o perigo de esquecer o Senhor na fartura."
+  },
+  {
+    "id": "DEU-011",
+    "livro": "Deuteronômio",
+    "pergunta": "Que pede o Senhor de Israel?",
+    "opcoes": [
+      "Que tema, ande nos seus caminhos, o ame e o sirva",
+      "Que construa grandes cidades",
+      "Que traga só ouro"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Dt 10:12",
+    "versiculo": "Deuteronômio 10:12",
+    "texto": "Agora, pois, ó Israel, que é o que o Senhor teu Deus pede de ti, senão que temas o Senhor teu Deus, que andes em todos os seus caminhos, e o ames, e sirvas ao Senhor teu Deus com todo o teu coração e com toda a tua alma,",
+    "aprendizado": "Leia Deuteronômio 10 e veja o que o Senhor pede do seu povo."
+  },
+  {
+    "id": "DEU-012",
+    "livro": "Deuteronômio",
+    "pergunta": "Quem vinha comer do dízimo guardado nas portas?",
+    "opcoes": [
+      "Só os reis e os príncipes",
+      "O levita, o estrangeiro, o órfão e a viúva",
+      "Só o dono da terra"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Dt 14:29",
+    "versiculo": "Deuteronômio 14:29",
+    "texto": "Então virá o levita (pois nem parte nem herança tem contigo), e o estrangeiro, e o órfão, e a viúva, que estão dentro das tuas portas, e comerão, e fartar-se-ão: para que o Senhor teu Deus te abençoe em toda a obra das tuas mãos, que fizeres.",
+    "aprendizado": "Leia Deuteronômio 14 e veja o dízimo do terceiro ano."
+  },
+  {
+    "id": "DEU-013",
+    "livro": "Deuteronômio",
+    "pergunta": "Porque nunca cessará o pobre da terra, que manda o Senhor?",
+    "opcoes": [
+      "Abrir livremente a mão ao irmão pobre",
+      "Fechar a porta ao necessitado",
+      "Mandar o pobre a outra terra"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Dt 15:11",
+    "versiculo": "Deuteronômio 15:11",
+    "texto": "Pois nunca cessará o pobre do meio da terra: pelo que te ordeno, dizendo: Livremente abrirás a tua mão para o teu irmão, para o teu necessitado, e para o teu pobre na tua terra.",
+    "aprendizado": "Leia Deuteronômio 15 e veja como tratar o irmão pobre."
+  },
+  {
+    "id": "DEU-014",
+    "livro": "Deuteronômio",
+    "pergunta": "Quantas vezes no ano todo o macho devia aparecer perante o Senhor?",
+    "opcoes": [
+      "Uma vez",
+      "Três vezes",
+      "Sete vezes"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Dt 16:16",
+    "versiculo": "Deuteronômio 16:16",
+    "texto": "Três vezes no ano todo o macho entre ti aparecerá perante o Senhor teu Deus, no lugar que escolher, na festa dos pães asmos, e na festa das semanas, e na festa dos tabernáculos; porém não aparecerá vazio perante o Senhor:",
+    "aprendizado": "Leia Deuteronômio 16 e veja as festas do Senhor."
+  },
+  {
+    "id": "DEU-015",
+    "livro": "Deuteronômio",
+    "pergunta": "Que devia fazer o rei quando se assentasse no trono?",
+    "opcoes": [
+      "Construir um palácio maior",
+      "Juntar muitos cavalos",
+      "Escrever para si um traslado da lei e ler nele todos os dias"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Dt 17:18-19",
+    "versiculo": "Deuteronômio 17:18-19",
+    "texto": "18 Será também que, quando se assentar sobre o trono do seu reino, então escreverá para si um traslado desta lei num livro, do que está diante dos sacerdotes levitas. 19 E o terá consigo, e nele lerá todos os dias da sua vida; para que aprenda a temer ao Senhor seu Deus, para guardar todas as palavras desta lei, e estes estatutos, para fazê-los;",
+    "aprendizado": "Leia Deuteronômio 17 e veja as leis para o rei."
+  },
+  {
+    "id": "DEU-016",
+    "livro": "Deuteronômio",
+    "pergunta": "Que disse Moisés que o Senhor despertaria do meio do povo?",
+    "opcoes": [
+      "Um profeta como ele",
+      "Um rei como Faraó",
+      "Um exército de anjos"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Dt 18:15",
+    "versiculo": "Deuteronômio 18:15",
+    "texto": "O Senhor teu Deus te despertará um profeta do meio de ti, de teus irmãos, como eu; a ele ouvireis;",
+    "aprendizado": "Leia Deuteronômio 18 e veja a promessa do profeta."
+  },
+  {
+    "id": "DEU-017",
+    "livro": "Deuteronômio",
+    "pergunta": "Que fazer ao ver o jumento ou o boi do irmão caído no caminho?",
+    "opcoes": [
+      "Levantá-lo com ele",
+      "Esconder-se e seguir viagem",
+      "Levá-lo para a sua casa"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Dt 22:4",
+    "versiculo": "Deuteronômio 22:4",
+    "texto": "O jumento de teu irmão, ou o seu boi, não verás caídos no caminho, e deles te esconderás: com ele os levantarás sem falta.",
+    "aprendizado": "Leia Deuteronômio 22 e veja como ajudar o irmão."
+  },
+  {
+    "id": "DEU-018",
+    "livro": "Deuteronômio",
+    "pergunta": "Para quem ficava a gavela esquecida no campo?",
+    "opcoes": [
+      "Para o estrangeiro, o órfão e a viúva",
+      "Para o rei",
+      "Para os sacerdotes"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Dt 24:19",
+    "versiculo": "Deuteronômio 24:19",
+    "texto": "Quando no teu campo segares a tua sega, e esqueceres uma gavela no campo, não tornarás a tomá-la; para o estrangeiro, para o órfão, e para a viúva será; para que o Senhor teu Deus te abençoe em toda a obra das tuas mãos.",
+    "aprendizado": "Leia Deuteronômio 24 e veja a justiça com os pobres."
+  },
+  {
+    "id": "DEU-019",
+    "livro": "Deuteronômio",
+    "pergunta": "Onde o israelita punha as primícias dos frutos?",
+    "opcoes": [
+      "Num cesto",
+      "Numa arca de ouro",
+      "Num saco de couro"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Dt 26:2",
+    "versiculo": "Deuteronômio 26:2",
+    "texto": "Então tomarás das primícias de todos os frutos da terra, que trouxeres da tua terra, que te dá o Senhor teu Deus, e as porás num cesto, e irás ao lugar que escolher o Senhor teu Deus, para ali fazer habitar o seu nome.",
+    "aprendizado": "Leia Deuteronômio 26 e veja a oração de gratidão com as primícias."
+  },
+  {
+    "id": "DEU-020",
+    "livro": "Deuteronômio",
+    "pergunta": "Quando o Senhor poria o povo por cabeça e não por cauda?",
+    "opcoes": [
+      "Quando tivessem muitos soldados",
+      "Quando obedecessem aos mandamentos do Senhor",
+      "Quando ficassem ricos"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Dt 28:13",
+    "versiculo": "Deuteronômio 28:13",
+    "texto": "E o Senhor te porá por cabeça, e não por cauda; e só estarás em cima, e não debaixo, quando obedeceres aos mandamentos do Senhor teu Deus, que hoje te ordeno, para os guardar e fazer.",
+    "aprendizado": "Leia Deuteronômio 28 e veja as bênçãos da obediência."
+  },
+  {
+    "id": "DEU-021",
+    "livro": "Deuteronômio",
+    "pergunta": "Segundo o texto, para quem são as coisas reveladas?",
+    "opcoes": [
+      "Só para os sacerdotes",
+      "Para nós e para nossos filhos para sempre",
+      "Só para Moisés"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Dt 29:29",
+    "versiculo": "Deuteronômio 29:29",
+    "texto": "As coisas encobertas são para o Senhor nosso Deus; porém as reveladas são para nós e para nossos filhos para sempre, para fazer todas as palavras desta lei.",
+    "aprendizado": "Leia Deuteronômio 29 e veja as coisas encobertas e as reveladas."
+  },
+  {
+    "id": "DEU-022",
+    "livro": "Deuteronômio",
+    "pergunta": "Onde está a palavra, segundo Moisés?",
+    "opcoes": [
+      "Mui perto, na boca e no coração",
+      "Além do mar",
+      "Nos céus, longe do povo"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Dt 30:14",
+    "versiculo": "Deuteronômio 30:14",
+    "texto": "Porque esta palavra está mui perto de ti, na tua boca, e no teu coração, para a fazeres.",
+    "aprendizado": "Leia Deuteronômio 30 e veja a palavra que está perto de ti."
+  },
+  {
+    "id": "DEU-023",
+    "livro": "Deuteronômio",
+    "pergunta": "Entre a vida e a morte, que pede o Senhor que o povo escolha?",
+    "opcoes": [
+      "A riqueza",
+      "A terra do Egito",
+      "A vida"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Dt 30:19",
+    "versiculo": "Deuteronômio 30:19",
+    "texto": "Os céus e a terra tomo hoje por testemunhas contra vós, que te tenho proposto a vida e a morte, a bênção e a maldição: escolhe pois a vida, para que vivas, tu e a tua semente,",
+    "aprendizado": "Leia Deuteronômio 30 e veja a escolha posta diante do povo."
+  },
+  {
+    "id": "DEU-024",
+    "livro": "Deuteronômio",
+    "pergunta": "Por que o povo devia esforçar-se e animar-se?",
+    "opcoes": [
+      "Porque os inimigos eram fracos",
+      "Porque o Senhor vai com ele e não o desamparará",
+      "Porque Moisés iria com eles"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Dt 31:6",
+    "versiculo": "Deuteronômio 31:6",
+    "texto": "Esforçai-vos, e animai-vos; não temais, nem vos espanteis diante deles: porque o Senhor teu Deus é o que vai contigo: não te deixará nem te desamparará.",
+    "aprendizado": "Leia Deuteronômio 31 e veja as palavras de Moisés ao povo e a Josué."
+  },
+  {
+    "id": "DEU-025",
+    "livro": "Deuteronômio",
+    "pergunta": "De quanto em quanto tempo a lei devia ser lida diante de todo o Israel?",
+    "opcoes": [
+      "Todo mês",
+      "Ao fim de cada sete anos",
+      "A cada cinquenta anos"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Dt 31:10-11",
+    "versiculo": "Deuteronômio 31:10-11",
+    "texto": "10 E deu-lhes ordem Moisés, dizendo: Ao fim de cada sete anos, no tempo determinado do ano da remissão, na festa dos tabernáculos, 11 Quando todo o Israel vier a comparecer perante o Senhor teu Deus, no lugar que ele escolher, lerás esta lei diante de todo o Israel aos seus ouvidos.",
+    "aprendizado": "Leia Deuteronômio 31 e veja a ordem de ler a lei ao povo."
+  },
+  {
+    "id": "DEU-026",
+    "livro": "Deuteronômio",
+    "pergunta": "No cântico de Moisés, como é chamado Deus?",
+    "opcoes": [
+      "O Rei do Egito",
+      "O Fogo do deserto",
+      "A Rocha, cuja obra é perfeita"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Dt 32:4",
+    "versiculo": "Deuteronômio 32:4",
+    "texto": "Ele é a Rocha, cuja obra é perfeita, porque todos os seus caminhos juízo são: Deus é a verdade, e não há nele injustiça; justo e reto é.",
+    "aprendizado": "Leia Deuteronômio 32 e veja o cântico de Moisés."
+  },
+  {
+    "id": "DEU-027",
+    "livro": "Deuteronômio",
+    "pergunta": "Como o Senhor guardou o povo no deserto?",
+    "opcoes": [
+      "Como a menina do seu olho",
+      "Como um tesouro enterrado",
+      "Como uma cidade murada"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Dt 32:10-11",
+    "versiculo": "Deuteronômio 32:10-11",
+    "texto": "10 Achou-o na terra do deserto, e num ermo solitário cheio de uivos; trouxe-o ao redor, instruiu-o, guardou-o como a menina do seu olho. 11 Como a águia desperta o seu ninho, se move sobre os seus filhos, estende as suas asas, toma-os, e os leva sobre as suas asas,",
+    "aprendizado": "Leia Deuteronômio 32 e veja o cântico de Moisés sobre a águia e a Rocha."
+  },
+  {
+    "id": "DEU-028",
+    "livro": "Deuteronômio",
+    "pergunta": "Segundo Moisés, que está por baixo do povo?",
+    "opcoes": [
+      "As águas do mar",
+      "Os braços eternos",
+      "As pedras do monte"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Dt 33:27",
+    "versiculo": "Deuteronômio 33:27",
+    "texto": "O Deus eterno te seja por habitação, e por baixo sejam os braços eternos: e ele lance o inimigo de diante de ti, e diga: Destrói-o.",
+    "aprendizado": "Leia Deuteronômio 33 e veja a bênção de Moisés sobre Israel."
+  },
+  {
+    "id": "DEU-029",
+    "livro": "Deuteronômio",
+    "pergunta": "Como estavam os olhos de Moisés aos cento e vinte anos?",
+    "opcoes": [
+      "Estavam cegos",
+      "Viam só de perto",
+      "Nunca se escureceram"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Dt 34:7",
+    "versiculo": "Deuteronômio 34:7",
+    "texto": "Era Moisés da idade de cento e vinte anos quando morreu: os seus olhos nunca se escureceram, nem perdeu o seu vigor.",
+    "aprendizado": "Leia Deuteronômio 34 e veja o fim da vida de Moisés."
+  },
+  {
+    "id": "DEU-030",
+    "livro": "Deuteronômio",
+    "pergunta": "Como o Senhor conhecia Moisés, segundo o texto?",
+    "opcoes": [
+      "Cara a cara",
+      "Só por sonhos",
+      "Por meio de Aarão"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Dt 34:10",
+    "versiculo": "Deuteronômio 34:10",
+    "texto": "E nunca mais se levantou em Israel profeta algum como Moisés, a quem o Senhor conhecera cara a cara;",
+    "aprendizado": "Leia Deuteronômio 34 e veja o fim da vida de Moisés e o que se diz dele."
+  }
+]

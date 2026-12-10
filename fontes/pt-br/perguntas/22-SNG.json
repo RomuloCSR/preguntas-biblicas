@@ -1,0 +1,302 @@
+[
+ {
+  "id": "SNG-001",
+  "livro": "Cânticos",
+  "pergunta": "Segundo o primeiro versículo, de quem é o Cântico de cânticos?",
+  "opcoes": [
+   "De Davi",
+   "De Salomão",
+   "De Ezequias"
+  ],
+  "correta": "B",
+  "dica": "Dica: leia Ct 1:1",
+  "versiculo": "Cânticos 1:1",
+  "texto": "Cântico de cânticos, que é de Salomão.",
+  "aprendizado": "Leia Cânticos 1 e veja como começa este cântico."
+ },
+ {
+  "id": "SNG-002",
+  "livro": "Cânticos",
+  "pergunta": "Que trabalho os filhos da mãe da amada lhe deram?",
+  "opcoes": [
+   "Pastora de camelos",
+   "Guarda de vinhas",
+   "Tecelã de cortinas"
+  ],
+  "correta": "B",
+  "dica": "Dica: leia Ct 1:6",
+  "versiculo": "Cânticos 1:6",
+  "texto": "Não olheis para o eu ser morena; porque o sol resplandeceu sobre mim: os filhos de minha mãe se indignaram contra mim, puseram-me por guarda de vinhas; a minha vinha que me pertence não guardei.",
+  "aprendizado": "Leia Cânticos 1 e veja o que a amada conta de si mesma."
+ },
+ {
+  "id": "SNG-003",
+  "livro": "Cânticos",
+  "pergunta": "Como a amada se descreve em Cânticos 2:1?",
+  "opcoes": [
+   "A palmeira do deserto",
+   "A rosa de Sarom, o lírio dos vales",
+   "A videira do monte"
+  ],
+  "correta": "B",
+  "dica": "Dica: leia Ct 2:1",
+  "versiculo": "Cânticos 2:1",
+  "texto": "Eu sou a rosa de Sarom, o lírio dos vales.",
+  "aprendizado": "Leia Cânticos 2 e veja as imagens de flores e árvores do texto."
+ },
+ {
+  "id": "SNG-004",
+  "livro": "Cânticos",
+  "pergunta": "Com que árvore a amada compara o seu amado?",
+  "opcoes": [
+   "A macieira entre as árvores do bosque",
+   "O cedro do Líbano",
+   "A figueira do campo"
+  ],
+  "correta": "A",
+  "dica": "Dica: leia Ct 2:3",
+  "versiculo": "Cânticos 2:3",
+  "texto": "Qual a macieira entre as árvores do bosque, tal é o meu amado entre os filhos: desejo muito a sua sombra, e debaixo dela me assento; e o seu fruto é doce ao meu paladar.",
+  "aprendizado": "Leia Cânticos 2 e veja a sombra e o fruto da macieira."
+ },
+ {
+  "id": "SNG-005",
+  "livro": "Cânticos",
+  "pergunta": "Segundo a amada, que era o estandarte sobre ela na sala do banquete?",
+  "opcoes": [
+   "A paz",
+   "O amor",
+   "A vitória"
+  ],
+  "correta": "B",
+  "dica": "Dica: leia Ct 2:4",
+  "versiculo": "Cânticos 2:4",
+  "texto": "Levou-me à sala do banquete, e o seu estandarte sobre mim era o amor.",
+  "aprendizado": "Leia Cânticos 2 e veja como a amada fala do amado."
+ },
+ {
+  "id": "SNG-006",
+  "livro": "Cânticos",
+  "pergunta": "Que sinais mostram que o inverno passou?",
+  "opcoes": [
+   "A chuva cessou e as flores se mostram na terra",
+   "Caiu neve sobre os montes",
+   "Os rios secaram"
+  ],
+  "correta": "A",
+  "dica": "Dica: leia Ct 2:11-12",
+  "versiculo": "Cânticos 2:11-12",
+  "texto": "11 Porque eis que passou o inverno: a chuva cessou, e se foi: 12 As flores se mostram na terra, o tempo de cantar chega, e a voz da rola se ouve em nossa terra:",
+  "aprendizado": "Leia Cânticos 2 e veja o convite do amado quando o inverno passa."
+ },
+ {
+  "id": "SNG-007",
+  "livro": "Cânticos",
+  "pergunta": "Que animais fazem mal às vinhas em flor, segundo Cânticos 2:15?",
+  "opcoes": [
+   "As raposinhas",
+   "Os lobos",
+   "Os gafanhotos"
+  ],
+  "correta": "A",
+  "dica": "Dica: leia Ct 2:15",
+  "versiculo": "Cânticos 2:15",
+  "texto": "Tomai-nos as raposas, as raposinhas, que fazem mal às vinhas, porque as nossas vinhas estão em flor.",
+  "aprendizado": "Leia Cânticos 2 e veja o cuidado com as vinhas em flor."
+ },
+ {
+  "id": "SNG-008",
+  "livro": "Cânticos",
+  "pergunta": "Que diz a amada em Cânticos 2:16?",
+  "opcoes": [
+   "O meu amado foi para longe",
+   "O meu amado é meu, e eu sou dele",
+   "O meu amado é rei de muitas terras"
+  ],
+  "correta": "B",
+  "dica": "Dica: leia Ct 2:16",
+  "versiculo": "Cânticos 2:16",
+  "texto": "O meu amado é meu, e eu sou dele: ele apascenta o seu rebanho entre os lírios.",
+  "aprendizado": "Leia Cânticos 2 e veja onde o amado apascenta o seu rebanho."
+ },
+ {
+  "id": "SNG-009",
+  "livro": "Cânticos",
+  "pergunta": "De noite, buscando o amado pela cidade, a quem a amada perguntou por ele?",
+  "opcoes": [
+   "Aos guardas que rondavam pela cidade",
+   "Aos pastores do campo",
+   "Aos vendedores da praça"
+  ],
+  "correta": "A",
+  "dica": "Dica: leia Ct 3:3",
+  "versiculo": "Cânticos 3:3",
+  "texto": "Acharam-me os guardas, que rondavam pela cidade: eu lhes perguntei: Vistes a quem ama a minha alma?",
+  "aprendizado": "Leia Cânticos 3 e veja como a amada buscou a quem a sua alma ama."
+ },
+ {
+  "id": "SNG-010",
+  "livro": "Cânticos",
+  "pergunta": "Quem coroou o rei Salomão no dia do seu desposório?",
+  "opcoes": [
+   "O profeta Natã",
+   "O sumo sacerdote",
+   "Sua mãe"
+  ],
+  "correta": "C",
+  "dica": "Dica: leia Ct 3:11",
+  "versiculo": "Cânticos 3:11",
+  "texto": "Saí, ó filhas de Sião, e contemplai ao rei Salomão com a coroa com que o coroou sua mãe no dia do seu desposório e no dia do júbilo do seu coração.",
+  "aprendizado": "Leia Cânticos 3 e veja o convite às filhas de Sião para contemplar o rei."
+ },
+ {
+  "id": "SNG-011",
+  "livro": "Cânticos",
+  "pergunta": "Que diz o amado da amada em Cânticos 4:7?",
+  "opcoes": [
+   "Tu és forte como um leão",
+   "Tu és sábia como os anciãos",
+   "Tu és toda formosa, e em ti não há mancha"
+  ],
+  "correta": "C",
+  "dica": "Dica: leia Ct 4:7",
+  "versiculo": "Cânticos 4:7",
+  "texto": "Tu és toda formosa, amiga minha, e em ti não há mancha.",
+  "aprendizado": "Leia Cânticos 4 e veja como o amado fala da amada."
+ },
+ {
+  "id": "SNG-012",
+  "livro": "Cânticos",
+  "pergunta": "Com que imagens o amado chama a amada em Cânticos 4:12?",
+  "opcoes": [
+   "Cidade aberta e porta larga",
+   "Jardim fechado, manancial fechado, fonte selada",
+   "Campo deserto e terra seca"
+  ],
+  "correta": "B",
+  "dica": "Dica: leia Ct 4:12",
+  "versiculo": "Cânticos 4:12",
+  "texto": "Jardim fechado és tu, irmã minha, esposa minha, manancial fechado, fonte selada.",
+  "aprendizado": "Leia Cânticos 4 e veja as imagens de jardim e de fonte no texto."
+ },
+ {
+  "id": "SNG-013",
+  "livro": "Cânticos",
+  "pergunta": "Quando o amado bateu à porta, de que estava cheia a sua cabeça?",
+  "opcoes": [
+   "De pó do caminho",
+   "De óleo perfumado",
+   "De orvalho"
+  ],
+  "correta": "C",
+  "dica": "Dica: leia Ct 5:2",
+  "versiculo": "Cânticos 5:2",
+  "texto": "Eu estava dormindo, mas o meu coração vigiava: eis a voz do meu amado que estava batendo: abre-me, irmã minha, amiga minha, pomba minha, perfeita minha, porque a minha cabeça está cheia de orvalho, as minhas guedelhas das gotas da noite;",
+  "aprendizado": "Leia Cânticos 5 e veja o que aconteceu quando o amado bateu à porta."
+ },
+ {
+  "id": "SNG-014",
+  "livro": "Cânticos",
+  "pergunta": "Quando a amada abriu a porta, que tinha acontecido?",
+  "opcoes": [
+   "O amado entrou com os amigos",
+   "O rei estava à porta",
+   "O amado já se tinha retirado"
+  ],
+  "correta": "C",
+  "dica": "Dica: leia Ct 5:6",
+  "versiculo": "Cânticos 5:6",
+  "texto": "Eu abri ao meu amado, mas já o meu amado se tinha retirado, e tinha ido: a minha alma se derreteu quando ele falou; busquei-o e não o achei, chamei-o, e não me respondeu.",
+  "aprendizado": "Leia Cânticos 5 e veja como a amada buscou o amado e não o achou."
+ },
+ {
+  "id": "SNG-015",
+  "livro": "Cânticos",
+  "pergunta": "Segundo a amada, o seu amado traz a bandeira entre quantos?",
+  "opcoes": [
+   "Dez mil",
+   "Cem",
+   "Mil"
+  ],
+  "correta": "A",
+  "dica": "Dica: leia Ct 5:10",
+  "versiculo": "Cânticos 5:10",
+  "texto": "O meu amado é cândido e rubicundo; ele traz a bandeira entre dez mil.",
+  "aprendizado": "Leia Cânticos 5 e veja como a amada responde às filhas de Jerusalém."
+ },
+ {
+  "id": "SNG-016",
+  "livro": "Cânticos",
+  "pergunta": "Para onde desceu o amado, segundo Cânticos 6:2?",
+  "opcoes": [
+   "Ao seu jardim, aos canteiros da especiaria",
+   "Ao mar, para pescar",
+   "À cidade, para o mercado"
+  ],
+  "correta": "A",
+  "dica": "Dica: leia Ct 6:2",
+  "versiculo": "Cânticos 6:2",
+  "texto": "O meu amado desceu ao seu jardim, aos canteiros da especiaria, para se apascentar nos jardins e para colher os lírios.",
+  "aprendizado": "Leia Cânticos 6 e veja a resposta da amada sobre onde estava o amado."
+ },
+ {
+  "id": "SNG-017",
+  "livro": "Cânticos",
+  "pergunta": "Por que nome a amada é chamada em Cânticos 6:13?",
+  "opcoes": [
+   "Moabita",
+   "Sulamita",
+   "Sidônia"
+  ],
+  "correta": "B",
+  "dica": "Dica: leia Ct 6:13",
+  "versiculo": "Cânticos 6:13",
+  "texto": "Volta, volta, ó Sulamita, volta, volta, para que nós te vejamos. Porque olhas para a Sulamita como para as fileiras de dois exércitos?",
+  "aprendizado": "Leia Cânticos 6 e veja o chamado: Volta, volta."
+ },
+ {
+  "id": "SNG-018",
+  "livro": "Cânticos",
+  "pergunta": "Para onde a amada convida o amado a ir de manhã?",
+  "opcoes": [
+   "Ao templo, para oferecer sacrifício",
+   "Ao mercado, para comprar trigo",
+   "Às vinhas, para ver se florescem as vides"
+  ],
+  "correta": "C",
+  "dica": "Dica: leia Ct 7:12",
+  "versiculo": "Cânticos 7:12",
+  "texto": "Levantemo-nos de manhã para ir às vinhas, vejamos se florescem as vides, se se abre a flor, se já brotam as romeiras; ali te darei o meu grande amor.",
+  "aprendizado": "Leia Cânticos 7 e veja o convite para sair ao campo."
+ },
+ {
+  "id": "SNG-019",
+  "livro": "Cânticos",
+  "pergunta": "Segundo Cânticos 8:6, o amor é forte como quê?",
+  "opcoes": [
+   "Como a morte",
+   "Como o ferro",
+   "Como o leão"
+  ],
+  "correta": "A",
+  "dica": "Dica: leia Ct 8:6",
+  "versiculo": "Cânticos 8:6",
+  "texto": "Põe-me como selo sobre o teu coração, como selo sobre o teu braço, porque o amor é forte como a morte, e duro como a sepultura o ciúme: as suas brasas são brasas de fogo, labaredas do Senhor.",
+  "aprendizado": "Leia Cânticos 8 e veja o pedido: Põe-me como selo sobre o teu coração."
+ },
+ {
+  "id": "SNG-020",
+  "livro": "Cânticos",
+  "pergunta": "Segundo Cânticos 8:7, que não poderiam fazer as muitas águas?",
+  "opcoes": [
+   "Regar a vinha",
+   "Encher o vale",
+   "Apagar este amor"
+  ],
+  "correta": "C",
+  "dica": "Dica: leia Ct 8:7",
+  "versiculo": "Cânticos 8:7",
+  "texto": "As muitas águas não poderiam apagar este amor, nem os rios afogá-lo: ainda que desse alguém toda a fazenda de sua casa por este amor, certamente a desprezariam.",
+  "aprendizado": "Leia Cânticos 8 e veja o que o texto diz sobre a força do amor."
+ }
+]

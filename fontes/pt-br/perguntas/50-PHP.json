@@ -1,0 +1,182 @@
+[
+  {
+    "id": "PHP-001",
+    "livro": "Filipenses",
+    "pergunta": "Quem envia esta carta aos santos em Filipos?",
+    "opcoes": [
+      "Paulo e Timóteo",
+      "Paulo e Barnabé",
+      "Pedro e João"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Fp 1:1",
+    "versiculo": "Filipenses 1:1",
+    "texto": "Paulo e Timóteo, servos de Jesus Cristo, a todos os santos em Cristo Jesus, que estão em Filipos, com os bispos e diáconos:",
+    "aprendizado": "Leia Filipenses 1 e veja a alegria de Paulo pelos filipenses."
+  },
+  {
+    "id": "PHP-002",
+    "livro": "Filipenses",
+    "pergunta": "Que diz Paulo do viver e do morrer?",
+    "opcoes": [
+      "O viver é cansaço, e o morrer é fim",
+      "O viver é Cristo, e o morrer é ganho",
+      "O viver é riqueza, e o morrer é perda"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Fp 1:21",
+    "versiculo": "Filipenses 1:21",
+    "texto": "Porque para mim o viver é Cristo, e o morrer é ganho.",
+    "aprendizado": "Leia Filipenses 1 e veja como Paulo esperava em Cristo, mesmo preso."
+  },
+  {
+    "id": "PHP-003",
+    "livro": "Filipenses",
+    "pergunta": "Que sentimento Paulo pede que haja em nós?",
+    "opcoes": [
+      "O dos sábios gregos",
+      "O dos fariseus",
+      "O mesmo que houve em Cristo Jesus"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Fp 2:5",
+    "versiculo": "Filipenses 2:5",
+    "texto": "De modo que haja em vós o mesmo sentimento que houve também em Cristo Jesus,",
+    "aprendizado": "Leia Filipenses 2 e veja como Cristo se humilhou."
+  },
+  {
+    "id": "PHP-004",
+    "livro": "Filipenses",
+    "pergunta": "Que confessará toda a língua?",
+    "opcoes": [
+      "Que Jesus Cristo é o Senhor",
+      "Que Paulo é apóstolo",
+      "Que a lei salva"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Fp 2:10-11",
+    "versiculo": "Filipenses 2:10-11",
+    "texto": "10 Para que ao nome de Jesus se dobre todo o joelho dos que estão nos céus, e na terra, e debaixo da terra, 11 E toda a língua confesse que Jesus Cristo é o Senhor, para a glória de Deus Pai.",
+    "aprendizado": "Leia Filipenses 2 e veja o nome que é sobre todo o nome."
+  },
+  {
+    "id": "PHP-005",
+    "livro": "Filipenses",
+    "pergunta": "Como Paulo manda fazer todas as coisas?",
+    "opcoes": [
+      "Com pressa",
+      "Sem murmurações nem contendas",
+      "Só aos domingos"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Fp 2:14",
+    "versiculo": "Filipenses 2:14",
+    "texto": "Fazei todas as coisas sem murmurações nem contendas;",
+    "aprendizado": "Leia Filipenses 2 e veja como resplandecer como luminares no mundo."
+  },
+  {
+    "id": "PHP-006",
+    "livro": "Filipenses",
+    "pergunta": "De que tribo era Paulo?",
+    "opcoes": [
+      "De Judá",
+      "De Levi",
+      "De Benjamin"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Fp 3:5",
+    "versiculo": "Filipenses 3:5",
+    "texto": "Circuncidado ao oitavo dia, da linhagem de Israel, da tribo de Benjamin, hebreu de hebreus, segundo a lei, fariseu,",
+    "aprendizado": "Leia Filipenses 3 e veja o que Paulo deixou por amor de Cristo."
+  },
+  {
+    "id": "PHP-007",
+    "livro": "Filipenses",
+    "pergunta": "Que faz Paulo com as coisas que atrás ficam?",
+    "opcoes": [
+      "Esquece-se delas e prossegue para o alvo",
+      "Fica pensando nelas",
+      "Volta para buscá-las"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Fp 3:13-14",
+    "versiculo": "Filipenses 3:13-14",
+    "texto": "13 Irmãos, quanto a mim, não julgo que o haja alcançado; 14 Porém uma coisa faço, e é que, esquecendo-me das coisas que atrás ficam, e avançando para as que estão diante de mim, prossigo para o alvo, ao prêmio da soberana vocação de Deus em Cristo Jesus.",
+    "aprendizado": "Leia Filipenses 3 e veja o prêmio da soberana vocação de Deus."
+  },
+  {
+    "id": "PHP-008",
+    "livro": "Filipenses",
+    "pergunta": "Quando devemos regozijar-nos no Senhor?",
+    "opcoes": [
+      "Só nos dias bons",
+      "Sempre",
+      "Só na igreja"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Fp 4:4",
+    "versiculo": "Filipenses 4:4",
+    "texto": "Regozijai-vos sempre no Senhor; outra vez digo, regozijai-vos.",
+    "aprendizado": "Leia Filipenses 4 e veja os conselhos finais de Paulo."
+  },
+  {
+    "id": "PHP-009",
+    "livro": "Filipenses",
+    "pergunta": "Em vez de estar solícitos, que Paulo manda fazer?",
+    "opcoes": [
+      "Guardar tudo em silêncio",
+      "Trabalhar mais",
+      "Levar as petições a Deus em oração, com ação de graças"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Fp 4:6",
+    "versiculo": "Filipenses 4:6",
+    "texto": "De nada estejais solícitos: antes as vossas petições sejam em tudo conhecidas diante de Deus pela oração e súplicas com ação de graças.",
+    "aprendizado": "Leia Filipenses 4 e veja a paz de Deus que guarda os corações."
+  },
+  {
+    "id": "PHP-010",
+    "livro": "Filipenses",
+    "pergunta": "Em que coisas Paulo manda pensar?",
+    "opcoes": [
+      "No que é verdadeiro, justo e puro",
+      "Nos problemas de amanhã",
+      "No mal que os outros fizeram"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Fp 4:8",
+    "versiculo": "Filipenses 4:8",
+    "texto": "Quanto ao mais, irmãos, tudo o que é verdadeiro, tudo o que é honesto, tudo o que é justo, tudo o que é puro, tudo o que é amável, tudo o que é de boa fama, se há alguma virtude, e se há algum louvor, nisso pensai.",
+    "aprendizado": "Leia Filipenses 4 e veja a lista do que é de boa fama."
+  },
+  {
+    "id": "PHP-011",
+    "livro": "Filipenses",
+    "pergunta": "Que diz Paulo que já aprendeu?",
+    "opcoes": [
+      "A pedir sempre mais",
+      "A contentar-se com o que tem",
+      "A não precisar de ninguém"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Fp 4:11",
+    "versiculo": "Filipenses 4:11",
+    "texto": "Não o digo como por necessidade, porque já aprendi a contentar-me com o que tenho.",
+    "aprendizado": "Leia Filipenses 4 e veja como Paulo vivia na fartura e na necessidade."
+  },
+  {
+    "id": "PHP-012",
+    "livro": "Filipenses",
+    "pergunta": "Naquele que o fortalece, que diz Paulo que pode?",
+    "opcoes": [
+      "Pouca coisa",
+      "Só pregar",
+      "Todas as coisas"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Fp 4:13",
+    "versiculo": "Filipenses 4:13",
+    "texto": "Posso todas as coisas naquele que me fortalece.",
+    "aprendizado": "Leia Filipenses 4 e veja que Paulo podia todas as coisas naquele que o fortalecia."
+  }
+]

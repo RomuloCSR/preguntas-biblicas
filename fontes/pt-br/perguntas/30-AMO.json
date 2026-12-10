@@ -1,0 +1,302 @@
+[
+  {
+    "id": "AMO-001",
+    "livro": "Amós",
+    "pergunta": "Amós era de entre quem, antes de profetizar?",
+    "opcoes": [
+      "Dos pastores de Tecoa",
+      "Dos sacerdotes de Betel",
+      "Dos príncipes de Jerusalém"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Am 1:1",
+    "versiculo": "Amós 1:1",
+    "texto": "As palavras de Amós, que era de entre os pastores de Tecoa, as quais viu sobre Israel, nos dias de Uzias, rei de Judá, e nos dias de Jeroboão, filho de Joás, rei de Israel, dois anos antes do terremoto.",
+    "aprendizado": "Deus chamou um pastor para levar a sua palavra. Leia Amós 1 e veja como o livro começa."
+  },
+  {
+    "id": "AMO-002",
+    "livro": "Amós",
+    "pergunta": "Por que o Senhor fala contra Judá em Amós 2:4?",
+    "opcoes": [
+      "Porque perderam uma guerra",
+      "Porque rejeitaram a lei do Senhor",
+      "Porque não tinham rei"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Am 2:4",
+    "versiculo": "Amós 2:4",
+    "texto": "Assim diz o Senhor: Por três transgressões de Judá, e por quatro, não o afastarei, porque rejeitaram a lei do Senhor, e não guardaram os seus estatutos, e as suas mentiras os enganaram, após as quais andaram seus pais.",
+    "aprendizado": "Deixar a lei do Senhor é o pecado citado. Leia Amós 2 e veja o que o texto diz."
+  },
+  {
+    "id": "AMO-003",
+    "livro": "Amós",
+    "pergunta": "Por quanto Israel vendia o necessitado, segundo Amós 2:6?",
+    "opcoes": [
+      "Por um cesto de figos",
+      "Por uma ovelha",
+      "Por um par de sapatos"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Am 2:6",
+    "versiculo": "Amós 2:6",
+    "texto": "Assim diz o Senhor: Por três transgressões de Israel, e por quatro, não o afastarei, porque vendem o justo por dinheiro, e o necessitado por um par de sapatos,",
+    "aprendizado": "Deus vê a injustiça contra o justo e o necessitado. Leia Amós 2 e veja a acusação."
+  },
+  {
+    "id": "AMO-004",
+    "livro": "Amós",
+    "pergunta": "O que o povo mandou dizer aos profetas?",
+    "opcoes": [
+      "Não profetizareis",
+      "Ide a Jerusalém",
+      "Profetizai mais alto"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Am 2:12",
+    "versiculo": "Amós 2:12",
+    "texto": "Mas vós aos nazireus destes vinho a beber, e aos profetas mandastes, dizendo: Não profetizareis.",
+    "aprendizado": "Deus tinha levantado profetas, mas o povo os calou. Leia Amós 2 e veja o cuidado de Deus."
+  },
+  {
+    "id": "AMO-005",
+    "livro": "Amós",
+    "pergunta": "Complete: \"Acaso andarão dois juntos, se não estiverem de...\"",
+    "opcoes": [
+      "Caminho",
+      "Concerto",
+      "Pressa"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Am 3:3",
+    "versiculo": "Amós 3:3",
+    "texto": "Acaso andarão dois juntos, se não estiverem de concerto?",
+    "aprendizado": "O profeta usa perguntas simples do dia a dia. Leia Amós 3 e veja as outras perguntas."
+  },
+  {
+    "id": "AMO-006",
+    "livro": "Amós",
+    "pergunta": "A quem o Senhor revela o seu segredo antes de fazer alguma coisa?",
+    "opcoes": [
+      "Aos sábios do Egito",
+      "Aos reis da terra",
+      "Aos seus servos, os profetas"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Am 3:7",
+    "versiculo": "Amós 3:7",
+    "texto": "Certamente o Senhor JEOVÁ não fará coisa alguma, sem ter revelado o seu segredo aos seus servos, os profetas.",
+    "aprendizado": "Deus fala por meio dos seus profetas. Leia Amós 3 e veja o que o texto diz."
+  },
+  {
+    "id": "AMO-007",
+    "livro": "Amós",
+    "pergunta": "Que frase se repete várias vezes em Amós 4?",
+    "opcoes": [
+      "Contudo não vos convertestes a mim",
+      "Bem-aventurado o povo",
+      "Eis que vêm dias de festa"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Am 4:6",
+    "versiculo": "Amós 4:6",
+    "texto": "Por isso também vos dei limpeza de dentes em todas as vossas cidades, e falta de pão em todos os vossos lugares; contudo não vos convertestes a mim, disse o Senhor.",
+    "aprendizado": "Deus avisou muitas vezes, e o povo não voltou. Leia Amós 4 e conte quantas vezes a frase aparece."
+  },
+  {
+    "id": "AMO-008",
+    "livro": "Amós",
+    "pergunta": "O que Deus manda Israel fazer em Amós 4:12?",
+    "opcoes": [
+      "Preparar uma festa",
+      "Preparar-se para encontrar o seu Deus",
+      "Preparar-se para a guerra"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Am 4:12",
+    "versiculo": "Amós 4:12",
+    "texto": "Portanto, assim te farei, ó Israel! Porque pois isto te farei, prepara-te, ó Israel, a encontrares o teu Deus.",
+    "aprendizado": "O Senhor dos Exércitos é o que forma os montes e cria o vento. Leia Amós 4 e veja o aviso."
+  },
+  {
+    "id": "AMO-009",
+    "livro": "Amós",
+    "pergunta": "O que o Senhor diz à casa de Israel em Amós 5:4?",
+    "opcoes": [
+      "Buscai a Betel, e vivei",
+      "Buscai riquezas, e vivei",
+      "Buscai-me, e vivei"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Am 5:4",
+    "versiculo": "Amós 5:4",
+    "texto": "Porque assim diz o Senhor à casa de Israel: Buscai-me, e vivei.",
+    "aprendizado": "O convite é buscar o próprio Senhor. Leia Amós 5 e veja onde não buscar."
+  },
+  {
+    "id": "AMO-010",
+    "livro": "Amós",
+    "pergunta": "Onde o povo devia estabelecer o juízo, segundo Amós 5:15?",
+    "opcoes": [
+      "Na porta",
+      "No palácio do rei",
+      "No deserto"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Am 5:15",
+    "versiculo": "Amós 5:15",
+    "texto": "Aborrecei o mal, e amai o bem, e estabelecei o juízo na porta: porventura o Senhor, o Deus dos Exércitos, terá piedade do resto de José.",
+    "aprendizado": "Aborrecer o mal e amar o bem é o chamado. Leia Amós 5 e veja o que o texto pede."
+  },
+  {
+    "id": "AMO-011",
+    "livro": "Amós",
+    "pergunta": "Como Deus quer que corra o juízo, segundo Amós 5:24?",
+    "opcoes": [
+      "Como o vento",
+      "Como as águas",
+      "Como o fogo"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Am 5:24",
+    "versiculo": "Amós 5:24",
+    "texto": "Corra porém o juízo como as águas, e a justiça como o ribeiro impetuoso.",
+    "aprendizado": "Deus rejeita festas sem justiça. Leia Amós 5 e veja o que ele quer."
+  },
+  {
+    "id": "AMO-012",
+    "livro": "Amós",
+    "pergunta": "Os descansados em Sião bebiam vinho e se ungiam, mas pelo que não se afligiam?",
+    "opcoes": [
+      "Pela falta de vinho",
+      "Pelos seus inimigos",
+      "Pela quebra de José"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Am 6:6",
+    "versiculo": "Amós 6:6",
+    "texto": "Que bebem vinho de taças, e se ungem com o mais excelente óleo: mas não se afligem pela quebra de José:",
+    "aprendizado": "O aviso é contra o conforto que ignora a ruína do povo. Leia Amós 6 e veja o que o texto diz."
+  },
+  {
+    "id": "AMO-013",
+    "livro": "Amós",
+    "pergunta": "O que Amós pediu ao Senhor na visão dos gafanhotos?",
+    "opcoes": [
+      "Ora perdoa: como se levantará Jacó? porque é pequeno",
+      "Envia mais gafanhotos",
+      "Leva-me para Judá"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Am 7:2",
+    "versiculo": "Amós 7:2",
+    "texto": "E aconteceu que, como eles de todo tivessem comido a erva da terra, eu disse: Senhor JEOVÁ, ora perdoa: como se levantará Jacó? porque é pequeno.",
+    "aprendizado": "Amós intercedeu pelo povo, e o Senhor se arrependeu disso. Leia Amós 7 e veja a resposta."
+  },
+  {
+    "id": "AMO-014",
+    "livro": "Amós",
+    "pergunta": "O que o Senhor tinha na mão, sobre o muro, na visão de Amós?",
+    "opcoes": [
+      "Uma trombeta",
+      "Um prumo",
+      "Uma espada"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Am 7:7-8",
+    "versiculo": "Amós 7:7-8",
+    "texto": "7 Mostrou-me também assim; e eis que o Senhor estava sobre um muro, feito a prumo: e tinha um prumo na sua mão. 8 E o Senhor me disse: Que vês tu, Amós? E eu disse: Um prumo. Então disse o Senhor: Eis que eu porei o prumo no meio do meu povo Israel, e daqui por diante nunca mais passarei por ele.",
+    "aprendizado": "O Senhor põe o prumo no meio do seu povo. Leia Amós 7 e veja a visão."
+  },
+  {
+    "id": "AMO-015",
+    "livro": "Amós",
+    "pergunta": "Quem era Amazia, que se opôs a Amós?",
+    "opcoes": [
+      "O rei de Judá",
+      "Um profeta de Tecoa",
+      "O sacerdote em Betel"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Am 7:10",
+    "versiculo": "Amós 7:10",
+    "texto": "Então Amazia, o sacerdote em Betel, enviou a Jeroboão, rei de Israel, dizendo: Amós tem conspirado contra ti, no meio da casa de Israel; a terra não poderá sofrer todas as suas palavras.",
+    "aprendizado": "Amazia acusou Amós diante do rei. Leia Amós 7 e veja como Amós respondeu."
+  },
+  {
+    "id": "AMO-016",
+    "livro": "Amós",
+    "pergunta": "O que Amós fazia antes de o Senhor o chamar?",
+    "opcoes": [
+      "Era boieiro e colhia figos bravos",
+      "Era escriba do rei",
+      "Era sacerdote no templo"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Am 7:14",
+    "versiculo": "Amós 7:14",
+    "texto": "E respondeu Amós, e disse a Amazia: Eu não era profeta, nem filho de profeta, mas boieiro, e colhia figos bravos.",
+    "aprendizado": "Amós disse que era boieiro e colhia figos bravos, não profeta nem filho de profeta. Leia Amós 7 e veja."
+  },
+  {
+    "id": "AMO-017",
+    "livro": "Amós",
+    "pergunta": "O que Amós viu na visão de Amós 8:1-2?",
+    "opcoes": [
+      "Um vale de ossos secos",
+      "Um cesto de frutos do verão",
+      "Uma estátua de ouro"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Am 8:2",
+    "versiculo": "Amós 8:2",
+    "texto": "E disse: Que vês, Amós? E eu disse: Um cesto de frutos do verão. Então o Senhor me disse: Tem vindo o fim sobre o meu povo Israel; daqui por diante nunca mais passarei por ele.",
+    "aprendizado": "A visão anuncia o fim que vinha sobre Israel. Leia Amós 8 e veja o que o Senhor disse."
+  },
+  {
+    "id": "AMO-018",
+    "livro": "Amós",
+    "pergunta": "Que fome o Senhor diz que enviaria sobre a terra?",
+    "opcoes": [
+      "De carne",
+      "De pão",
+      "De ouvir as palavras do Senhor"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Am 8:11",
+    "versiculo": "Amós 8:11",
+    "texto": "Eis que vêm dias, diz o Senhor JEOVÁ, em que enviarei fome sobre a terra, não fome de pão, nem sede de água, mas de ouvir as palavras do Senhor.",
+    "aprendizado": "O texto mostra o valor da palavra do Senhor. Leia Amós 8 e veja a fome anunciada."
+  },
+  {
+    "id": "AMO-019",
+    "livro": "Amós",
+    "pergunta": "O que o Senhor promete levantar naquele dia, em Amós 9:11?",
+    "opcoes": [
+      "A caída tenda de Davi",
+      "O bezerro de Betel",
+      "Os palácios de Samaria"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Am 9:11",
+    "versiculo": "Amós 9:11",
+    "texto": "Naquele dia tornarei a levantar a caída tenda de Davi, e cercarei as suas aberturas, e tornarei a levantar as suas ruínas, e a edificarei como nos dias da antiguidade;",
+    "aprendizado": "Depois do juízo, vem a promessa de restauração. Leia Amós 9 e veja o fim do livro."
+  },
+  {
+    "id": "AMO-020",
+    "livro": "Amós",
+    "pergunta": "O que o Senhor promete ao povo plantado na sua terra?",
+    "opcoes": [
+      "Terão de comprar a terra",
+      "Não serão mais arrancados da sua terra",
+      "Serão levados para longe"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Am 9:15",
+    "versiculo": "Amós 9:15",
+    "texto": "E os plantarei na sua terra, e não serão mais arrancados da sua terra que lhes dei, diz o Senhor teu Deus.",
+    "aprendizado": "O livro termina com o povo plantado pelo Senhor. Leia Amós 9 e veja as promessas."
+  }
+]

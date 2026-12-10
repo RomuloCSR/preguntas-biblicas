@@ -1,0 +1,452 @@
+[
+  {
+    "id": "GEN-001",
+    "livro": "Gênesis",
+    "pergunta": "Como criou Deus o homem?",
+    "opcoes": [
+      "À sua imagem, macho e fêmea",
+      "Semelhante aos anjos do céu",
+      "Do mesmo modo que os animais do campo"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Gn 1:27",
+    "versiculo": "Gênesis 1:27",
+    "texto": "E criou Deus o homem à sua imagem: à imagem de Deus o criou: macho e fêmea os criou.",
+    "aprendizado": "Leia Gênesis 1 e veja como Deus criou tudo e fez o homem à sua imagem."
+  },
+  {
+    "id": "GEN-002",
+    "livro": "Gênesis",
+    "pergunta": "Por que Deus disse que faria uma ajudadora para o homem?",
+    "opcoes": [
+      "Porque o homem não sabia cuidar do jardim",
+      "Porque não era bom que o homem estivesse só",
+      "Porque o homem pediu uma companheira"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Gn 2:18",
+    "versiculo": "Gênesis 2:18",
+    "texto": "E disse o Senhor Deus: Não é bom que o homem esteja só: far-lhe-ei uma ajudadora que esteja como diante dele.",
+    "aprendizado": "Leia Gênesis 2 e veja como Deus formou o homem e lhe deu uma companheira."
+  },
+  {
+    "id": "GEN-003",
+    "livro": "Gênesis",
+    "pergunta": "Depois que Adão comeu da árvore, que lhe perguntou o Senhor Deus?",
+    "opcoes": [
+      "Por que fugiste?",
+      "Quem te deu do fruto?",
+      "Onde estás?"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Gn 3:9",
+    "versiculo": "Gênesis 3:9",
+    "texto": "E chamou o Senhor Deus a Adão, e disse-lhe: Onde estás?",
+    "aprendizado": "Leia Gênesis 3 e veja como o Senhor Deus chamou Adão no jardim."
+  },
+  {
+    "id": "GEN-004",
+    "livro": "Gênesis",
+    "pergunta": "Que disse Deus a Caim sobre o pecado?",
+    "opcoes": [
+      "Que o pecado já estava perdoado",
+      "Que o pecado jaz à porta, e sobre ele dominarás",
+      "Que o pecado só viria sobre Abel"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Gn 4:7",
+    "versiculo": "Gênesis 4:7",
+    "texto": "Se bem fizeres, não haverá aceitação para ti? se não fizeres bem, o pecado jaz à porta, e para ti será o seu desejo, e sobre ele dominarás.",
+    "aprendizado": "Leia Gênesis 4 e veja o aviso que Deus deu a Caim antes do mal acontecer."
+  },
+  {
+    "id": "GEN-005",
+    "livro": "Gênesis",
+    "pergunta": "Que diz o texto sobre Enoque?",
+    "opcoes": [
+      "Andou com Deus, e Deus para si o tomou",
+      "Foi rei de uma grande cidade",
+      "Construiu um altar em Betel"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Gn 5:24",
+    "versiculo": "Gênesis 5:24",
+    "texto": "E andou Enoque com Deus; e não estava mais; porque Deus para si o tomou.",
+    "aprendizado": "Leia Gênesis 5 e veja a lista das gerações de Adão e a vida de Enoque."
+  },
+  {
+    "id": "GEN-006",
+    "livro": "Gênesis",
+    "pergunta": "Que entendeu Noé quando a pomba trouxe uma folha de oliveira?",
+    "opcoes": [
+      "Que as águas tinham minguado sobre a terra",
+      "Que devia soltar todos os animais",
+      "Que a arca chegara ao Egito"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Gn 8:11",
+    "versiculo": "Gênesis 8:11",
+    "texto": "E a pomba voltou a ele sobre a tarde; e eis, arrancada, uma folha de oliveira no seu bico: e conheceu Noé que as águas tinham minguado sobre a terra.",
+    "aprendizado": "Leia Gênesis 8 e veja como Deus se lembrou de Noé depois do dilúvio."
+  },
+  {
+    "id": "GEN-007",
+    "livro": "Gênesis",
+    "pergunta": "Que pôs Deus na nuvem por sinal do concerto com a terra?",
+    "opcoes": [
+      "O seu arco",
+      "Uma estrela nova",
+      "Uma coluna de fogo"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Gn 9:13",
+    "versiculo": "Gênesis 9:13",
+    "texto": "O meu arco tenho posto na nuvem: este será por sinal do concerto entre mim e a terra.",
+    "aprendizado": "Leia Gênesis 9 e veja a aliança que Deus fez com Noé e com todo vivente."
+  },
+  {
+    "id": "GEN-008",
+    "livro": "Gênesis",
+    "pergunta": "Por que a cidade se chamou Babel?",
+    "opcoes": [
+      "Porque ali nasceu Abrão",
+      "Porque ali a arca repousou",
+      "Porque ali o Senhor confundiu a língua de toda a terra"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Gn 11:9",
+    "versiculo": "Gênesis 11:9",
+    "texto": "Por isso se chamou o seu nome Babel, porque ali confundiu o Senhor a língua de toda a terra, e dali os espalhou o Senhor sobre a face de toda a terra.",
+    "aprendizado": "Leia Gênesis 11 e veja o que aconteceu com a torre e a cidade de Babel."
+  },
+  {
+    "id": "GEN-009",
+    "livro": "Gênesis",
+    "pergunta": "Que mandou o Senhor a Abrão?",
+    "opcoes": [
+      "Ficar em Harã e cuidar do pai",
+      "Descer ao Egito e servir a Faraó",
+      "Sair da sua terra para a terra que Deus lhe mostraria"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Gn 12:1",
+    "versiculo": "Gênesis 12:1",
+    "texto": "Ora o Senhor disse a Abrão: Sai-te da tua terra, e da tua parentela, e da casa de teu pai, para a terra que eu te mostrarei.",
+    "aprendizado": "Leia Gênesis 12 e veja o chamado de Abrão e como ele partiu."
+  },
+  {
+    "id": "GEN-010",
+    "livro": "Gênesis",
+    "pergunta": "Por que Abrão disse a Ló que não houvesse contenda entre eles?",
+    "opcoes": [
+      "Porque a terra era pequena demais",
+      "Porque eram irmãos",
+      "Porque Ló era mais velho"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Gn 13:8-9",
+    "versiculo": "Gênesis 13:8-9",
+    "texto": "8 E disse Abrão a Ló: Ora não haja contenda entre mim e ti, e entre os meus pastores e os teus pastores, porque irmãos homens somos. 9 Não está toda a terra diante de ti? Eia, pois, aparta-te de mim; se escolheres a esquerda, irei para a direita; e se a direita escolheres, eu irei para a esquerda.",
+    "aprendizado": "Leia Gênesis 13 e veja como Abrão deixou Ló escolher primeiro a terra."
+  },
+  {
+    "id": "GEN-011",
+    "livro": "Gênesis",
+    "pergunta": "Que trouxe Melquisedeque, rei de Salém, a Abrão?",
+    "opcoes": [
+      "Ouro e prata",
+      "Ovelhas e bois",
+      "Pão e vinho"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Gn 14:18",
+    "versiculo": "Gênesis 14:18",
+    "texto": "E Melquisedeque, rei de Salém, trouxe pão e vinho: e era este sacerdote do Deus altíssimo.",
+    "aprendizado": "Leia Gênesis 14 e veja como Abrão foi abençoado por Melquisedeque."
+  },
+  {
+    "id": "GEN-012",
+    "livro": "Gênesis",
+    "pergunta": "Quando Deus mandou contar as estrelas, que fez Abrão?",
+    "opcoes": [
+      "Pediu um sinal no céu",
+      "Riu-se em seu coração",
+      "Creu no Senhor, e isto lhe foi imputado por justiça"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Gn 15:5-6",
+    "versiculo": "Gênesis 15:5-6",
+    "texto": "5 Então o levou fora, e disse: Olha agora para os céus, e conta as estrelas, se as podes contar. E disse-lhe: Assim será a tua semente. 6 E creu ele no Senhor, e imputou-lhe isto por justiça.",
+    "aprendizado": "Leia Gênesis 15 e veja a promessa de Deus a Abrão sobre a sua semente."
+  },
+  {
+    "id": "GEN-013",
+    "livro": "Gênesis",
+    "pergunta": "Por que o nome de Abrão foi mudado para Abraão?",
+    "opcoes": [
+      "Porque ele mudou de terra",
+      "Porque Deus o pôs por pai da multidão de nações",
+      "Porque ele venceu os reis"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Gn 17:5",
+    "versiculo": "Gênesis 17:5",
+    "texto": "E não se chamará mais o teu nome Abrão, mas Abraão será o teu nome; porque por pai da multidão de nações te tenho posto:",
+    "aprendizado": "Leia Gênesis 17 e veja o concerto que Deus fez com Abraão."
+  },
+  {
+    "id": "GEN-014",
+    "livro": "Gênesis",
+    "pergunta": "Que pergunta fez o Senhor quando Sara riu da promessa?",
+    "opcoes": [
+      "Por que não crês em mim?",
+      "Haveria coisa alguma difícil ao Senhor?",
+      "Quem te disse que és velha?"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Gn 18:14",
+    "versiculo": "Gênesis 18:14",
+    "texto": "Haveria coisa alguma difícil ao SENHOR? Ao tempo determinado tornarei a ti por este tempo da vida, e Sara terá um filho.",
+    "aprendizado": "Leia Gênesis 18 e veja a visita dos três homens a Abraão e a promessa a Sara."
+  },
+  {
+    "id": "GEN-015",
+    "livro": "Gênesis",
+    "pergunta": "No deserto, quando a água acabou, que fez Deus por Hagar?",
+    "opcoes": [
+      "Abriu-lhe os olhos, e ela viu um poço de água",
+      "Mandou chuva do céu",
+      "Levou-a de volta à casa de Abraão"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Gn 21:19",
+    "versiculo": "Gênesis 21:19",
+    "texto": "E abriu-lhe Deus os olhos, e viu um poço de água: e foi-se, e encheu o odre de água, e deu de beber ao moço.",
+    "aprendizado": "Leia Gênesis 21 e veja como Deus ouviu a voz do moço no deserto."
+  },
+  {
+    "id": "GEN-016",
+    "livro": "Gênesis",
+    "pergunta": "Que nome deu Abraão ao lugar no monte?",
+    "opcoes": [
+      "O Senhor é minha bandeira",
+      "Casa de Deus",
+      "O Senhor proverá"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Gn 22:14",
+    "versiculo": "Gênesis 22:14",
+    "texto": "E chamou Abraão o nome daquele lugar, o Senhor proverá; donde se diz até ao dia de hoje: No monte do Senhor se proverá.",
+    "aprendizado": "Leia Gênesis 22 e veja como Deus proveu no monte para Abraão e Isaque."
+  },
+  {
+    "id": "GEN-017",
+    "livro": "Gênesis",
+    "pergunta": "Quando apareceu Rebeca ao servo de Abraão?",
+    "opcoes": [
+      "Antes que ele acabasse de falar",
+      "Três dias depois da oração",
+      "No outro dia de manhã"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Gn 24:15",
+    "versiculo": "Gênesis 24:15",
+    "texto": "E sucedeu que, antes que ele acabasse de falar, eis que Rebeca, que havia nascido a Betuel, filho de Milca, mulher de Naor, irmão de Abraão, saía com o seu cântaro sobre o seu ombro.",
+    "aprendizado": "Leia Gênesis 24 e veja como Deus guiou o servo de Abraão até Rebeca."
+  },
+  {
+    "id": "GEN-018",
+    "livro": "Gênesis",
+    "pergunta": "Que vendeu Esaú a Jacó por pão e guisado de lentilhas?",
+    "opcoes": [
+      "O seu rebanho",
+      "A sua primogenitura",
+      "A sua terra"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Gn 25:33-34",
+    "versiculo": "Gênesis 25:33-34",
+    "texto": "33 Então disse Jacó: Jura-me hoje. E jurou-lhe e vendeu a sua primogenitura a Jacó. 34 E Jacó deu pão a Esaú e o guisado das lentilhas; e comeu, e bebeu, e levantou-se, e foi-se. Assim desprezou Esaú a sua primogenitura.",
+    "aprendizado": "Leia Gênesis 25 e veja como Esaú desprezou a sua primogenitura."
+  },
+  {
+    "id": "GEN-019",
+    "livro": "Gênesis",
+    "pergunta": "Por que Isaque chamou o poço de Reobote?",
+    "opcoes": [
+      "Porque o Senhor os alargou",
+      "Porque ali brigaram muito",
+      "Porque a água era amarga"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Gn 26:22",
+    "versiculo": "Gênesis 26:22",
+    "texto": "E partiu dali, e cavou outro poço, e não porfiaram sobre ele: por isso chamou o seu nome Reobote, e disse: Porque agora nos alargou o Senhor, e crescemos nesta terra.",
+    "aprendizado": "Leia Gênesis 26 e veja como Isaque cavou poços em vez de brigar."
+  },
+  {
+    "id": "GEN-020",
+    "livro": "Gênesis",
+    "pergunta": "Que viu Jacó em sonho em Betel?",
+    "opcoes": [
+      "Uma coluna de nuvem sobre a tenda",
+      "Sete vacas gordas saindo do rio",
+      "Uma escada até os céus, e anjos subindo e descendo"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Gn 28:12",
+    "versiculo": "Gênesis 28:12",
+    "texto": "E sonhou: e eis uma escada era posta na terra, cujo topo tocava nos céus: e eis que os anjos de Deus subiam e desciam por ela;",
+    "aprendizado": "Leia Gênesis 28 e veja o sonho de Jacó e a promessa do Senhor."
+  },
+  {
+    "id": "GEN-021",
+    "livro": "Gênesis",
+    "pergunta": "Por que os sete anos de serviço pareceram poucos dias a Jacó?",
+    "opcoes": [
+      "Porque Labão lhe pagava bem",
+      "Porque o trabalho era leve",
+      "Pelo muito que amava Raquel"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Gn 29:20",
+    "versiculo": "Gênesis 29:20",
+    "texto": "Assim serviu Jacó sete anos por Raquel; e foram aos seus olhos como poucos dias, pelo muito que a amava.",
+    "aprendizado": "Leia Gênesis 29 e veja como Jacó serviu a Labão por Raquel."
+  },
+  {
+    "id": "GEN-022",
+    "livro": "Gênesis",
+    "pergunta": "Que novo nome recebeu Jacó?",
+    "opcoes": [
+      "Abraão",
+      "Israel",
+      "Judá"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Gn 32:28",
+    "versiculo": "Gênesis 32:28",
+    "texto": "Então disse: Não se chamará mais o teu nome Jacó, mas Israel: pois como príncipe lutaste com Deus, e com os homens, e prevaleceste.",
+    "aprendizado": "Leia Gênesis 32 e veja como Jacó lutou e foi abençoado."
+  },
+  {
+    "id": "GEN-023",
+    "livro": "Gênesis",
+    "pergunta": "Que fez Esaú quando reencontrou Jacó?",
+    "opcoes": [
+      "Correu ao seu encontro, abraçou-o, e choraram",
+      "Mandou prendê-lo",
+      "Recusou-se a vê-lo"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Gn 33:4",
+    "versiculo": "Gênesis 33:4",
+    "texto": "Então Esaú correu-lhe ao encontro, e abraçou-o, e lançou-se sobre o seu pescoço, e beijou-o; e choraram.",
+    "aprendizado": "Leia Gênesis 33 e veja como Esaú correu ao encontro de Jacó, abraçou-o e beijou-o, e choraram."
+  },
+  {
+    "id": "GEN-024",
+    "livro": "Gênesis",
+    "pergunta": "Por que Israel amava José mais que a todos os filhos?",
+    "opcoes": [
+      "Porque era o mais forte",
+      "Porque era o primogênito",
+      "Porque era filho da sua velhice"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Gn 37:3",
+    "versiculo": "Gênesis 37:3",
+    "texto": "E Israel amava a José mais do que a todos os seus filhos, porque era filho da sua velhice; e fez-lhe uma túnica de várias cores.",
+    "aprendizado": "Leia Gênesis 37 e veja os sonhos de José e a inveja dos irmãos."
+  },
+  {
+    "id": "GEN-025",
+    "livro": "Gênesis",
+    "pergunta": "Que razão José deu para não fazer aquele tamanho mal na casa do seu senhor?",
+    "opcoes": [
+      "Porque pecaria contra Deus",
+      "Porque perderia o salário",
+      "Porque voltaria a Canaã"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Gn 39:9",
+    "versiculo": "Gênesis 39:9",
+    "texto": "Ninguém há maior do que eu nesta casa, e nenhuma coisa me vedou, senão a ti, porque tu és sua mulher; como pois faria eu este tamanho mal, e pecaria contra Deus?",
+    "aprendizado": "Leia Gênesis 39 e veja que José não quis pecar contra Deus."
+  },
+  {
+    "id": "GEN-026",
+    "livro": "Gênesis",
+    "pergunta": "Que disse José ao copeiro e ao padeiro sobre os sonhos?",
+    "opcoes": [
+      "Só os magos sabem interpretar",
+      "Não são de Deus as interpretações?",
+      "Esquecei os vossos sonhos"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Gn 40:8",
+    "versiculo": "Gênesis 40:8",
+    "texto": "E eles lhe disseram: Temos sonhado um sonho, e ninguém há que o interprete. E José disse-lhes: Não são de Deus as interpretações? contai-mo, peço-vos.",
+    "aprendizado": "Leia Gênesis 40 e veja como José interpretou os sonhos na prisão."
+  },
+  {
+    "id": "GEN-027",
+    "livro": "Gênesis",
+    "pergunta": "Que pediu Judá a José no lugar de Benjamin?",
+    "opcoes": [
+      "Pagar o copo com prata",
+      "Ficar ele mesmo por escravo em lugar do moço",
+      "Voltar com todos a Canaã"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Gn 44:33",
+    "versiculo": "Gênesis 44:33",
+    "texto": "Agora, pois, fique teu servo em lugar deste moço por escravo de meu senhor, e que suba o moço com os seus irmãos.",
+    "aprendizado": "Leia Gênesis 44 e veja como Judá se ofereceu por amor ao pai."
+  },
+  {
+    "id": "GEN-028",
+    "livro": "Gênesis",
+    "pergunta": "Segundo José, por que Deus o enviou adiante dos irmãos?",
+    "opcoes": [
+      "Para castigar os irmãos",
+      "Para ficar rico no Egito",
+      "Para conservação da vida"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Gn 45:5",
+    "versiculo": "Gênesis 45:5",
+    "texto": "Agora, pois, não vos entristeçais, nem vos pese aos vossos olhos por me haverdes vendido para cá; porque para conservação da vida, Deus me enviou diante da vossa face.",
+    "aprendizado": "Leia Gênesis 45 e veja como José se deu a conhecer aos irmãos."
+  },
+  {
+    "id": "GEN-029",
+    "livro": "Gênesis",
+    "pergunta": "Que disse Deus a Jacó sobre descer ao Egito?",
+    "opcoes": [
+      "Não temas, porque descerei contigo",
+      "Não vás, fica em Canaã",
+      "Vai sozinho, e manda os filhos depois"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Gn 46:3-4",
+    "versiculo": "Gênesis 46:3-4",
+    "texto": "3 E disse: Eu sou o Deus, o Deus de teu pai; não temas de descer ao Egito, porque eu te farei ali uma grande nação. 4 E descerei contigo ao Egito, e certamente te farei tornar a subir, e José porá a sua mão sobre os teus olhos.",
+    "aprendizado": "Leia Gênesis 46 e veja como Jacó desceu ao Egito para ver José."
+  },
+  {
+    "id": "GEN-030",
+    "livro": "Gênesis",
+    "pergunta": "Ao abençoar os filhos de José, como Jacó chamou o anjo de Deus?",
+    "opcoes": [
+      "O anjo que apareceu a Hagar",
+      "O anjo que me livrou de todo o mal",
+      "O anjo que guardava o jardim"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Gn 48:15-16",
+    "versiculo": "Gênesis 48:15-16",
+    "texto": "15 E abençoou a José, e disse: O Deus, em cuja presença andaram os meus pais Abraão e Isaque, o Deus que me sustentou, desde que eu nasci até este dia: 16 O anjo que me livrou de todo o mal, abençoe estes rapazes, e seja chamado nele o meu nome, e o nome de meus pais Abraão e Isaque, e multipliquem-se, como peixes, em multidão no meio da terra.",
+    "aprendizado": "Leia Gênesis 48 e veja como Jacó abençoou Efraim e Manassés."
+  }
+]

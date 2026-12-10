@@ -1,0 +1,452 @@
+[
+  {
+    "id": "NUM-001",
+    "livro": "Números",
+    "pergunta": "No censo, a partir de que idade os homens foram contados?",
+    "opcoes": [
+      "Doze anos para cima",
+      "Vinte anos para cima",
+      "Trinta anos para cima"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Nm 1:2-3",
+    "versiculo": "Números 1:2-3",
+    "texto": "2 Tomai a soma de toda a congregação dos filhos de Israel, segundo as suas gerações, segundo a casa de seus pais, no número dos nomes de todo o macho, cabeça por cabeça; 3 Da idade de vinte anos e para cima, todos os que saem à guerra em Israel: a estes contareis segundo os seus exércitos, tu e Aarão.",
+    "aprendizado": "Leia Números 1 e veja como o povo foi contado no deserto."
+  },
+  {
+    "id": "NUM-002",
+    "livro": "Números",
+    "pergunta": "Os levitas foram tomados pelo Senhor em lugar de quem?",
+    "opcoes": [
+      "De todo o primogênito de Israel",
+      "Dos anciãos do povo",
+      "Dos guerreiros de Judá"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Nm 3:12",
+    "versiculo": "Números 3:12",
+    "texto": "E eu, eis que, tenho tomado os levitas do meio dos filhos de Israel, em lugar de todo o primogênito, que abre a madre, entre os filhos de Israel: e os levitas serão meus.",
+    "aprendizado": "Leia Números 3 e veja o serviço dos levitas."
+  },
+  {
+    "id": "NUM-003",
+    "livro": "Números",
+    "pergunta": "De onde Moisés ouvia a voz que lhe falava na tenda?",
+    "opcoes": [
+      "Do meio de uma sarça",
+      "Do alto de uma torre",
+      "De cima do propiciatório, entre os dois querubins"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Nm 7:89",
+    "versiculo": "Números 7:89",
+    "texto": "E, quando Moisés entrava na tenda da congregação para falar com Ele, então ouvia a voz que lhe falava de cima do propiciatório, que está sobre a arca do testemunho entre os dois querubins: assim com ele falava.",
+    "aprendizado": "Leia Números 7 e veja como Moisés ouvia a voz de Deus."
+  },
+  {
+    "id": "NUM-004",
+    "livro": "Números",
+    "pergunta": "Quando os filhos de Israel partiam no deserto?",
+    "opcoes": [
+      "Quando Moisés tocava a trombeta à noite",
+      "Sempre que a nuvem se alçava sobre a tenda",
+      "A cada sete dias"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Nm 9:17",
+    "versiculo": "Números 9:17",
+    "texto": "Mas sempre que a nuvem se alçava sobre a tenda, os filhos de Israel após dela partiam: e no lugar onde a nuvem parava, ali os filhos de Israel assentavam o seu arraial.",
+    "aprendizado": "Leia Números 9 e veja como a nuvem guiava o povo."
+  },
+  {
+    "id": "NUM-005",
+    "livro": "Números",
+    "pergunta": "Que dizia Moisés quando a arca partia?",
+    "opcoes": [
+      "Levanta-te, Senhor, e dissipados sejam os teus inimigos",
+      "Fiquemos aqui, porque é bom",
+      "Voltemos ao Egito"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Nm 10:35",
+    "versiculo": "Números 10:35",
+    "texto": "Era pois que, partindo a arca, Moisés dizia: Levanta-te, Senhor, e dissipados sejam os teus inimigos, e fujam diante de ti os aborrecedores.",
+    "aprendizado": "Leia Números 10 e veja como a arca ia adiante do povo."
+  },
+  {
+    "id": "NUM-006",
+    "livro": "Números",
+    "pergunta": "De que o povo se lembrava com saudade no deserto?",
+    "opcoes": [
+      "Dos peixes, pepinos e melões do Egito",
+      "Dos campos de Canaã",
+      "Das festas de Faraó"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Nm 11:5",
+    "versiculo": "Números 11:5",
+    "texto": "Lembramo-nos dos peixes que no Egito comíamos de graça; e dos pepinos, e dos melões, e dos porros, e das cebolas, e dos alhos.",
+    "aprendizado": "Leia Números 11 e veja as murmurações do povo e o cuidado de Deus."
+  },
+  {
+    "id": "NUM-007",
+    "livro": "Números",
+    "pergunta": "Que desejou Moisés quando outros profetizaram no arraial?",
+    "opcoes": [
+      "Que todo o povo do Senhor fosse profeta",
+      "Que eles fossem calados",
+      "Que só ele profetizasse"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Nm 11:29",
+    "versiculo": "Números 11:29",
+    "texto": "Porém Moisés lhe disse: Tens tu ciúmes por mim? Oxalá que todo o povo do Senhor fosse profeta, que o Senhor desse o seu espírito sobre ele!",
+    "aprendizado": "Leia Números 11 e veja como o Espírito veio sobre os setenta anciãos."
+  },
+  {
+    "id": "NUM-008",
+    "livro": "Números",
+    "pergunta": "Como o texto descreve o homem Moisés?",
+    "opcoes": [
+      "O mais rico da terra",
+      "O mais forte dos guerreiros",
+      "Mui manso, mais que todos os homens"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Nm 12:3",
+    "versiculo": "Números 12:3",
+    "texto": "E era o homem Moisés mui manso, mais de que todos os homens que havia sobre a terra.",
+    "aprendizado": "Leia Números 12 e veja como Deus defendeu o seu servo Moisés."
+  },
+  {
+    "id": "NUM-009",
+    "livro": "Números",
+    "pergunta": "Como o Senhor falava com Moisés?",
+    "opcoes": [
+      "Boca a boca, e não por figuras",
+      "Só em sonhos de noite",
+      "Por meio de outros profetas"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Nm 12:7-8",
+    "versiculo": "Números 12:7-8",
+    "texto": "7 Não é assim com o meu servo Moisés que é fiel em toda a minha casa. 8 Boca a boca falo com ele, e de vista, e não por figuras; pois ele vê a semelhança do Senhor: por que pois não tivestes temor de falar contra o meu servo, contra Moisés?",
+    "aprendizado": "Leia Números 12 e veja como Deus falou de Moisés a Miriam e Aarão."
+  },
+  {
+    "id": "NUM-010",
+    "livro": "Números",
+    "pergunta": "Como os espias trouxeram o cacho de uvas do vale de Escol?",
+    "opcoes": [
+      "Num carro puxado por bois",
+      "Cada um levou um pedaço",
+      "Dois homens o levaram sobre uma verga"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Nm 13:23",
+    "versiculo": "Números 13:23",
+    "texto": "Depois vieram até ao vale de Escol, e dali cortaram um ramo de vide com um cacho de uvas, o qual trouxeram dois homens sobre uma verga: como também das romãs e dos figos.",
+    "aprendizado": "Leia Números 13 e veja a viagem dos doze espias a Canaã."
+  },
+  {
+    "id": "NUM-011",
+    "livro": "Números",
+    "pergunta": "Que disse Calebe quando fez calar o povo?",
+    "opcoes": [
+      "Subamos animosamente, e possuamo-la em herança",
+      "Voltemos, porque eles são gigantes",
+      "Esperemos mais quarenta dias"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Nm 13:30",
+    "versiculo": "Números 13:30",
+    "texto": "Então Calebe fez calar o povo perante Moisés, e disse: Subamos animosamente, e possuamo-la em herança: porque certamente prevaleceremos contra ela.",
+    "aprendizado": "Leia Números 13 e veja o relatório dos espias."
+  },
+  {
+    "id": "NUM-012",
+    "livro": "Números",
+    "pergunta": "Como os espias disseram que se viam diante dos gigantes?",
+    "opcoes": [
+      "Como leões",
+      "Como águias",
+      "Como gafanhotos"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Nm 13:33",
+    "versiculo": "Números 13:33",
+    "texto": "Também vimos ali gigantes, filhos de Enaque, descendentes dos gigantes: e éramos aos nossos olhos como gafanhotos, e assim também éramos aos seus olhos.",
+    "aprendizado": "Leia Números 13 e veja o medo dos espias diante de Canaã."
+  },
+  {
+    "id": "NUM-013",
+    "livro": "Números",
+    "pergunta": "Por que Josué e Calebe disseram ao povo que não temesse?",
+    "opcoes": [
+      "Porque os gigantes tinham fugido",
+      "Porque o Senhor é conosco",
+      "Porque Israel tinha mais armas"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Nm 14:9",
+    "versiculo": "Números 14:9",
+    "texto": "Tão somente não sejais rebeldes contra o Senhor, e não temais o povo desta terra, porque são eles nosso pão: retirou-se deles o seu amparo, e o Senhor é conosco; não os temais.",
+    "aprendizado": "Leia Números 14 e veja como Josué e Calebe animaram o povo."
+  },
+  {
+    "id": "NUM-014",
+    "livro": "Números",
+    "pergunta": "Depois da oração de Moisés, que disse o Senhor?",
+    "opcoes": [
+      "Conforme à tua palavra lhe perdoei",
+      "Não ouvirei mais a tua voz",
+      "Escolhe outro povo"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Nm 14:20",
+    "versiculo": "Números 14:20",
+    "texto": "E disse o Senhor: Conforme à tua palavra lhe perdoei.",
+    "aprendizado": "Leia Números 14 e veja a intercessão de Moisés pelo povo."
+  },
+  {
+    "id": "NUM-015",
+    "livro": "Números",
+    "pergunta": "Por que Calebe entraria na terra?",
+    "opcoes": [
+      "Porque era o mais velho dos espias",
+      "Porque trouxe mais frutos",
+      "Porque nele houve outro espírito e perseverou em seguir o Senhor"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Nm 14:24",
+    "versiculo": "Números 14:24",
+    "texto": "Porém o meu servo Calebe, porque nele houve outro espírito, e perseverou em seguir-me, eu o levarei à terra em que entrou, e a sua semente a possuirá em herança:",
+    "aprendizado": "Leia Números 14 e veja a promessa a Calebe."
+  },
+  {
+    "id": "NUM-016",
+    "livro": "Números",
+    "pergunta": "Quantos anos o povo levaria as suas iniquidades, um ano por dia de espia?",
+    "opcoes": [
+      "Sete anos",
+      "Quarenta anos",
+      "Doze anos"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Nm 14:34",
+    "versiculo": "Números 14:34",
+    "texto": "Segundo o número dos dias em que espiastes esta terra, quarenta dias, por cada dia um ano, levareis sobre vós as vossas iniquidades quarenta anos, e conhecereis o meu apartamento.",
+    "aprendizado": "Leia Números 14 e veja o que aconteceu depois que o povo não quis subir."
+  },
+  {
+    "id": "NUM-017",
+    "livro": "Números",
+    "pergunta": "Que deviam pôr nas franjas das bordas dos vestidos?",
+    "opcoes": [
+      "Um sino de ouro",
+      "Um cordão de azul",
+      "Uma pedra preciosa"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Nm 15:38",
+    "versiculo": "Números 15:38",
+    "texto": "Fala aos filhos de Israel, e dize-lhes: Que nas bordas dos seus vestidos façam franjas pelas suas gerações: e nas franjas das bordas porão um cordão de azul.",
+    "aprendizado": "Leia Números 15 e veja como as franjas lembravam os mandamentos."
+  },
+  {
+    "id": "NUM-018",
+    "livro": "Números",
+    "pergunta": "Que aconteceu com a vara de Aarão na tenda do testemunho?",
+    "opcoes": [
+      "Virou cobra",
+      "Secou e quebrou",
+      "Floresceu, brotou renovos e deu amêndoas"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Nm 17:8",
+    "versiculo": "Números 17:8",
+    "texto": "Sucedeu pois que no dia seguinte Moisés entrou na tenda do testemunho, e eis que a vara de Aarão, pela casa de Levi, florescia; porque produzira flores, e brotara renovos e dera amêndoas.",
+    "aprendizado": "Leia Números 17 e veja como o Senhor escolheu Aarão."
+  },
+  {
+    "id": "NUM-019",
+    "livro": "Números",
+    "pergunta": "Quantas vezes Moisés feriu a rocha com a sua vara?",
+    "opcoes": [
+      "Uma vez",
+      "Sete vezes",
+      "Duas vezes"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Nm 20:11",
+    "versiculo": "Números 20:11",
+    "texto": "Então Moisés levantou a sua mão, e feriu a rocha duas vezes com a sua vara, e saíram muitas águas; e bebeu a congregação e os seus animais.",
+    "aprendizado": "Leia Números 20 e veja o que aconteceu nas águas de Meribá."
+  },
+  {
+    "id": "NUM-020",
+    "livro": "Números",
+    "pergunta": "Por que Moisés e Aarão não meteriam o povo na terra?",
+    "opcoes": [
+      "Porque não creram no Senhor para o santificar diante do povo",
+      "Porque estavam velhos demais",
+      "Porque o povo não quis segui-los"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Nm 20:12",
+    "versiculo": "Números 20:12",
+    "texto": "E o Senhor disse a Moisés e a Aarão: Porque não me crestes a mim, para me santificar diante dos filhos de Israel, por isso não metereis esta congregação na terra que lhes tenho dado.",
+    "aprendizado": "Leia Números 20 e veja o que aconteceu nas águas de Meribá."
+  },
+  {
+    "id": "NUM-021",
+    "livro": "Números",
+    "pergunta": "Por que Deus disse a Balaão que não amaldiçoasse Israel?",
+    "opcoes": [
+      "Porque o povo era pequeno",
+      "Porque o povo era bendito",
+      "Porque Balaque não pagaria"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Nm 22:12",
+    "versiculo": "Números 22:12",
+    "texto": "Então disse Deus a Balaão: Não irás com eles, nem amaldiçoarás a este povo, porque bendito é.",
+    "aprendizado": "Leia Números 22 e veja como Balaque chamou Balaão."
+  },
+  {
+    "id": "NUM-022",
+    "livro": "Números",
+    "pergunta": "Que disse a jumenta quando o Senhor lhe abriu a boca?",
+    "opcoes": [
+      "Volta para a tua casa",
+      "Que te fiz eu, que me espancaste estas três vezes?",
+      "Eu vejo o rei de Moabe"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Nm 22:28",
+    "versiculo": "Números 22:28",
+    "texto": "Então o Senhor abriu a boca da jumenta, a qual disse a Balaão: Que te fiz eu, que me espancaste estas três vezes?",
+    "aprendizado": "Leia Números 22 e veja Balaão, a jumenta e o anjo do Senhor."
+  },
+  {
+    "id": "NUM-023",
+    "livro": "Números",
+    "pergunta": "Que diz Balaão sobre Deus?",
+    "opcoes": [
+      "Deus muda de ideia como os homens",
+      "Deus só fala aos reis",
+      "Deus não é homem, para que minta"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Nm 23:19",
+    "versiculo": "Números 23:19",
+    "texto": "Deus não é homem, para que minta; nem filho do homem, para que se arrependa: acaso diria ele, e não o faria? ou falaria, e não o confirmaria?",
+    "aprendizado": "Leia Números 23 e veja como Balaão abençoou em vez de amaldiçoar."
+  },
+  {
+    "id": "NUM-024",
+    "livro": "Números",
+    "pergunta": "Que disse Balaão ao ver as tendas de Israel?",
+    "opcoes": [
+      "Que pequenas são as tuas tendas!",
+      "Que boas são as tuas tendas, ó Jacó!",
+      "Ide-vos das vossas tendas"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Nm 24:5",
+    "versiculo": "Números 24:5",
+    "texto": "Que boas são as tuas tendas, ó Jacó! as tuas moradas ó Israel.",
+    "aprendizado": "Leia Números 24 e veja a terceira bênção de Balaão."
+  },
+  {
+    "id": "NUM-025",
+    "livro": "Números",
+    "pergunta": "Na nova contagem, quem ficou dos homens contados no deserto do Sinai?",
+    "opcoes": [
+      "Eldade e Medade",
+      "Datan e Abiram",
+      "Calebe e Josué"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Nm 26:65",
+    "versiculo": "Números 26:65",
+    "texto": "Porque o Senhor dissera deles que certamente morreriam no deserto: e nenhum deles ficou, senão Calebe, filho de Jefoné, e Josué, filho de Nun.",
+    "aprendizado": "Leia Números 26 e veja a segunda contagem do povo."
+  },
+  {
+    "id": "NUM-026",
+    "livro": "Números",
+    "pergunta": "Que pediram as filhas de Selofade?",
+    "opcoes": [
+      "Possessão entre os irmãos do seu pai",
+      "Um marido de outra tribo",
+      "Ouro do despojo"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Nm 27:4",
+    "versiculo": "Números 27:4",
+    "texto": "Por que se tiraria o nome de nosso pai do meio da sua família, porquanto não teve filhos? Dá-nos possessão entre os irmãos de nosso pai.",
+    "aprendizado": "Leia Números 27 e veja como as filhas de Selofade pediram herança."
+  },
+  {
+    "id": "NUM-027",
+    "livro": "Números",
+    "pergunta": "Como o Senhor descreveu Josué ao mandar Moisés pôr a mão sobre ele?",
+    "opcoes": [
+      "Homem mais velho do arraial",
+      "Homem em quem há o espírito",
+      "Homem que nunca errou"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Nm 27:18",
+    "versiculo": "Números 27:18",
+    "texto": "Então disse o Senhor a Moisés: Toma para ti a Josué, filho de Nun, homem em quem há o espírito, e põe a tua mão sobre ele.",
+    "aprendizado": "Leia Números 27 e veja como Josué foi escolhido."
+  },
+  {
+    "id": "NUM-028",
+    "livro": "Números",
+    "pergunta": "Que deve fazer o homem que faz voto ao Senhor?",
+    "opcoes": [
+      "Cumprir só se for fácil",
+      "Não violar a sua palavra e fazer o que saiu da sua boca",
+      "Esquecer depois de um ano"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Nm 30:2",
+    "versiculo": "Números 30:2",
+    "texto": "Quando um homem fizer voto ao Senhor, ou jurar juramento, ligando a sua alma com obrigação, não violará a sua palavra: segundo tudo o que saiu da sua boca, fará.",
+    "aprendizado": "Leia Números 30 e veja as leis sobre os votos."
+  },
+  {
+    "id": "NUM-029",
+    "livro": "Números",
+    "pergunta": "Que advertiu Moisés às tribos que não cumprissem o combinado?",
+    "opcoes": [
+      "Ninguém saberá do vosso pecado",
+      "O pecado ficará só convosco",
+      "Sentireis o vosso pecado, quando vos achar"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Nm 32:23",
+    "versiculo": "Números 32:23",
+    "texto": "E se não fizerdes assim, eis que pecastes contra o Senhor: porém sentireis o vosso pecado, quando vos achar.",
+    "aprendizado": "Leia Números 32 e veja o acordo com os filhos de Ruben e de Gade."
+  },
+  {
+    "id": "NUM-030",
+    "livro": "Números",
+    "pergunta": "Que escreveu Moisés conforme ao mandado do Senhor?",
+    "opcoes": [
+      "As saídas e jornadas do povo",
+      "Os nomes dos reis do Egito",
+      "Os cânticos de Miriam"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Nm 33:2",
+    "versiculo": "Números 33:2",
+    "texto": "E escreveu Moisés as suas saídas, segundo as suas partidas, conforme ao mandado do Senhor: e estas são as suas jornadas segundo as suas saídas.",
+    "aprendizado": "Leia Números 33 e veja a lista das jornadas no deserto."
+  }
+]

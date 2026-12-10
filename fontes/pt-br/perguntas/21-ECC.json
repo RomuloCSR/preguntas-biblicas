@@ -1,0 +1,302 @@
+[
+ {
+  "id": "ECC-001",
+  "livro": "Eclesiastes",
+  "pergunta": "Segundo o primeiro versículo, de quem são as palavras de Eclesiastes?",
+  "opcoes": [
+   "Do pregador, filho de Davi, rei em Jerusalém",
+   "De um profeta de Judá",
+   "De um sacerdote do templo"
+  ],
+  "correta": "A",
+  "dica": "Dica: leia Ec 1:1",
+  "versiculo": "Eclesiastes 1:1",
+  "texto": "Palavras do pregador, filho de Davi, rei em Jerusalém:",
+  "aprendizado": "Leia Eclesiastes 1 e veja como o pregador começa o seu livro."
+ },
+ {
+  "id": "ECC-002",
+  "livro": "Eclesiastes",
+  "pergunta": "Que frase o pregador diz logo no começo do livro?",
+  "opcoes": [
+   "Vaidade de vaidades! é tudo vaidade",
+   "Tudo é novo debaixo do sol",
+   "Bem-aventurado o que trabalha muito"
+  ],
+  "correta": "A",
+  "dica": "Dica: leia Ec 1:2",
+  "versiculo": "Eclesiastes 1:2",
+  "texto": "Vaidade de vaidades! diz o pregador, vaidade de vaidades! é tudo vaidade.",
+  "aprendizado": "Leia Eclesiastes 1 e veja o que o pregador observa debaixo do sol."
+ },
+ {
+  "id": "ECC-003",
+  "livro": "Eclesiastes",
+  "pergunta": "Depois de fazer casas, jardins e juntar riquezas, que viu o pregador?",
+  "opcoes": [
+   "Que achou descanso para sempre",
+   "Que nada mais lhe faltava",
+   "Que tudo era vaidade e aflição de espírito"
+  ],
+  "correta": "C",
+  "dica": "Dica: leia Ec 2:11",
+  "versiculo": "Eclesiastes 2:11",
+  "texto": "E olhei eu para todas as obras que fizeram as minhas mãos, como também para o trabalho que eu, trabalhando, tinha feito, e eis que tudo era vaidade e aflição de espírito, e que proveito nenhum havia debaixo do sol.",
+  "aprendizado": "Leia Eclesiastes 2 e veja tudo o que o pregador provou."
+ },
+ {
+  "id": "ECC-004",
+  "livro": "Eclesiastes",
+  "pergunta": "Segundo Eclesiastes 3:1, que tem tudo debaixo do céu?",
+  "opcoes": [
+   "O seu tempo determinado",
+   "O mesmo valor",
+   "Um fim triste"
+  ],
+  "correta": "A",
+  "dica": "Dica: leia Ec 3:1",
+  "versiculo": "Eclesiastes 3:1",
+  "texto": "Tudo tem o seu tempo determinado, e todo o propósito debaixo do céu tem o seu tempo:",
+  "aprendizado": "Leia Eclesiastes 3 e veja os tempos de chorar, de rir, de calar e de falar."
+ },
+ {
+  "id": "ECC-005",
+  "livro": "Eclesiastes",
+  "pergunta": "Segundo Eclesiastes 3:11, como Deus fez tudo?",
+  "opcoes": [
+   "Sem ordem nenhuma",
+   "Só para os sábios",
+   "Formoso em seu tempo"
+  ],
+  "correta": "C",
+  "dica": "Dica: leia Ec 3:11",
+  "versiculo": "Eclesiastes 3:11",
+  "texto": "Tudo fez formoso em seu tempo: também pôs o século no coração deles, sem que o homem possa descobrir a obra que Deus fez desde o princípio até ao fim.",
+  "aprendizado": "Leia Eclesiastes 3 e veja que o que Deus faz durará eternamente."
+ },
+ {
+  "id": "ECC-006",
+  "livro": "Eclesiastes",
+  "pergunta": "Por que são melhores dois do que um?",
+  "opcoes": [
+   "Porque dois comem menos do que um",
+   "Porque, se um cair, o outro levanta o seu companheiro",
+   "Porque um sozinho nunca trabalha"
+  ],
+  "correta": "B",
+  "dica": "Dica: leia Ec 4:9-10",
+  "versiculo": "Eclesiastes 4:9-10",
+  "texto": "9 Melhores são dois do que um, porque têm melhor paga do seu trabalho. 10 Porque se vierem a cair, um levanta ao seu companheiro: mas ai do que estiver só; pois, caindo, não haverá outro que o levante.",
+  "aprendizado": "Leia Eclesiastes 4 e veja o cordão de três dobras."
+ },
+ {
+  "id": "ECC-007",
+  "livro": "Eclesiastes",
+  "pergunta": "Por que devem ser poucas as nossas palavras diante de Deus?",
+  "opcoes": [
+   "Porque Deus não gosta de ouvir",
+   "Porque só o sacerdote pode falar",
+   "Porque Deus está nos céus, e nós sobre a terra"
+  ],
+  "correta": "C",
+  "dica": "Dica: leia Ec 5:2",
+  "versiculo": "Eclesiastes 5:2",
+  "texto": "Não te precipites com a tua boca, nem o teu coração se apresse a pronunciar palavra alguma diante de Deus; porque Deus está nos céus, e tu estás sobre a terra; pelo que sejam poucas as tuas palavras.",
+  "aprendizado": "Leia Eclesiastes 5 e veja como se portar na casa de Deus."
+ },
+ {
+  "id": "ECC-008",
+  "livro": "Eclesiastes",
+  "pergunta": "Segundo Eclesiastes 5:10, que acontece com quem ama o dinheiro?",
+  "opcoes": [
+   "Nunca se fartará do dinheiro",
+   "Terá sempre paz",
+   "Dormirá melhor"
+  ],
+  "correta": "A",
+  "dica": "Dica: leia Ec 5:10",
+  "versiculo": "Eclesiastes 5:10",
+  "texto": "O que amar o dinheiro nunca se fartará do dinheiro; e quem amar a abundância nunca se fartará da renda: também isto é vaidade.",
+  "aprendizado": "Leia Eclesiastes 5 e veja o que o pregador diz sobre as riquezas."
+ },
+ {
+  "id": "ECC-009",
+  "livro": "Eclesiastes",
+  "pergunta": "Segundo Eclesiastes 5:12, de quem é doce o sono?",
+  "opcoes": [
+   "Do rico farto",
+   "Do trabalhador",
+   "Do rei"
+  ],
+  "correta": "B",
+  "dica": "Dica: leia Ec 5:12",
+  "versiculo": "Eclesiastes 5:12",
+  "texto": "Doce é o sono do trabalhador, quer coma pouco quer muito; porém a fartura do rico não o deixa dormir.",
+  "aprendizado": "Leia Eclesiastes 5 e veja por que a fartura do rico não o deixa dormir."
+ },
+ {
+  "id": "ECC-010",
+  "livro": "Eclesiastes",
+  "pergunta": "Segundo Eclesiastes 6:7, que nunca se enche no homem?",
+  "opcoes": [
+   "A sua casa",
+   "O seu celeiro",
+   "A sua cobiça"
+  ],
+  "correta": "C",
+  "dica": "Dica: leia Ec 6:7",
+  "versiculo": "Eclesiastes 6:7",
+  "texto": "Todo o trabalho do homem é para a sua boca, e contudo nunca se enche a sua cobiça.",
+  "aprendizado": "Leia Eclesiastes 6 e veja o mal de ter riquezas sem poder gozar delas."
+ },
+ {
+  "id": "ECC-011",
+  "livro": "Eclesiastes",
+  "pergunta": "Segundo Eclesiastes 7:1, que é melhor do que o melhor unguento?",
+  "opcoes": [
+   "O vinho novo",
+   "A boa fama",
+   "A roupa fina"
+  ],
+  "correta": "B",
+  "dica": "Dica: leia Ec 7:1",
+  "versiculo": "Eclesiastes 7:1",
+  "texto": "Melhor é a boa fama do que o melhor unguento, e o dia da morte do que o dia do nascimento de alguém.",
+  "aprendizado": "Leia Eclesiastes 7 e veja outras coisas que o pregador chama de melhores."
+ },
+ {
+  "id": "ECC-012",
+  "livro": "Eclesiastes",
+  "pergunta": "Por que não devemos nos apressar a irar-nos?",
+  "opcoes": [
+   "Porque a ira repousa no seio dos tolos",
+   "Porque a ira passa depressa",
+   "Porque ninguém está olhando"
+  ],
+  "correta": "A",
+  "dica": "Dica: leia Ec 7:9",
+  "versiculo": "Eclesiastes 7:9",
+  "texto": "Não te apresses no teu espírito a irar-te, porque a ira repousa no seio dos tolos.",
+  "aprendizado": "Leia Eclesiastes 7 e veja os conselhos sobre o coração e a ira."
+ },
+ {
+  "id": "ECC-013",
+  "livro": "Eclesiastes",
+  "pergunta": "Ainda que o pecador faça mal cem vezes, a quem o pregador sabe que bem sucede?",
+  "opcoes": [
+   "Aos que temem a Deus",
+   "Aos que vivem mais anos",
+   "Aos que têm mais força"
+  ],
+  "correta": "A",
+  "dica": "Dica: leia Ec 8:12",
+  "versiculo": "Eclesiastes 8:12",
+  "texto": "Ainda que o pecador faça mal cem vezes, e os dias se lhe prolonguem, contudo bem sei eu, que bem sucede aos que temem a Deus, aos que temerem diante dele.",
+  "aprendizado": "Leia Eclesiastes 8 e veja o que o pregador diz do ímpio e do que teme a Deus."
+ },
+ {
+  "id": "ECC-014",
+  "livro": "Eclesiastes",
+  "pergunta": "Como devemos fazer tudo o que nos vier à mão para fazer?",
+  "opcoes": [
+   "Conforme as nossas forças",
+   "Devagar e sem vontade",
+   "Só quando alguém mandar"
+  ],
+  "correta": "A",
+  "dica": "Dica: leia Ec 9:10",
+  "versiculo": "Eclesiastes 9:10",
+  "texto": "Tudo quanto te vier à mão para fazer, faze-o conforme as tuas forças, porque na sepultura, para onde tu vais, não há obra, nem indústria, nem ciência, nem sabedoria alguma.",
+  "aprendizado": "Leia Eclesiastes 9 e veja o conselho de comer o pão com alegria."
+ },
+ {
+  "id": "ECC-015",
+  "livro": "Eclesiastes",
+  "pergunta": "Quem livrou a pequena cidade cercada por um grande rei?",
+  "opcoes": [
+   "Um valente soldado",
+   "Um príncipe rico",
+   "Um sábio pobre"
+  ],
+  "correta": "C",
+  "dica": "Dica: leia Ec 9:15",
+  "versiculo": "Eclesiastes 9:15",
+  "texto": "E se achou nela um sábio pobre, que livrou aquela cidade pela sua sabedoria, e ninguém se lembrava daquele pobre homem.",
+  "aprendizado": "Leia Eclesiastes 9 e veja por que melhor é a sabedoria do que a força."
+ },
+ {
+  "id": "ECC-016",
+  "livro": "Eclesiastes",
+  "pergunta": "Segundo Eclesiastes 10:1, que faz a mosca morta ao unguento do perfumador?",
+  "opcoes": [
+   "Deixa-o mais doce",
+   "Não muda nada",
+   "Faz exalar mau cheiro"
+  ],
+  "correta": "C",
+  "dica": "Dica: leia Ec 10:1",
+  "versiculo": "Eclesiastes 10:1",
+  "texto": "Assim como a mosca morta faz exalar mau cheiro e evaporar o unguento do perfumador, assim o faz ao famoso em sabedoria e em honra uma pouca de estultícia.",
+  "aprendizado": "Leia Eclesiastes 10 e veja como um pouco de estultícia estraga a honra."
+ },
+ {
+  "id": "ECC-017",
+  "livro": "Eclesiastes",
+  "pergunta": "Que manda o pregador fazer com o pão, porque depois de muitos dias o acharás?",
+  "opcoes": [
+   "Escondê-lo na terra",
+   "Lançá-lo sobre as águas",
+   "Guardá-lo no celeiro"
+  ],
+  "correta": "B",
+  "dica": "Dica: leia Ec 11:1",
+  "versiculo": "Eclesiastes 11:1",
+  "texto": "Lança o teu pão sobre as águas, porque depois de muitos dias o acharás.",
+  "aprendizado": "Leia Eclesiastes 11 e veja o conselho de semear de manhã e à tarde."
+ },
+ {
+  "id": "ECC-018",
+  "livro": "Eclesiastes",
+  "pergunta": "Segundo Eclesiastes 11:4, que acontece com quem observa o vento?",
+  "opcoes": [
+   "Colherá em dobro",
+   "Nunca semeará",
+   "Será chamado sábio"
+  ],
+  "correta": "B",
+  "dica": "Dica: leia Ec 11:4",
+  "versiculo": "Eclesiastes 11:4",
+  "texto": "Quem observa o vento, nunca semeará, e o que olha para as nuvens nunca segará.",
+  "aprendizado": "Leia Eclesiastes 11 e veja que não sabemos as obras de Deus."
+ },
+ {
+  "id": "ECC-019",
+  "livro": "Eclesiastes",
+  "pergunta": "Quando devemos nos lembrar do nosso Criador?",
+  "opcoes": [
+   "Só quando ficarmos velhos",
+   "Nos dias da mocidade, antes que venham os maus dias",
+   "Só nos dias de festa"
+  ],
+  "correta": "B",
+  "dica": "Dica: leia Ec 12:1",
+  "versiculo": "Eclesiastes 12:1",
+  "texto": "Lembra-te do teu Criador nos dias da tua mocidade, antes que venham os maus dias, e cheguem os anos dos quais venhas a dizer: Não tenho neles contentamento:",
+  "aprendizado": "Leia Eclesiastes 12 e veja a lembrança do Criador antes que venham os maus dias."
+ },
+ {
+  "id": "ECC-020",
+  "livro": "Eclesiastes",
+  "pergunta": "Qual é o fim da coisa, segundo o pregador?",
+  "opcoes": [
+   "Come, bebe e não penses em nada",
+   "Teme a Deus, e guarda os seus mandamentos",
+   "Junta riquezas enquanto podes"
+  ],
+  "correta": "B",
+  "dica": "Dica: leia Ec 12:13",
+  "versiculo": "Eclesiastes 12:13",
+  "texto": "De tudo o que se tem ouvido, o fim da coisa é: Teme a Deus, e guarda os seus mandamentos; porque isto é o dever de todo o homem.",
+  "aprendizado": "Leia Eclesiastes 12 e veja como o pregador termina o seu livro."
+ }
+]

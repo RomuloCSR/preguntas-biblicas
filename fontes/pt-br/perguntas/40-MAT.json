@@ -1,0 +1,452 @@
+[
+  {
+    "id": "MAT-001",
+    "livro": "Mateus",
+    "pergunta": "No começo de Mateus, Jesus Cristo é chamado filho de quem?",
+    "opcoes": [
+      "De Davi e de Abraão",
+      "De Moisés e de Aarão",
+      "De Elias e de Eliseu"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Mt 1:1",
+    "versiculo": "Mateus 1:1",
+    "texto": "Livro da geração de Jesus Cristo, filho de Davi, filho de Abraão.",
+    "aprendizado": "Leia Mateus 1 e veja a geração de Jesus Cristo, desde Abraão."
+  },
+  {
+    "id": "MAT-002",
+    "livro": "Mateus",
+    "pergunta": "Por que o menino devia ser chamado JESUS?",
+    "opcoes": [
+      "Porque seria rei em Jerusalém",
+      "Porque ele salvaria o seu povo dos seus pecados",
+      "Porque nasceria no templo"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Mt 1:21",
+    "versiculo": "Mateus 1:21",
+    "texto": "E dará à luz um filho e chamarás o seu nome JESUS; porque ele salvará o seu povo dos seus pecados.",
+    "aprendizado": "Leia Mateus 1 e veja o que o anjo disse a José sobre o nome do menino."
+  },
+  {
+    "id": "MAT-003",
+    "livro": "Mateus",
+    "pergunta": "Em que cidade nasceu Jesus, segundo Mateus?",
+    "opcoes": [
+      "Nazaré da Galileia",
+      "Cafarnaum",
+      "Belém de Judeia"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Mt 2:1",
+    "versiculo": "Mateus 2:1",
+    "texto": "E, tendo nascido Jesus em Belém de Judeia, no tempo do rei Herodes, eis que uns magos vieram do oriente a Jerusalém,",
+    "aprendizado": "Leia Mateus 2 e veja como os magos vieram do oriente procurar o menino."
+  },
+  {
+    "id": "MAT-004",
+    "livro": "Mateus",
+    "pergunta": "Que dádivas os magos ofertaram ao menino?",
+    "opcoes": [
+      "Ouro, incenso e mirra",
+      "Prata, azeite e vinho",
+      "Pão, peixes e mel"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Mt 2:11",
+    "versiculo": "Mateus 2:11",
+    "texto": "E, entrando na casa, acharam o menino com Maria sua mãe, e, prostrando-se, o adoraram; e, abrindo os seus tesouros, lhe ofertaram dádivas: ouro, incenso e mirra.",
+    "aprendizado": "Leia Mateus 2 e veja como os magos se prostraram e adoraram o menino."
+  },
+  {
+    "id": "MAT-005",
+    "livro": "Mateus",
+    "pergunta": "De que se alimentava João Batista no deserto?",
+    "opcoes": [
+      "De pão e azeitonas",
+      "De gafanhotos e mel silvestre",
+      "De peixes do Jordão"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Mt 3:4",
+    "versiculo": "Mateus 3:4",
+    "texto": "E este João tinha o seu vestido de pelos de camelo, e um cinto de couro em torno de seus lombos; e alimentava-se de gafanhotos e mel silvestre.",
+    "aprendizado": "Leia Mateus 3 e veja a roupa, o cinto e o alimento de João."
+  },
+  {
+    "id": "MAT-006",
+    "livro": "Mateus",
+    "pergunta": "Depois do batismo de Jesus, o que disse a voz dos céus?",
+    "opcoes": [
+      "Ouvi a João, o profeta",
+      "Preparai o caminho do Senhor",
+      "Este é o meu Filho amado, em quem me comprazo"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Mt 3:17",
+    "versiculo": "Mateus 3:17",
+    "texto": "E eis que uma voz dos céus dizia: Este é o meu Filho amado, em quem me comprazo.",
+    "aprendizado": "Leia Mateus 3 e veja o que aconteceu quando Jesus foi batizado."
+  },
+  {
+    "id": "MAT-007",
+    "livro": "Mateus",
+    "pergunta": "Tentado a fazer pão das pedras, o que Jesus respondeu?",
+    "opcoes": [
+      "Nem só de pão viverá o homem, mas de toda a palavra que sai da boca de Deus",
+      "Ainda não é chegada a minha hora",
+      "Dai-lhes vós de comer"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Mt 4:4",
+    "versiculo": "Mateus 4:4",
+    "texto": "Ele, porém, respondendo, disse: Está escrito: Nem só de pão viverá o homem, mas de toda a palavra que sai da boca de Deus.",
+    "aprendizado": "Leia Mateus 4 e veja como Jesus respondeu às tentações com o que está escrito."
+  },
+  {
+    "id": "MAT-008",
+    "livro": "Mateus",
+    "pergunta": "Jesus chamou Pedro e André dizendo que os faria o quê?",
+    "opcoes": [
+      "Reis de Israel",
+      "Pescadores de homens",
+      "Guardas do templo"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Mt 4:18-19",
+    "versiculo": "Mateus 4:18-19",
+    "texto": "18 E Jesus, andando junto ao mar da Galileia, viu a dois irmãos, Simão, chamado Pedro, e André, que lançavam as redes ao mar, porque eram pescadores: 19 E disse-lhes: Vinde após mim, e eu vos farei pescadores de homens.",
+    "aprendizado": "Leia Mateus 4 e veja como Jesus chamou os primeiros discípulos junto ao mar."
+  },
+  {
+    "id": "MAT-009",
+    "livro": "Mateus",
+    "pergunta": "No sermão do monte, Jesus disse aos discípulos: Vós sois...",
+    "opcoes": [
+      "Os donos da terra",
+      "O fermento dos fariseus",
+      "A luz do mundo"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Mt 5:14",
+    "versiculo": "Mateus 5:14",
+    "texto": "Vós sois a luz do mundo: não se pode esconder uma cidade edificada sobre um monte,",
+    "aprendizado": "Leia Mateus 5 e veja por que a luz não deve ficar escondida."
+  },
+  {
+    "id": "MAT-010",
+    "livro": "Mateus",
+    "pergunta": "Segundo Jesus, o que devemos buscar primeiro?",
+    "opcoes": [
+      "O reino de Deus e a sua justiça",
+      "As riquezas da terra",
+      "O louvor dos homens"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Mt 6:33",
+    "versiculo": "Mateus 6:33",
+    "texto": "Mas buscai primeiro o reino de Deus, e a sua justiça, e todas estas coisas vos serão acrescentadas.",
+    "aprendizado": "Leia Mateus 6 e veja o que Jesus ensina sobre a ansiedade e o cuidado de Deus."
+  },
+  {
+    "id": "MAT-011",
+    "livro": "Mateus",
+    "pergunta": "Quem escuta as palavras de Jesus e as pratica é comparado a quem?",
+    "opcoes": [
+      "Ao homem que edificou sobre a areia",
+      "Ao homem prudente, que edificou a sua casa sobre a rocha",
+      "Ao homem que não edificou casa"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Mt 7:24",
+    "versiculo": "Mateus 7:24",
+    "texto": "Todo aquele, pois, que escuta estas minhas palavras e as pratica, assimilhá-lo-ei ao homem prudente, que edificou a sua casa sobre a rocha;",
+    "aprendizado": "Leia Mateus 7 e veja o que aconteceu às duas casas na tempestade."
+  },
+  {
+    "id": "MAT-012",
+    "livro": "Mateus",
+    "pergunta": "Na tempestade do mar, o que Jesus fez depois de falar aos discípulos?",
+    "opcoes": [
+      "Mandou remar até a praia",
+      "Dormiu de novo no barco",
+      "Repreendeu os ventos e o mar, e houve grande bonança"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Mt 8:26",
+    "versiculo": "Mateus 8:26",
+    "texto": "E ele disse-lhes: Por que temeis, homens de pouca fé? Então, levantando-se, repreendeu os ventos e o mar, e seguiu-se uma grande bonança.",
+    "aprendizado": "Leia Mateus 8 e veja a pergunta de Jesus aos homens de pouca fé."
+  },
+  {
+    "id": "MAT-013",
+    "livro": "Mateus",
+    "pergunta": "Onde estava Mateus quando Jesus lhe disse: Segue-me?",
+    "opcoes": [
+      "Assentado na alfândega",
+      "Pescando no mar",
+      "Orando no templo"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Mt 9:9",
+    "versiculo": "Mateus 9:9",
+    "texto": "E Jesus, passando adiante dali, viu assentado na alfândega um homem, chamado Mateus, e disse-lhe: Segue-me. E ele, levantando-se, o seguiu.",
+    "aprendizado": "Leia Mateus 9 e veja o que Mateus fez logo que ouviu Jesus."
+  },
+  {
+    "id": "MAT-014",
+    "livro": "Mateus",
+    "pergunta": "Por que Jesus disse aos discípulos: Não temais?",
+    "opcoes": [
+      "Porque nunca seriam perseguidos",
+      "Porque até os cabelos da cabeça estão contados, e valem mais que muitos passarinhos",
+      "Porque eram mais fortes que todos"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Mt 10:30-31",
+    "versiculo": "Mateus 10:30-31",
+    "texto": "30 E até mesmo os cabelos da vossa cabeça estão todos contados. 31 Não temais pois: mais valeis vós do que muitos passarinhos.",
+    "aprendizado": "Leia Mateus 10 e veja o cuidado do Pai com os seus."
+  },
+  {
+    "id": "MAT-015",
+    "livro": "Mateus",
+    "pergunta": "O que Jesus promete aos cansados e oprimidos que vêm a ele?",
+    "opcoes": [
+      "Riqueza",
+      "Um lugar no templo",
+      "Alívio"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Mt 11:28",
+    "versiculo": "Mateus 11:28",
+    "texto": "Vinde a mim, todos os que estais cansados e oprimidos, e eu vos aliviarei.",
+    "aprendizado": "Leia Mateus 11 e veja o convite de Jesus a todos os cansados."
+  },
+  {
+    "id": "MAT-016",
+    "livro": "Mateus",
+    "pergunta": "Quem Jesus chamou de meu irmão, e irmã e mãe?",
+    "opcoes": [
+      "Qualquer que fizer a vontade de seu Pai que está nos céus",
+      "Só os que eram da sua família",
+      "Só os doze discípulos"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Mt 12:50",
+    "versiculo": "Mateus 12:50",
+    "texto": "Porque, qualquer que fizer a vontade de meu Pai que está nos céus, este é meu irmão, e irmã e mãe.",
+    "aprendizado": "Leia Mateus 12 e veja quem Jesus considera da sua família."
+  },
+  {
+    "id": "MAT-017",
+    "livro": "Mateus",
+    "pergunta": "Na explicação da parábola do semeador, como é o que foi semeado em boa terra?",
+    "opcoes": [
+      "Quem ouve a palavra e logo a esquece",
+      "Quem ouve e compreende a palavra, e dá fruto",
+      "Quem nunca ouviu a palavra"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Mt 13:23",
+    "versiculo": "Mateus 13:23",
+    "texto": "Mas o que foi semeado em boa terra é o que ouve e compreende a palavra; e dá fruto, e um produz cem, outro sessenta, e outro trinta.",
+    "aprendizado": "Leia Mateus 13 e veja os quatro tipos de terra da parábola."
+  },
+  {
+    "id": "MAT-018",
+    "livro": "Mateus",
+    "pergunta": "Antes de Jesus alimentar os cinco mil em Mateus 14, quanto alimento os discípulos disseram ter?",
+    "opcoes": [
+      "Sete pães e alguns peixes",
+      "Doze pães e três peixes",
+      "Cinco pães e dois peixes"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Mt 14:17",
+    "versiculo": "Mateus 14:17",
+    "texto": "Então eles lhe disseram: Não temos aqui senão cinco pães e dois peixes.",
+    "aprendizado": "Leia Mateus 14 e veja o que Jesus fez com tão pouco."
+  },
+  {
+    "id": "MAT-019",
+    "livro": "Mateus",
+    "pergunta": "Andando sobre as águas, por que Pedro começou a afundar?",
+    "opcoes": [
+      "Sentiu o vento forte e teve medo",
+      "A água ficou funda demais",
+      "Jesus mandou que voltasse"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Mt 14:30",
+    "versiculo": "Mateus 14:30",
+    "texto": "Mas, sentindo o vento forte, teve medo; e, começando a afundar-se, clamou, dizendo: Senhor, salva-me.",
+    "aprendizado": "Leia Mateus 14 e veja o que Pedro clamou e o que Jesus fez."
+  },
+  {
+    "id": "MAT-020",
+    "livro": "Mateus",
+    "pergunta": "O que Jesus disse à mulher cananeia que insistiu pela filha?",
+    "opcoes": [
+      "Volta outro dia",
+      "Ó mulher! grande é a tua fé",
+      "Não é tempo de cura"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Mt 15:28",
+    "versiculo": "Mateus 15:28",
+    "texto": "Então respondeu Jesus, e disse-lhe: Ó mulher! grande é a tua fé: seja-te feito como tu desejas. E desde aquela mesma hora a sua filha ficou sã.",
+    "aprendizado": "Leia Mateus 15 e veja como a fé daquela mulher foi atendida."
+  },
+  {
+    "id": "MAT-021",
+    "livro": "Mateus",
+    "pergunta": "Quando Jesus perguntou quem ele era, o que respondeu Simão Pedro?",
+    "opcoes": [
+      "Tu és Elias que voltou",
+      "Tu és um dos profetas",
+      "Tu és o Cristo, o Filho de Deus vivo"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Mt 16:16",
+    "versiculo": "Mateus 16:16",
+    "texto": "E Simão Pedro, respondendo, disse: Tu és o Cristo, o Filho de Deus vivo.",
+    "aprendizado": "Leia Mateus 16 e veja o que Jesus disse a Pedro depois dessa resposta."
+  },
+  {
+    "id": "MAT-022",
+    "livro": "Mateus",
+    "pergunta": "Quem Jesus levou ao alto monte onde se transfigurou?",
+    "opcoes": [
+      "Pedro, Tiago e João",
+      "André, Filipe e Tomé",
+      "Mateus, Judas e Simão"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Mt 17:1-2",
+    "versiculo": "Mateus 17:1-2",
+    "texto": "1 Seis dias depois, Jesus levou consigo a Pedro, e a Tiago, e a João, seu irmão, e os conduziu em particular a um alto monte, 2 E transfigurou-se diante deles; e o seu rosto resplandeceu como o sol, e os seus vestidos se tornaram brancos como a luz.",
+    "aprendizado": "Leia Mateus 17 e veja como o rosto de Jesus resplandeceu como o sol."
+  },
+  {
+    "id": "MAT-023",
+    "livro": "Mateus",
+    "pergunta": "Os discípulos perguntaram quem poderá salvar-se. O que Jesus disse que é possível a Deus?",
+    "opcoes": [
+      "Só as coisas pequenas",
+      "Tudo",
+      "Só o que os homens conseguem"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Mt 19:26",
+    "versiculo": "Mateus 19:26",
+    "texto": "E Jesus, olhando para eles, disse-lhes: Aos homens é isso impossível, mas a Deus tudo é possível.",
+    "aprendizado": "Leia Mateus 19 e veja a pergunta dos discípulos e a resposta de Jesus."
+  },
+  {
+    "id": "MAT-024",
+    "livro": "Mateus",
+    "pergunta": "Segundo Jesus, para que veio o Filho do homem?",
+    "opcoes": [
+      "Para ser servido por todos",
+      "Para ser rei de um povo só",
+      "Não para ser servido, mas a servir, e dar a sua vida em resgate por muitos"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Mt 20:28",
+    "versiculo": "Mateus 20:28",
+    "texto": "Assim como o Filho do homem não veio para ser servido, mas a servir, e a dar a sua vida em resgate por muitos.",
+    "aprendizado": "Leia Mateus 20 e veja o que Jesus ensina sobre quem quer ser o primeiro."
+  },
+  {
+    "id": "MAT-025",
+    "livro": "Mateus",
+    "pergunta": "O que Jesus fez ao entrar no templo de Deus?",
+    "opcoes": [
+      "Expulsou os que vendiam e compravam no templo",
+      "Ofereceu um cordeiro",
+      "Pagou o tributo do templo"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Mt 21:12",
+    "versiculo": "Mateus 21:12",
+    "texto": "E entrou Jesus no templo de Deus, e expulsou todos os que vendiam e compravam no templo, e derribou as mesas dos cambistas e as cadeiras dos que vendiam pombas:",
+    "aprendizado": "Leia Mateus 21 e veja como Jesus chamou o templo de casa de oração."
+  },
+  {
+    "id": "MAT-026",
+    "livro": "Mateus",
+    "pergunta": "Qual é o grande mandamento citado por Jesus?",
+    "opcoes": [
+      "Guardarás o sábado acima de tudo",
+      "Amarás o Senhor teu Deus de todo o teu coração, alma e pensamento",
+      "Darás o dízimo de tudo"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Mt 22:37",
+    "versiculo": "Mateus 22:37",
+    "texto": "E Jesus disse-lhe: Amarás o Senhor teu Deus de todo o teu coração, e de toda a tua alma, e de todo o teu pensamento.",
+    "aprendizado": "Leia Mateus 22 e veja também o segundo mandamento, semelhante ao primeiro."
+  },
+  {
+    "id": "MAT-027",
+    "livro": "Mateus",
+    "pergunta": "Na parábola dos talentos, o que o senhor disse ao servo que foi fiel?",
+    "opcoes": [
+      "Devolve o que te dei",
+      "Esconde o talento na terra",
+      "Bem está, servo bom e fiel"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Mt 25:21",
+    "versiculo": "Mateus 25:21",
+    "texto": "E o seu senhor lhe disse: Bem está, servo bom e fiel. Sobre o pouco foste fiel, sobre muito te colocarei; entra no gozo do teu senhor.",
+    "aprendizado": "Leia Mateus 25 e veja o que aconteceu a cada servo."
+  },
+  {
+    "id": "MAT-028",
+    "livro": "Mateus",
+    "pergunta": "O que Pedro fez quando se lembrou das palavras de Jesus sobre o galo?",
+    "opcoes": [
+      "Saiu dali e chorou amargamente",
+      "Fugiu para a Galileia",
+      "Voltou a pescar"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Mt 26:75",
+    "versiculo": "Mateus 26:75",
+    "texto": "E lembrou-se Pedro das palavras de Jesus, que lhe dissera: Antes que o galo cante, três vezes me negarás. E, saindo dali, chorou amargamente.",
+    "aprendizado": "Leia Mateus 26 e veja como Jesus tinha avisado Pedro antes."
+  },
+  {
+    "id": "MAT-029",
+    "livro": "Mateus",
+    "pergunta": "Quem foi obrigado a levar a cruz de Jesus?",
+    "opcoes": [
+      "José de Arimateia",
+      "Simão, um homem cireneu",
+      "Um soldado romano"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Mt 27:32",
+    "versiculo": "Mateus 27:32",
+    "texto": "E, quando saíam, encontraram um homem cireneu, chamado Simão: a este constrangeram a levar a sua cruz.",
+    "aprendizado": "Leia Mateus 27 e veja o caminho de Jesus até a cruz."
+  },
+  {
+    "id": "MAT-030",
+    "livro": "Mateus",
+    "pergunta": "O que o anjo disse às mulheres no sepulcro?",
+    "opcoes": [
+      "Ele foi levado pelos discípulos",
+      "Esperai aqui até a tarde",
+      "Não está aqui, porque já ressuscitou, como havia dito"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Mt 28:6",
+    "versiculo": "Mateus 28:6",
+    "texto": "Não está aqui, porque já ressuscitou, como havia dito. Vinde, vede o lugar onde o Senhor jazia.",
+    "aprendizado": "Leia Mateus 28 e veja o que Jesus mandou os discípulos fazerem."
+  }
+]

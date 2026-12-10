@@ -1,0 +1,302 @@
+[
+  {
+    "id": "1CO-001",
+    "livro": "1 Coríntios",
+    "pergunta": "A que igreja Paulo escreveu esta carta?",
+    "opcoes": [
+      "À igreja de Deus que está em Corinto",
+      "À igreja em Éfeso",
+      "À igreja em Filipos"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 1Co 1:2",
+    "versiculo": "1 Coríntios 1:2",
+    "texto": "À igreja de Deus que está em Corinto, aos santificados em Cristo Jesus, chamados santos, com todos os que em todo o lugar invocam o nome de nosso Senhor Jesus Cristo, Senhor deles e nosso:",
+    "aprendizado": "Leia 1 Coríntios 1 e veja a saudação de Paulo aos santificados em Cristo Jesus."
+  },
+  {
+    "id": "1CO-002",
+    "livro": "1 Coríntios",
+    "pergunta": "Para os que são salvos, o que é a palavra da cruz?",
+    "opcoes": [
+      "Loucura",
+      "O poder de Deus",
+      "Uma história antiga"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 1Co 1:18",
+    "versiculo": "1 Coríntios 1:18",
+    "texto": "Porque a palavra da cruz é loucura para os que perecem; mas para nós, que somos salvos, é o poder de Deus.",
+    "aprendizado": "Leia 1 Coríntios 1 e veja a diferença entre a sabedoria do mundo e a de Deus."
+  },
+  {
+    "id": "1CO-003",
+    "livro": "1 Coríntios",
+    "pergunta": "Que diz o texto das coisas que Deus preparou para os que o amam?",
+    "opcoes": [
+      "Já foram todas vistas",
+      "São só para os anjos",
+      "O olho não viu, e o ouvido não ouviu"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 1Co 2:9",
+    "versiculo": "1 Coríntios 2:9",
+    "texto": "Mas, como está escrito: As coisas que o olho não viu, e o ouvido não ouviu, e não subiram ao coração do homem, são as que Deus preparou para os que o amam.",
+    "aprendizado": "Leia 1 Coríntios 2 e veja como o Espírito revela as coisas de Deus."
+  },
+  {
+    "id": "1CO-004",
+    "livro": "1 Coríntios",
+    "pergunta": "Paulo plantou e Apolos regou. Quem deu o crescimento?",
+    "opcoes": [
+      "Deus",
+      "Pedro",
+      "A própria igreja"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 1Co 3:6",
+    "versiculo": "1 Coríntios 3:6",
+    "texto": "Eu plantei; Apolos regou; mas Deus deu o crescimento.",
+    "aprendizado": "Leia 1 Coríntios 3 e veja que os servos de Deus são cooperadores."
+  },
+  {
+    "id": "1CO-005",
+    "livro": "1 Coríntios",
+    "pergunta": "Que fundamento, segundo Paulo, já está posto?",
+    "opcoes": [
+      "A lei de Moisés",
+      "Jesus Cristo",
+      "O templo de Jerusalém"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 1Co 3:11",
+    "versiculo": "1 Coríntios 3:11",
+    "texto": "Porque ninguém pode pôr outro fundamento, além do que já está posto, o qual é Jesus Cristo.",
+    "aprendizado": "Leia 1 Coríntios 3 e veja como cada um deve ver como edifica."
+  },
+  {
+    "id": "1CO-006",
+    "livro": "1 Coríntios",
+    "pergunta": "Sendo vós o templo de Deus, quem habita em vós?",
+    "opcoes": [
+      "Um anjo",
+      "A lei",
+      "O Espírito de Deus"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 1Co 3:16",
+    "versiculo": "1 Coríntios 3:16",
+    "texto": "Não sabeis vós que sois o templo de Deus, e que o Espírito de Deus habita em vós?",
+    "aprendizado": "Leia 1 Coríntios 3 e veja que somos lavoura e edifício de Deus."
+  },
+  {
+    "id": "1CO-007",
+    "livro": "1 Coríntios",
+    "pergunta": "Que se requer nos dispenseiros?",
+    "opcoes": [
+      "Que cada um se ache fiel",
+      "Que sejam ricos",
+      "Que falem bonito"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 1Co 4:2",
+    "versiculo": "1 Coríntios 4:2",
+    "texto": "Além disso requer-se nos dispenseiros que cada um se ache fiel.",
+    "aprendizado": "Leia 1 Coríntios 4 e veja como Paulo via o seu serviço a Cristo."
+  },
+  {
+    "id": "1CO-008",
+    "livro": "1 Coríntios",
+    "pergunta": "Que diz Paulo do nosso corpo?",
+    "opcoes": [
+      "Não tem valor",
+      "É o templo do Espírito Santo",
+      "Pertence só a nós mesmos"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 1Co 6:19",
+    "versiculo": "1 Coríntios 6:19",
+    "texto": "Ou não sabeis que o nosso corpo é o templo do Espírito Santo, que habita em vós, o qual tendes de Deus, e que não sois de vós mesmos?",
+    "aprendizado": "Leia 1 Coríntios 6 e veja por que devemos glorificar a Deus no nosso corpo."
+  },
+  {
+    "id": "1CO-009",
+    "livro": "1 Coríntios",
+    "pergunta": "Na comparação com os que correm no estádio, como Paulo manda correr?",
+    "opcoes": [
+      "Devagar, sem pressa",
+      "Só quando houver público",
+      "De tal maneira que alcanceis o prêmio"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 1Co 9:24",
+    "versiculo": "1 Coríntios 9:24",
+    "texto": "Não sabeis vós que os que correm no estádio, todos, na verdade, correm, mas um só leva o prêmio? Correi de tal maneira que o alcanceis.",
+    "aprendizado": "Leia 1 Coríntios 9 e veja como Paulo manda correr para alcançar o prêmio."
+  },
+  {
+    "id": "1CO-010",
+    "livro": "1 Coríntios",
+    "pergunta": "Que faz Deus, que é fiel, junto com a tentação?",
+    "opcoes": [
+      "Dá também saída, para a podermos suportar",
+      "Deixa tentar acima do que podemos",
+      "Afasta-se até ela passar"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 1Co 10:13",
+    "versiculo": "1 Coríntios 10:13",
+    "texto": "Não vos tomou tentação, senão humana; porém fiel é Deus, que vos não deixará tentar acima do que podeis, antes com a tentação dará também saída, para que a possais suportar.",
+    "aprendizado": "Leia 1 Coríntios 10 e veja como a história de Israel nos serve de aviso."
+  },
+  {
+    "id": "1CO-011",
+    "livro": "1 Coríntios",
+    "pergunta": "Quer comais quer bebais, que manda Paulo?",
+    "opcoes": [
+      "Comei só nos dias de festa",
+      "Fazei tudo para glória de Deus",
+      "Bebei só água"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 1Co 10:31",
+    "versiculo": "1 Coríntios 10:31",
+    "texto": "De modo que, quer comais quer bebais, ou façais outra qualquer coisa, fazei tudo para glória de Deus.",
+    "aprendizado": "Leia 1 Coríntios 10 e veja como buscar o bem do próximo em tudo."
+  },
+  {
+    "id": "1CO-012",
+    "livro": "1 Coríntios",
+    "pergunta": "Na ceia, que disse o Senhor ao partir o pão?",
+    "opcoes": [
+      "Guardai este pão para amanhã",
+      "Dai este pão aos pobres",
+      "Fazei isto em memória de mim"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 1Co 11:24",
+    "versiculo": "1 Coríntios 11:24",
+    "texto": "E, tendo dado graças, o partiu e disse: Tomai, comei: isto é o meu corpo que é partido por vós; fazei isto em memória de mim.",
+    "aprendizado": "Leia 1 Coríntios 11 e veja como Paulo ensinou a ceia do Senhor."
+  },
+  {
+    "id": "1CO-013",
+    "livro": "1 Coríntios",
+    "pergunta": "Que comparação Paulo usa para dizer que muitos membros são um só?",
+    "opcoes": [
+      "O corpo",
+      "Uma casa",
+      "Um rebanho"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 1Co 12:12",
+    "versiculo": "1 Coríntios 12:12",
+    "texto": "Porque assim como o corpo é um, e tem muitos membros, e todos os membros sendo muitos, são um só corpo, assim é Cristo também.",
+    "aprendizado": "Leia 1 Coríntios 12 e veja que cada membro tem o seu lugar no corpo de Cristo."
+  },
+  {
+    "id": "1CO-014",
+    "livro": "1 Coríntios",
+    "pergunta": "Qual destas coisas o texto diz da caridade?",
+    "opcoes": [
+      "É invejosa",
+      "É sofredora e benigna",
+      "Ensoberbece-se"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 1Co 13:4",
+    "versiculo": "1 Coríntios 13:4",
+    "texto": "A caridade é sofredora, é benigna: a caridade não é invejosa: a caridade não trata com leviandade, não se ensoberbece,",
+    "aprendizado": "Leia 1 Coríntios 13 e veja como é a caridade."
+  },
+  {
+    "id": "1CO-015",
+    "livro": "1 Coríntios",
+    "pergunta": "Das três que permanecem, qual é a maior?",
+    "opcoes": [
+      "A fé",
+      "A esperança",
+      "A caridade"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 1Co 13:13",
+    "versiculo": "1 Coríntios 13:13",
+    "texto": "Agora, pois, permanecem estas três: a fé, a esperança e a caridade; porém a maior destas é a caridade.",
+    "aprendizado": "Leia 1 Coríntios 13 e veja por que a caridade é o caminho mais excelente."
+  },
+  {
+    "id": "1CO-016",
+    "livro": "1 Coríntios",
+    "pergunta": "Deus não é Deus de confusão. De que é ele Deus?",
+    "opcoes": [
+      "De paz",
+      "De medo",
+      "De silêncio"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 1Co 14:33",
+    "versiculo": "1 Coríntios 14:33",
+    "texto": "Porque Deus não é Deus de confusão, senão de paz, como em todas as igrejas dos santos.",
+    "aprendizado": "Leia 1 Coríntios 14 e veja que tudo na igreja deve ser feito com ordem."
+  },
+  {
+    "id": "1CO-017",
+    "livro": "1 Coríntios",
+    "pergunta": "Segundo as Escrituras, em que dia Cristo ressuscitou?",
+    "opcoes": [
+      "No sétimo dia",
+      "No terceiro dia",
+      "No quadragésimo dia"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 1Co 15:3-4",
+    "versiculo": "1 Coríntios 15:3-4",
+    "texto": "3 Porque primeiramente vos entreguei o que também recebi: que Cristo morreu por nossos pecados, segundo as Escrituras, 4 E que foi sepultado, e que ressuscitou ao terceiro dia, segundo as Escrituras,",
+    "aprendizado": "Leia 1 Coríntios 15 e veja o evangelho que Paulo entregou aos coríntios."
+  },
+  {
+    "id": "1CO-018",
+    "livro": "1 Coríntios",
+    "pergunta": "Depois de ressuscitar, por quantos irmãos Cristo foi visto de uma vez?",
+    "opcoes": [
+      "Doze",
+      "Setenta",
+      "Mais de quinhentos"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 1Co 15:6",
+    "versiculo": "1 Coríntios 15:6",
+    "texto": "Depois foi visto, uma vez, por mais de quinhentos irmãos, dos quais vive ainda a maior parte, e alguns dormem já também.",
+    "aprendizado": "Leia 1 Coríntios 15 e veja as testemunhas da ressurreição de Cristo."
+  },
+  {
+    "id": "1CO-019",
+    "livro": "1 Coríntios",
+    "pergunta": "Que pergunta o texto faz à morte?",
+    "opcoes": [
+      "Onde está, ó morte, o teu aguilhão?",
+      "Por que vieste, ó morte?",
+      "Quando virás, ó morte?"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 1Co 15:55",
+    "versiculo": "1 Coríntios 15:55",
+    "texto": "Onde está, ó morte, o teu aguilhão? Onde está, ó inferno, a tua vitória?",
+    "aprendizado": "Leia 1 Coríntios 15 e veja a vitória que Deus nos dá por Jesus Cristo."
+  },
+  {
+    "id": "1CO-020",
+    "livro": "1 Coríntios",
+    "pergunta": "Como Paulo manda que sejam feitas todas as vossas coisas?",
+    "opcoes": [
+      "Com pressa",
+      "Com caridade",
+      "Com medo"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 1Co 16:14",
+    "versiculo": "1 Coríntios 16:14",
+    "texto": "Todas as vossas coisas sejam feitas com caridade.",
+    "aprendizado": "Leia 1 Coríntios 16 e veja os últimos conselhos de Paulo aos coríntios."
+  }
+]

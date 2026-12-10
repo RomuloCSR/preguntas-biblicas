@@ -1,0 +1,182 @@
+[
+  {
+    "id": "1JN-001",
+    "livro": "1 João",
+    "pergunta": "O que João diz que ouviu, viu e as suas mãos tocaram?",
+    "opcoes": [
+      "A Palavra da vida",
+      "O templo de ouro",
+      "A arca do concerto"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 1Jo 1:1",
+    "versiculo": "1 João 1:1",
+    "texto": "O que era desde o princípio, o que ouvimos, o que vimos com os nossos olhos, o que temos contemplado, e as nossas mãos tocaram da Palavra da vida",
+    "aprendizado": "Leia 1 João 1 e veja o que João anuncia para haver comunhão."
+  },
+  {
+    "id": "1JN-002",
+    "livro": "1 João",
+    "pergunta": "O que é Deus, segundo 1 João 1:5?",
+    "opcoes": [
+      "Fogo que destrói",
+      "Um mistério sem palavra",
+      "Luz, e não há nele trevas nenhumas"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 1Jo 1:5",
+    "versiculo": "1 João 1:5",
+    "texto": "E esta é a anunciação que dele ouvimos, e vos anunciamos: que Deus é luz, e não há nele trevas nenhumas.",
+    "aprendizado": "Leia 1 João 1 e veja o que é andar na luz."
+  },
+  {
+    "id": "1JN-003",
+    "livro": "1 João",
+    "pergunta": "Se confessarmos os nossos pecados, o que o texto diz de Deus?",
+    "opcoes": [
+      "É fiel e justo para nos perdoar",
+      "Nos rejeita",
+      "Esquece de nós"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 1Jo 1:9",
+    "versiculo": "1 João 1:9",
+    "texto": "Se confessarmos os nossos pecados, ele é fiel e justo, para nos perdoar os pecados, e purificar-nos de toda a injustiça.",
+    "aprendizado": "Leia 1 João 1 e veja a purificação de toda a injustiça."
+  },
+  {
+    "id": "1JN-004",
+    "livro": "1 João",
+    "pergunta": "Se alguém pecar, quem temos como Advogado para com o Pai?",
+    "opcoes": [
+      "Jesus Cristo, o justo",
+      "Moisés",
+      "Um anjo"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 1Jo 2:1",
+    "versiculo": "1 João 2:1",
+    "texto": "Meus filhinhos, estas coisas vos escrevo, para que não pequeis; e, se alguém pecar, temos um Advogado para com o Pai, Jesus Cristo, o justo.",
+    "aprendizado": "Leia 1 João 2 e veja a propiciação pelos nossos pecados."
+  },
+  {
+    "id": "1JN-005",
+    "livro": "1 João",
+    "pergunta": "Quem diz que está na luz e aborrece a seu irmão, onde está?",
+    "opcoes": [
+      "Na casa de Deus",
+      "No céu",
+      "Em trevas"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 1Jo 2:9",
+    "versiculo": "1 João 2:9",
+    "texto": "Aquele que diz que está na luz, e aborrece a seu irmão, até agora está em trevas.",
+    "aprendizado": "Leia 1 João 2 e veja o amor ao irmão."
+  },
+  {
+    "id": "1JN-006",
+    "livro": "1 João",
+    "pergunta": "O que João manda não amar?",
+    "opcoes": [
+      "O mundo, nem as coisas que há no mundo",
+      "Os irmãos",
+      "Os inimigos"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 1Jo 2:15",
+    "versiculo": "1 João 2:15",
+    "texto": "Não ameis o mundo, nem as coisas que há no mundo. Se alguém ama o mundo, o amor do Pai não está nele.",
+    "aprendizado": "Leia 1 João 2 e veja o que permanece para sempre."
+  },
+  {
+    "id": "1JN-007",
+    "livro": "1 João",
+    "pergunta": "Por que Caim matou a seu irmão, segundo João?",
+    "opcoes": [
+      "Por causa de terras",
+      "Porque as suas obras eram más e as do irmão justas",
+      "Por causa de ouro"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 1Jo 3:12",
+    "versiculo": "1 João 3:12",
+    "texto": "Não como Caim, que era do maligno, e matou a seu irmão. E por que causa o matou? Porque as suas obras eram más e as de seu irmão justas.",
+    "aprendizado": "Leia 1 João 3 e veja por que nos amarmos uns aos outros."
+  },
+  {
+    "id": "1JN-008",
+    "livro": "1 João",
+    "pergunta": "Como devemos amar, segundo João?",
+    "opcoes": [
+      "Somente de palavra",
+      "De obra e de verdade",
+      "Somente de língua"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 1Jo 3:18",
+    "versiculo": "1 João 3:18",
+    "texto": "Meus filhinhos, não amemos de palavra, nem de língua, senão de obra e de verdade.",
+    "aprendizado": "Leia 1 João 3 e veja como ajudar o irmão necessitado."
+  },
+  {
+    "id": "1JN-009",
+    "livro": "1 João",
+    "pergunta": "Que sinal João dá para conhecer o Espírito de Deus?",
+    "opcoes": [
+      "Fazer grandes sinais",
+      "Falar com voz alta",
+      "Confessar que Jesus Cristo veio em carne"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 1Jo 4:2",
+    "versiculo": "1 João 4:2",
+    "texto": "Nisto conhecereis o Espírito de Deus: Todo o espírito que confessa que Jesus Cristo veio em carne é de Deus;",
+    "aprendizado": "Leia 1 João 4 e veja por que provar os espíritos."
+  },
+  {
+    "id": "1JN-010",
+    "livro": "1 João",
+    "pergunta": "Aquele que não ama não conhece a Deus. Por quê?",
+    "opcoes": [
+      "Porque Deus é distante",
+      "Porque Deus não ouve",
+      "Porque Deus é caridade"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 1Jo 4:8",
+    "versiculo": "1 João 4:8",
+    "texto": "Aquele que não ama não tem conhecido a Deus; porque Deus é caridade.",
+    "aprendizado": "Leia 1 João 4 e veja como se manifestou a caridade de Deus."
+  },
+  {
+    "id": "1JN-011",
+    "livro": "1 João",
+    "pergunta": "Por que nós amamos a Deus?",
+    "opcoes": [
+      "Porque somos fortes",
+      "Porque ele nos amou primeiro",
+      "Porque a lei manda"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 1Jo 4:19",
+    "versiculo": "1 João 4:19",
+    "texto": "Nós o amamos a ele porque ele nos amou primeiro.",
+    "aprendizado": "Leia 1 João 4 e veja a perfeita caridade que lança fora o temor."
+  },
+  {
+    "id": "1JN-012",
+    "livro": "1 João",
+    "pergunta": "Qual é a vitória que vence o mundo?",
+    "opcoes": [
+      "A nossa força",
+      "A nossa fé",
+      "A nossa riqueza"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 1Jo 5:4",
+    "versiculo": "1 João 5:4",
+    "texto": "Porque todo o que é nascido de Deus vence o mundo; e esta é a vitória que vence o mundo, a nossa fé.",
+    "aprendizado": "Leia 1 João 5 e veja quem é aquele que vence o mundo."
+  }
+]

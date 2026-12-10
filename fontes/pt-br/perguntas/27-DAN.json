@@ -1,0 +1,302 @@
+[
+  {
+    "id": "DAN-001",
+    "livro": "Daniel",
+    "pergunta": "Que nome o chefe dos eunucos pôs em Daniel?",
+    "opcoes": [
+      "Beltessazar",
+      "Sadraque",
+      "Belsazar"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Dn 1:7",
+    "versiculo": "Daniel 1:7",
+    "texto": "E o chefe dos eunucos lhes pôs outros nomes, a saber: a Daniel pôs o de Beltessazar, e a Hananias o de Sadraque, e a Misael o de Mesaque, e a Azarias o de Abede-nego.",
+    "aprendizado": "O chefe dos eunucos pôs em Daniel o nome de Beltessazar. Leia Daniel 1 e veja os nomes dados aos quatro."
+  },
+  {
+    "id": "DAN-002",
+    "livro": "Daniel",
+    "pergunta": "O que Daniel assentou no seu coração, na corte de Babilônia?",
+    "opcoes": [
+      "Aprender a ser mago",
+      "Não se contaminar com o manjar e o vinho do rei",
+      "Voltar logo para Jerusalém"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Dn 1:8",
+    "versiculo": "Daniel 1:8",
+    "texto": "E Daniel assentou no seu coração não se contaminar com a porção do manjar do rei, nem com o vinho que ele bebia; portanto pediu ao chefe dos eunucos para não se contaminar.",
+    "aprendizado": "Daniel decidiu no coração antes de pedir. Leia Daniel 1 e veja como Deus lhe deu graça."
+  },
+  {
+    "id": "DAN-003",
+    "livro": "Daniel",
+    "pergunta": "O que Daniel pediu para comer e beber no teste de dez dias?",
+    "opcoes": [
+      "Pão e vinho",
+      "Carne e leite",
+      "Legumes e água"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Dn 1:12",
+    "versiculo": "Daniel 1:12",
+    "texto": "Experimenta, peço-te, os teus servos dez dias, e que se nos deem legumes a comer, e água a beber.",
+    "aprendizado": "Ao fim do teste, os semblantes deles estavam melhores. Leia Daniel 1 e veja o resultado."
+  },
+  {
+    "id": "DAN-004",
+    "livro": "Daniel",
+    "pergunta": "O que Daniel disse ao rei sobre quem revela os segredos?",
+    "opcoes": [
+      "Há um Deus nos céus, o qual revela os segredos",
+      "Daniel revela pela própria sabedoria",
+      "Os sábios de Babilônia revelam os segredos"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Dn 2:28",
+    "versiculo": "Daniel 2:28",
+    "texto": "Mas há um Deus nos céus, o qual revela os segredos; ele pois fez saber ao rei Nabucodonosor o que há de ser no fim dos dias; o teu sonho e as visões da tua cabeça na tua cama são estas:",
+    "aprendizado": "Daniel disse que há um Deus nos céus que revela os segredos. Leia Daniel 2 e veja o sonho do rei."
+  },
+  {
+    "id": "DAN-005",
+    "livro": "Daniel",
+    "pergunta": "De que era a cabeça da grande estátua do sonho do rei?",
+    "opcoes": [
+      "De prata",
+      "De ouro fino",
+      "De ferro"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Dn 2:32",
+    "versiculo": "Daniel 2:32",
+    "texto": "A cabeça daquela estátua era de ouro fino; o seu peito e os seus braços de prata; o seu ventre e as suas coxas de cobre;",
+    "aprendizado": "O sonho mostrou uma estátua de vários metais. Leia Daniel 2 e veja o que Daniel declarou."
+  },
+  {
+    "id": "DAN-006",
+    "livro": "Daniel",
+    "pergunta": "O que aconteceu com a pedra que feriu a estátua?",
+    "opcoes": [
+      "Foi levada pelo vento",
+      "Quebrou-se em pedaços",
+      "Fez-se um grande monte e encheu toda a terra"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Dn 2:35",
+    "versiculo": "Daniel 2:35",
+    "texto": "Então foi juntamente esmiuçado o ferro, o barro, o cobre, a prata e o ouro, e se fizeram como pragana das eiras do estio, e o vento os levou, e não se achou lugar algum para eles; mas a pedra, que feriu a estátua, se fez um grande monte, e encheu toda a terra.",
+    "aprendizado": "O Deus do céu levantará um reino que não será destruído. Leia Daniel 2 e veja a pedra."
+  },
+  {
+    "id": "DAN-007",
+    "livro": "Daniel",
+    "pergunta": "O que os três amigos disseram, caso Deus não os livrasse da fornalha?",
+    "opcoes": [
+      "Mesmo assim não serviriam aos deuses do rei",
+      "Então adorariam a estátua",
+      "Então fugiriam de Babilônia"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Dn 3:17-18",
+    "versiculo": "Daniel 3:17-18",
+    "texto": "17 Eis que é nosso Deus, a quem nós servimos, que nos pode livrar; ele nos livrará do forno de fogo ardente, e da tua mão, ó rei. 18 E, se não, sabe tu, ó rei, que não serviremos a teus deuses nem adoraremos a estátua de ouro que levantaste.",
+    "aprendizado": "Eles confiaram em Deus e não mudaram a decisão. Leia Daniel 3 e veja a resposta ao rei."
+  },
+  {
+    "id": "DAN-008",
+    "livro": "Daniel",
+    "pergunta": "O que o fogo fez aos corpos de Sadraque, Mesaque e Abede-nego?",
+    "opcoes": [
+      "Queimou os seus cabelos",
+      "Nada; nem cheiro de fogo passou sobre eles",
+      "Queimou as suas capas"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Dn 3:27",
+    "versiculo": "Daniel 3:27",
+    "texto": "E ajuntaram-se os sátrapas, os prefeitos, e os presidentes, e os capitães do rei, contemplando estes homens, como o fogo não tinha tido poder algum sobre os seus corpos: nem um só cabelo da sua cabeça se tinha queimado, nem as suas capas se mudaram, nem cheiro de fogo tinha passado sobre eles.",
+    "aprendizado": "Deus livrou os seus servos que confiaram nele. Leia Daniel 3 e veja o que os sátrapas viram."
+  },
+  {
+    "id": "DAN-009",
+    "livro": "Daniel",
+    "pergunta": "O que Nabucodonosor dizia quando caiu uma voz do céu?",
+    "opcoes": [
+      "Bendito seja o Deus de Daniel",
+      "Quem me livrará deste sonho?",
+      "Acaso não é esta a grande Babilônia que eu edifiquei?"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Dn 4:30",
+    "versiculo": "Daniel 4:30",
+    "texto": "Falou o rei, e disse: Acaso não é esta a grande Babilônia que eu edifiquei para a casa real, com a força da minha potência, e para glória da minha magnificência?",
+    "aprendizado": "O rei falava da sua própria força e glória. Leia Daniel 4 e veja o que aconteceu depois."
+  },
+  {
+    "id": "DAN-010",
+    "livro": "Daniel",
+    "pergunta": "No fim, o que Nabucodonosor reconheceu sobre o rei do céu?",
+    "opcoes": [
+      "Pode humilhar aos que andam na soberba",
+      "Precisa da ajuda dos reis",
+      "Só reina sobre Israel"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Dn 4:37",
+    "versiculo": "Daniel 4:37",
+    "texto": "Agora pois eu, Nabucodonosor, louvo, e exalço, e glorifico ao rei do céu; porque todas as suas obras são verdade, e os seus caminhos juízo, e pode humilhar aos que andam na soberba.",
+    "aprendizado": "O rei terminou louvando e glorificando ao rei do céu. Leia Daniel 4 e veja o seu testemunho."
+  },
+  {
+    "id": "DAN-011",
+    "livro": "Daniel",
+    "pergunta": "O que apareceu durante o banquete de Belsazar?",
+    "opcoes": [
+      "Um anjo com uma espada",
+      "Dedos de mão de homem escrevendo na parede",
+      "Fogo descendo do céu"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Dn 5:5",
+    "versiculo": "Daniel 5:5",
+    "texto": "Na mesma hora saíam uns dedos de mão de homem, e escreviam, defronte do castiçal, na caiadura da parede do palácio real; e o rei via a parte da mão que estava escrevendo.",
+    "aprendizado": "O rei bebia pelos vasos do templo de Deus. Leia Daniel 5 e veja a escrita na parede."
+  },
+  {
+    "id": "DAN-012",
+    "livro": "Daniel",
+    "pergunta": "Qual foi a interpretação de TEQUEL que Daniel deu ao rei?",
+    "opcoes": [
+      "Dividido foi o teu reino",
+      "Contou Deus o teu reino, e o acabou",
+      "Pesado foste na balança, e foste achado em falta"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Dn 5:27",
+    "versiculo": "Daniel 5:27",
+    "texto": "TEQUEL: Pesado foste na balança, e foste achado em falta.",
+    "aprendizado": "Belsazar não humilhou o coração, ainda que sabia tudo. Leia Daniel 5 e veja as três palavras."
+  },
+  {
+    "id": "DAN-013",
+    "livro": "Daniel",
+    "pergunta": "O que Daniel fez ao saber que o édito contra a oração estava assinado?",
+    "opcoes": [
+      "Orava de joelhos três vezes no dia, como antes",
+      "Parou de orar por trinta dias",
+      "Fugiu da cidade"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Dn 6:10",
+    "versiculo": "Daniel 6:10",
+    "texto": "Daniel, pois, quando soube que a escritura estava assinada, entrou na sua casa (ora havia no seu quarto janelas abertas da banda de Jerusalém), e três vezes no dia se punha de joelhos, e orava, e confessava diante do seu Deus, como também antes costumava fazer.",
+    "aprendizado": "Daniel continuou orando como costumava fazer. Leia Daniel 6 e veja a sua fidelidade."
+  },
+  {
+    "id": "DAN-014",
+    "livro": "Daniel",
+    "pergunta": "O que Daniel disse ao rei, pela manhã, na cova dos leões?",
+    "opcoes": [
+      "Eu lutei com os leões a noite toda",
+      "O meu Deus enviou o seu anjo, e fechou a boca dos leões",
+      "Os leões estavam dormindo"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Dn 6:22",
+    "versiculo": "Daniel 6:22",
+    "texto": "O meu Deus enviou o seu anjo, e fechou a boca dos leões, para que não me fizessem dano, porque foi achada em mim inocência diante dele; e também contra ti, ó rei, não tenho cometido delito algum.",
+    "aprendizado": "Nenhum dano se achou nele, porque crera no seu Deus. Leia Daniel 6 e veja o livramento."
+  },
+  {
+    "id": "DAN-015",
+    "livro": "Daniel",
+    "pergunta": "Ao que vinha nas nuvens, como o filho do homem, o que foi dado?",
+    "opcoes": [
+      "Uma coroa de ouro por um tempo",
+      "Uma cidade na terra de Sinear",
+      "Um domínio eterno, que não passará"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Dn 7:13-14",
+    "versiculo": "Daniel 7:13-14",
+    "texto": "13 Eu estava vendo nas minhas visões da noite, e eis que era vindo nas nuvens do céu um como o filho do homem: e chegou até ao ancião dos dias, e o fizeram chegar perante ele. 14 E foi-lhe dado o domínio e a honra, e o reino, e que todos os povos, nações e línguas o servissem: o seu domínio é um domínio eterno, que não passará, e o seu reino se não destruirá.",
+    "aprendizado": "O texto fala de um reino que não se destruirá. Leia Daniel 7 e veja a visão do ancião de dias."
+  },
+  {
+    "id": "DAN-016",
+    "livro": "Daniel",
+    "pergunta": "Quem recebeu ordem de dar a entender a visão a Daniel, junto ao Ulai?",
+    "opcoes": [
+      "Gabriel",
+      "Arioque",
+      "Michael"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Dn 8:16",
+    "versiculo": "Daniel 8:16",
+    "texto": "E ouvi uma voz de homem entre as margens do Ulai, a qual gritou, e disse: Gabriel, dá a entender a este a visão.",
+    "aprendizado": "Daniel buscou o entendimento da visão. Leia Daniel 8 e veja quem veio explicar."
+  },
+  {
+    "id": "DAN-017",
+    "livro": "Daniel",
+    "pergunta": "Por onde Daniel entendeu o número dos anos das assolações de Jerusalém?",
+    "opcoes": [
+      "Por um sonho do rei Dario",
+      "Pelos livros, pela palavra do Senhor ao profeta Jeremias",
+      "Pelas contas dos caldeus"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Dn 9:2",
+    "versiculo": "Daniel 9:2",
+    "texto": "No ano primeiro do seu reinado, eu, Daniel, entendi pelos livros que o número dos anos, dos quais falou o Senhor ao profeta Jeremias, em que haviam de acabar as assolações de Jerusalém, era de setenta anos.",
+    "aprendizado": "Daniel leu a palavra e então buscou o Senhor em oração. Leia Daniel 9 e veja a sua oração."
+  },
+  {
+    "id": "DAN-018",
+    "livro": "Daniel",
+    "pergunta": "Em que Daniel se fiava ao lançar as súplicas diante de Deus?",
+    "opcoes": [
+      "Nos seus muitos jejuns",
+      "Nas justiças do povo",
+      "Nas muitas misericórdias de Deus"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Dn 9:18",
+    "versiculo": "Daniel 9:18",
+    "texto": "Inclina, ó Deus meu, os teus ouvidos; e ouve: abre os teus olhos, e olha para a nossa desolação, e para a cidade a qual é chamada pelo teu nome, porque não lançamos as nossas súplicas perante a tua face fiados em nossas justiças, mas em tuas muitas misericórdias.",
+    "aprendizado": "Daniel orou confiando na misericórdia de Deus. Leia Daniel 9 e veja como ele confessou."
+  },
+  {
+    "id": "DAN-019",
+    "livro": "Daniel",
+    "pergunta": "Desde quando as palavras de Daniel foram ouvidas, segundo o mensageiro?",
+    "opcoes": [
+      "Desde o primeiro dia em que se humilhou perante Deus",
+      "Só no último dia do jejum",
+      "Depois de um ano de oração"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Dn 10:12",
+    "versiculo": "Daniel 10:12",
+    "texto": "Então me disse: Não temas, Daniel, porque desde o primeiro dia em que aplicaste o teu coração a entender e a humilhar-te perante o teu Deus são ouvidas as tuas palavras; e eu vim por causa das tuas palavras.",
+    "aprendizado": "Deus ouviu Daniel desde o primeiro dia. Leia Daniel 10 e veja o \"não temas\"."
+  },
+  {
+    "id": "DAN-020",
+    "livro": "Daniel",
+    "pergunta": "Como resplandecerão os que a muitos ensinam a justiça?",
+    "opcoes": [
+      "Como o ouro da estátua",
+      "Como as estrelas, sempre e eternamente",
+      "Como o fogo da fornalha"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Dn 12:3",
+    "versiculo": "Daniel 12:3",
+    "texto": "Os entendidos pois resplandecerão como o resplandor do firmamento, e os que a muitos ensinam a justiça como as estrelas sempre e eternamente.",
+    "aprendizado": "O livro termina com promessa aos entendidos. Leia Daniel 12 e veja o que o texto diz."
+  }
+]

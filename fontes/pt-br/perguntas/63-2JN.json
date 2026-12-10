@@ -1,0 +1,92 @@
+[
+  {
+    "id": "2JN-001",
+    "livro": "2 João",
+    "pergunta": "A quem o ancião escreve a segunda carta de João?",
+    "opcoes": [
+      "À senhora eleita e a seus filhos",
+      "Ao amado Gaio",
+      "A Timóteo"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 2Jo 1:1",
+    "versiculo": "2 João 1:1",
+    "texto": "O ancião à senhora eleita, e a seus filhos, aos quais amo na verdade, e não somente eu, mas também todos os que têm conhecido a verdade,",
+    "aprendizado": "Leia 2 João 1 e veja o amor na verdade."
+  },
+  {
+    "id": "2JN-002",
+    "livro": "2 João",
+    "pergunta": "O que muito alegrou o ancião?",
+    "opcoes": [
+      "Achar filhos dela que andam na verdade",
+      "Receber uma oferta",
+      "Ver um templo novo"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 2Jo 1:4",
+    "versiculo": "2 João 1:4",
+    "texto": "Muito me alegrarei por achar que alguns de teus filhos andam na verdade, assim como recebemos o mandamento do Pai.",
+    "aprendizado": "Leia 2 João 1 e veja o mandamento do Pai."
+  },
+  {
+    "id": "2JN-003",
+    "livro": "2 João",
+    "pergunta": "Que mandamento, desde o princípio, o ancião lembra à senhora?",
+    "opcoes": [
+      "Que guardemos ouro",
+      "Que deixemos a cidade",
+      "Que nos amemos uns aos outros"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 2Jo 1:5",
+    "versiculo": "2 João 1:5",
+    "texto": "E agora, senhora, rogo-te, não como escrevendo-te um novo mandamento, mas aquele que desde o princípio tivemos, que nos amemos uns aos outros.",
+    "aprendizado": "Leia 2 João 1 e veja o mandamento antigo e não novo."
+  },
+  {
+    "id": "2JN-004",
+    "livro": "2 João",
+    "pergunta": "O que é a caridade, segundo 2 João 1:6?",
+    "opcoes": [
+      "Dar festas",
+      "Falar bonito",
+      "Andar segundo os seus mandamentos"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 2Jo 1:6",
+    "versiculo": "2 João 1:6",
+    "texto": "E a caridade é esta: que andemos segundo os seus mandamentos. Este é o mandamento, como já desde o princípio ouvistes, que nele andeis.",
+    "aprendizado": "Leia 2 João 1 e veja como andar no mandamento."
+  },
+  {
+    "id": "2JN-005",
+    "livro": "2 João",
+    "pergunta": "Quem o ancião chama de enganador e anticristo?",
+    "opcoes": [
+      "Quem trabalha muito",
+      "Quem não confessa que Jesus Cristo veio em carne",
+      "Quem é pobre"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 2Jo 1:7",
+    "versiculo": "2 João 1:7",
+    "texto": "Porque já muitos enganadores entraram no mundo, os quais não confessam que Jesus Cristo veio em carne. Este tal é o enganador e o anticristo.",
+    "aprendizado": "Leia 2 João 1 e veja por que olhar por nós mesmos."
+  },
+  {
+    "id": "2JN-006",
+    "livro": "2 João",
+    "pergunta": "Por que o ancião não quis escrever mais com papel e tinta?",
+    "opcoes": [
+      "Não sabia escrever",
+      "Esperava ir e falar de boca a boca",
+      "Estava sem dinheiro"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 2Jo 1:12",
+    "versiculo": "2 João 1:12",
+    "texto": "Muitas coisas tenho que escrever-vos, porém não quis com papel e tinta; mas espero ir ter convosco e falar de boca a boca, para que o nosso gozo seja cumprido.",
+    "aprendizado": "Leia 2 João 1 e veja o gozo que ele desejava cumprido."
+  }
+]

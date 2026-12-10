@@ -1,0 +1,452 @@
+[
+ {
+  "id": "PSA-001",
+  "livro": "Salmos",
+  "pergunta": "No Salmo 1, com que é comparado o homem que medita na lei do Senhor?",
+  "opcoes": [
+   "Com a palha que o vento espalha",
+   "Com a árvore plantada junto a ribeiros de águas",
+   "Com a erva que seca ao sol"
+  ],
+  "correta": "B",
+  "dica": "Dica: leia Sl 1:3",
+  "versiculo": "Salmos 1:3",
+  "texto": "Pois será como a árvore plantada junto a ribeiros de águas, que dá o seu fruto no seu tempo; as suas folhas não cairão, e tudo quanto fizer prosperará.",
+  "aprendizado": "Leia Salmos 1 e veja a diferença entre o caminho do justo e o dos ímpios."
+ },
+ {
+  "id": "PSA-002",
+  "livro": "Salmos",
+  "pergunta": "Olhando os céus, a lua e as estrelas, que pergunta o salmista faz a Deus?",
+  "opcoes": [
+   "Que é o homem mortal para que te lembres dele?",
+   "Quem acendeu as estrelas no céu?",
+   "Por que a noite é tão comprida?"
+  ],
+  "correta": "A",
+  "dica": "Dica: leia Sl 8:4",
+  "versiculo": "Salmos 8:4",
+  "texto": "Que é o homem mortal para que te lembres dele? e o filho do homem, para que o visites?",
+  "aprendizado": "Leia Salmos 8 e veja como o salmista se admira de Deus lembrar-se do homem."
+ },
+ {
+  "id": "PSA-003",
+  "livro": "Salmos",
+  "pergunta": "Segundo o Salmo 19, que anuncia o firmamento?",
+  "opcoes": [
+   "A obra das mãos de Deus",
+   "O tempo da colheita",
+   "A chegada do inverno"
+  ],
+  "correta": "A",
+  "dica": "Dica: leia Sl 19:1",
+  "versiculo": "Salmos 19:1",
+  "texto": "Os céus declararam a glória de Deus e o firmamento anuncia a obra das suas mãos.",
+  "aprendizado": "Leia Salmos 19 e veja o que os céus e a lei do Senhor mostram."
+ },
+ {
+  "id": "PSA-004",
+  "livro": "Salmos",
+  "pergunta": "Com que clamor começa o Salmo 22?",
+  "opcoes": [
+   "O Senhor é o meu pastor, nada me faltará.",
+   "Louvai ao Senhor, porque ele é bom.",
+   "Meu Deus, meu Deus, por que me desamparaste?"
+  ],
+  "correta": "C",
+  "dica": "Dica: leia Sl 22:1",
+  "versiculo": "Salmos 22:1",
+  "texto": "Meu Deus, meu Deus, por que me desamparaste? por que te alongas do meu auxílio e das palavras do meu bramido?",
+  "aprendizado": "Leia Salmos 22 e veja o clamor do salmista e como o salmo termina em louvor."
+ },
+ {
+  "id": "PSA-005",
+  "livro": "Salmos",
+  "pergunta": "No Salmo 23, por que nada faltará ao salmista?",
+  "opcoes": [
+   "Porque guardou muito trigo",
+   "Porque o Senhor é o seu pastor",
+   "Porque tem muitas ovelhas"
+  ],
+  "correta": "B",
+  "dica": "Dica: leia Sl 23:1",
+  "versiculo": "Salmos 23:1",
+  "texto": "O Senhor é o meu pastor, nada me faltará.",
+  "aprendizado": "Leia Salmos 23 e veja o cuidado do Senhor como pastor."
+ },
+ {
+  "id": "PSA-006",
+  "livro": "Salmos",
+  "pergunta": "Por que o salmista não temeria mal algum no vale da sombra da morte?",
+  "opcoes": [
+   "Porque andava com muitos amigos",
+   "Porque levava uma espada",
+   "Porque o Senhor está com ele"
+  ],
+  "correta": "C",
+  "dica": "Dica: leia Sl 23:4",
+  "versiculo": "Salmos 23:4",
+  "texto": "Ainda que eu andasse pelo vale da sombra da morte, não temeria mal algum, porque tu estás comigo; a tua vara e o teu cajado me consolam.",
+  "aprendizado": "Leia Salmos 23 e veja a vara e o cajado que consolam o salmista."
+ },
+ {
+  "id": "PSA-007",
+  "livro": "Salmos",
+  "pergunta": "Segundo o Salmo 24, de quem é a terra e a sua plenitude?",
+  "opcoes": [
+   "Do Senhor",
+   "Dos reis da terra",
+   "Dos que nela trabalham"
+  ],
+  "correta": "A",
+  "dica": "Dica: leia Sl 24:1",
+  "versiculo": "Salmos 24:1",
+  "texto": "Do Senhor é a terra e a sua plenitude, o mundo e aqueles que nele habitam.",
+  "aprendizado": "Leia Salmos 24 e veja quem pode subir ao monte do Senhor."
+ },
+ {
+  "id": "PSA-008",
+  "livro": "Salmos",
+  "pergunta": "Depois de dizer \"O Senhor é a minha luz e a minha salvação\", que pergunta faz o salmista?",
+  "opcoes": [
+   "Onde está o meu Deus?",
+   "Até quando, Senhor?",
+   "A quem temerei?"
+  ],
+  "correta": "C",
+  "dica": "Dica: leia Sl 27:1",
+  "versiculo": "Salmos 27:1",
+  "texto": "O Senhor é a minha luz e a minha salvação; a quem temerei? O Senhor é a força da minha vida; de quem me recearei?",
+  "aprendizado": "Leia Salmos 27 e veja a confiança do salmista no Senhor."
+ },
+ {
+  "id": "PSA-009",
+  "livro": "Salmos",
+  "pergunta": "Segundo o Salmo 30, o choro pode durar uma noite, mas que vem pela manhã?",
+  "opcoes": [
+   "O cansaço",
+   "A tempestade",
+   "A alegria"
+  ],
+  "correta": "C",
+  "dica": "Dica: leia Sl 30:5",
+  "versiculo": "Salmos 30:5",
+  "texto": "Porque a sua ira dura só um momento; no seu favor está a vida: o choro pode durar uma noite, mas a alegria vem pela manhã.",
+  "aprendizado": "Leia Salmos 30 e veja como o Senhor tornou o pranto do salmista em folguedo."
+ },
+ {
+  "id": "PSA-010",
+  "livro": "Salmos",
+  "pergunta": "No Salmo 32, que fez o salmista com o seu pecado, e que fez Deus?",
+  "opcoes": [
+   "Escondeu-o, e Deus se calou",
+   "Confessou-o, e Deus perdoou",
+   "Esqueceu-o, e nada aconteceu"
+  ],
+  "correta": "B",
+  "dica": "Dica: leia Sl 32:5",
+  "versiculo": "Salmos 32:5",
+  "texto": "Confessei-te o meu pecado, e a minha maldade não encobri; dizia eu: Confessarei ao Senhor as minhas transgressões; e tu perdoaste a maldade do meu pecado (Selá).",
+  "aprendizado": "Leia Salmos 32 e veja quem o salmo chama de bem-aventurado."
+ },
+ {
+  "id": "PSA-011",
+  "livro": "Salmos",
+  "pergunta": "Que convite o Salmo 34 faz ao leitor?",
+  "opcoes": [
+   "Provai, e vede que o Senhor é bom",
+   "Guardai o vosso pão para amanhã",
+   "Subi ao monte e oferecei sacrifício"
+  ],
+  "correta": "A",
+  "dica": "Dica: leia Sl 34:8",
+  "versiculo": "Salmos 34:8",
+  "texto": "Provai, e vede que o Senhor é bom; bem-aventurado o homem que nele confia.",
+  "aprendizado": "Leia Salmos 34 e veja como o Senhor livra os que o buscam."
+ },
+ {
+  "id": "PSA-012",
+  "livro": "Salmos",
+  "pergunta": "Segundo o Salmo 37, que acontece quando entregamos o nosso caminho ao Senhor e confiamos nele?",
+  "opcoes": [
+   "Nada mudará",
+   "Ele o fará",
+   "Teremos de agir sozinhos"
+  ],
+  "correta": "B",
+  "dica": "Dica: leia Sl 37:5",
+  "versiculo": "Salmos 37:5",
+  "texto": "Entrega o teu caminho ao Senhor; confia nele, e ele o fará.",
+  "aprendizado": "Leia Salmos 37 e veja o que o texto diz sobre confiar no Senhor e fazer o bem."
+ },
+ {
+  "id": "PSA-013",
+  "livro": "Salmos",
+  "pergunta": "Depois de tirar o salmista de um lago horrível, onde o Senhor pôs os seus pés?",
+  "opcoes": [
+   "Sobre a areia do mar",
+   "Sobre uma rocha",
+   "Num campo de trigo"
+  ],
+  "correta": "B",
+  "dica": "Dica: leia Sl 40:2",
+  "versiculo": "Salmos 40:2",
+  "texto": "Tirou-me de um lago horrível, de um charco de lodo, pôs os meus pés sobre uma rocha, firmou os meus passos,",
+  "aprendizado": "Leia Salmos 40 e veja o novo cântico que o Senhor pôs na boca do salmista."
+ },
+ {
+  "id": "PSA-014",
+  "livro": "Salmos",
+  "pergunta": "Com que animal o salmista compara a sua sede de Deus?",
+  "opcoes": [
+   "A águia que voa para o alto",
+   "O cervo que brama pelas correntes das águas",
+   "O leão que ruge no deserto"
+  ],
+  "correta": "B",
+  "dica": "Dica: leia Sl 42:1",
+  "versiculo": "Salmos 42:1",
+  "texto": "Assim como o cervo brama pelas correntes das águas, assim brama a minha alma por ti, ó Deus!",
+  "aprendizado": "Leia Salmos 42 e veja como o salmista diz à sua alma: Espera em Deus."
+ },
+ {
+  "id": "PSA-015",
+  "livro": "Salmos",
+  "pergunta": "Segundo o Salmo 46, que é Deus para nós?",
+  "opcoes": [
+   "Um juiz que está longe e não ouve",
+   "Refúgio e fortaleza, socorro bem presente na angústia",
+   "Um rei que só cuida dos fortes"
+  ],
+  "correta": "B",
+  "dica": "Dica: leia Sl 46:1",
+  "versiculo": "Salmos 46:1",
+  "texto": "Deus é o nosso refúgio e fortaleza, socorro bem presente na angústia.",
+  "aprendizado": "Leia Salmos 46 e veja por que não temeremos, ainda que a terra se mude."
+ },
+ {
+  "id": "PSA-016",
+  "livro": "Salmos",
+  "pergunta": "No Salmo 51, que pede o salmista que Deus crie nele?",
+  "opcoes": [
+   "Um coração puro",
+   "Uma grande riqueza",
+   "Uma força de guerreiro"
+  ],
+  "correta": "A",
+  "dica": "Dica: leia Sl 51:10",
+  "versiculo": "Salmos 51:10",
+  "texto": "Cria em mim, ó Deus, um coração puro, e renova em mim um espírito reto.",
+  "aprendizado": "Leia Salmos 51 e veja a oração de quem pede misericórdia a Deus."
+ },
+ {
+  "id": "PSA-017",
+  "livro": "Salmos",
+  "pergunta": "Que manda fazer o Salmo 55 com a nossa carga?",
+  "opcoes": [
+   "Lançá-la sobre o Senhor",
+   "Escondê-la dos amigos",
+   "Carregá-la sem falar a ninguém"
+  ],
+  "correta": "A",
+  "dica": "Dica: leia Sl 55:22",
+  "versiculo": "Salmos 55:22",
+  "texto": "Lança a tua carga sobre o Senhor, e ele te susterá: não permitirá nunca que o justo seja abalado.",
+  "aprendizado": "Leia Salmos 55 e veja como o salmista ora de manhã, ao meio-dia e à tarde."
+ },
+ {
+  "id": "PSA-018",
+  "livro": "Salmos",
+  "pergunta": "Segundo o Salmo 84, um dia nos átrios do Senhor vale mais do que quantos?",
+  "opcoes": [
+   "Mil",
+   "Sete",
+   "Quarenta"
+  ],
+  "correta": "A",
+  "dica": "Dica: leia Sl 84:10",
+  "versiculo": "Salmos 84:10",
+  "texto": "Porque vale mais um dia nos teus átrios do que mil. Preferiria estar à porta da casa do meu Deus, a habitar nas tendas dos ímpios.",
+  "aprendizado": "Leia Salmos 84 e veja o amor do salmista pela casa do Senhor."
+ },
+ {
+  "id": "PSA-019",
+  "livro": "Salmos",
+  "pergunta": "Que pede o Salmo 90 que Deus nos ensine?",
+  "opcoes": [
+   "A contar as estrelas",
+   "A contar as nossas riquezas",
+   "A contar os nossos dias"
+  ],
+  "correta": "C",
+  "dica": "Dica: leia Sl 90:12",
+  "versiculo": "Salmos 90:12",
+  "texto": "Ensina-nos a contar os nossos dias, de tal maneira que alcancemos corações sábios.",
+  "aprendizado": "Leia Salmos 90 e veja o que o salmo diz dos nossos dias."
+ },
+ {
+  "id": "PSA-020",
+  "livro": "Salmos",
+  "pergunta": "Onde descansará aquele que habita no esconderijo do Altíssimo?",
+  "opcoes": [
+   "À sombra do Onipotente",
+   "No palácio do rei",
+   "Nas tendas do deserto"
+  ],
+  "correta": "A",
+  "dica": "Dica: leia Sl 91:1",
+  "versiculo": "Salmos 91:1",
+  "texto": "Aquele que habita no esconderijo do Altíssimo, à sombra do Onipotente descansará.",
+  "aprendizado": "Leia Salmos 91 e veja como o Senhor guarda quem nele se abriga."
+ },
+ {
+  "id": "PSA-021",
+  "livro": "Salmos",
+  "pergunta": "Segundo o Salmo 100, nós somos povo do Senhor e que mais?",
+  "opcoes": [
+   "Servos do rei da terra",
+   "Estrangeiros sem pastor",
+   "Ovelhas do seu pasto"
+  ],
+  "correta": "C",
+  "dica": "Dica: leia Sl 100:3",
+  "versiculo": "Salmos 100:3",
+  "texto": "Sabei que o Senhor é Deus: foi ele que nos fez, e não nós outros a nós; somos povo seu e ovelhas do seu pasto.",
+  "aprendizado": "Leia Salmos 100 e veja o convite para servir ao Senhor com alegria."
+ },
+ {
+  "id": "PSA-022",
+  "livro": "Salmos",
+  "pergunta": "Quão longe o Senhor afasta de nós as nossas transgressões?",
+  "opcoes": [
+   "Como o monte está longe do vale",
+   "Como está longe o oriente do ocidente",
+   "Como o mar está longe do deserto"
+  ],
+  "correta": "B",
+  "dica": "Dica: leia Sl 103:12",
+  "versiculo": "Salmos 103:12",
+  "texto": "Assim como está longe o oriente do ocidente, assim afasta de nós as nossas transgressões.",
+  "aprendizado": "Leia Salmos 103 e veja os benefícios do Senhor para não os esquecer."
+ },
+ {
+  "id": "PSA-023",
+  "livro": "Salmos",
+  "pergunta": "Que é a palavra de Deus para o salmista, segundo o Salmo 119:105?",
+  "opcoes": [
+   "Um peso difícil de levar",
+   "Lâmpada para os pés e luz para o caminho",
+   "Uma lei só para os sacerdotes"
+  ],
+  "correta": "B",
+  "dica": "Dica: leia Sl 119:105",
+  "versiculo": "Salmos 119:105",
+  "texto": "A tua palavra é uma lâmpada para os meus pés e uma luz para o meu caminho.",
+  "aprendizado": "Leia Salmos 119 e veja quanto o salmista ama a palavra do Senhor."
+ },
+ {
+  "id": "PSA-024",
+  "livro": "Salmos",
+  "pergunta": "Segundo o Salmo 119, com que o mancebo purificará o seu caminho?",
+  "opcoes": [
+   "Fugindo para o deserto",
+   "Juntando muitos amigos",
+   "Observando-o conforme a palavra de Deus"
+  ],
+  "correta": "C",
+  "dica": "Dica: leia Sl 119:9",
+  "versiculo": "Salmos 119:9",
+  "texto": "Com que purificará o mancebo o seu caminho? observando-o conforme a tua palavra.",
+  "aprendizado": "Leia Salmos 119 e veja como o salmista guarda a palavra no coração."
+ },
+ {
+  "id": "PSA-025",
+  "livro": "Salmos",
+  "pergunta": "Segundo o Salmo 121, de onde vem o socorro do salmista?",
+  "opcoes": [
+   "Dos carros e dos cavalos",
+   "Dos príncipes da terra",
+   "Do Senhor, que fez o céu e a terra"
+  ],
+  "correta": "C",
+  "dica": "Dica: leia Sl 121:1-2",
+  "versiculo": "Salmos 121:1-2",
+  "texto": "1 Levantarei os meus olhos para os montes, de onde vem a minha salvação. 2 O meu socorro vem do Senhor, que fez o céu e a terra.",
+  "aprendizado": "Leia Salmos 121 e veja como o Senhor guarda a tua entrada e a tua saída."
+ },
+ {
+  "id": "PSA-026",
+  "livro": "Salmos",
+  "pergunta": "Que acontece com os que semeiam em lágrimas?",
+  "opcoes": [
+   "Segarão com alegria",
+   "Perderão a colheita",
+   "Semearão para sempre"
+  ],
+  "correta": "A",
+  "dica": "Dica: leia Sl 126:5",
+  "versiculo": "Salmos 126:5",
+  "texto": "Os que semeiam em lágrimas segarão com alegria.",
+  "aprendizado": "Leia Salmos 126 e veja a alegria dos que voltaram do cativeiro."
+ },
+ {
+  "id": "PSA-027",
+  "livro": "Salmos",
+  "pergunta": "Segundo o Salmo 127, que acontece se o Senhor não edificar a casa?",
+  "opcoes": [
+   "Em vão trabalham os que edificam",
+   "A casa fica pronta mais depressa",
+   "Os vizinhos a edificam"
+  ],
+  "correta": "A",
+  "dica": "Dica: leia Sl 127:1",
+  "versiculo": "Salmos 127:1",
+  "texto": "Se o Senhor não edificar a casa, em vão trabalham os que edificam: se o Senhor não guardar a cidade, em vão vigia a sentinela.",
+  "aprendizado": "Leia Salmos 127 e veja o que o texto diz sobre trabalhar sem o Senhor."
+ },
+ {
+  "id": "PSA-028",
+  "livro": "Salmos",
+  "pergunta": "Segundo o Salmo 133, que é bom e suave?",
+  "opcoes": [
+   "Que cada um viva sozinho",
+   "Que os irmãos habitem em união",
+   "Que os ricos governem a cidade"
+  ],
+  "correta": "B",
+  "dica": "Dica: leia Sl 133:1",
+  "versiculo": "Salmos 133:1",
+  "texto": "Oh! quão bom e quão suave é que os irmãos habitem em união.",
+  "aprendizado": "Leia Salmos 133 e veja onde o Senhor ordena a bênção."
+ },
+ {
+  "id": "PSA-029",
+  "livro": "Salmos",
+  "pergunta": "Qual frase se repete em todos os versículos do Salmo 136?",
+  "opcoes": [
+   "Santo, Santo, Santo é o Senhor",
+   "Até quando, Senhor?",
+   "A sua benignidade dura para sempre"
+  ],
+  "correta": "C",
+  "dica": "Dica: leia Sl 136:1",
+  "versiculo": "Salmos 136:1",
+  "texto": "Louvai ao Senhor, porque ele é bom; porque a sua benignidade dura para sempre.",
+  "aprendizado": "Leia Salmos 136 e veja as obras do Senhor, da criação ao pão de cada dia."
+ },
+ {
+  "id": "PSA-030",
+  "livro": "Salmos",
+  "pergunta": "Segundo o último versículo de Salmos, quem deve louvar ao Senhor?",
+  "opcoes": [
+   "Só os sacerdotes",
+   "Só os que sabem cantar",
+   "Tudo quanto tem fôlego"
+  ],
+  "correta": "C",
+  "dica": "Dica: leia Sl 150:6",
+  "versiculo": "Salmos 150:6",
+  "texto": "Tudo quanto tem fôlego louve ao Senhor. Louvai ao Senhor.",
+  "aprendizado": "Leia Salmos 150 e veja os instrumentos com que se louva ao Senhor."
+ }
+]

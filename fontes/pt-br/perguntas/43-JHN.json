@@ -1,0 +1,452 @@
+[
+  {
+    "id": "JHN-001",
+    "livro": "João",
+    "pergunta": "Como começa o Evangelho de João?",
+    "opcoes": [
+      "No princípio era o Verbo, e o Verbo estava com Deus, e o Verbo era Deus",
+      "No princípio criou Deus os céus e a terra",
+      "Livro da geração de Jesus Cristo"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Jo 1:1",
+    "versiculo": "João 1:1",
+    "texto": "No princípio era o Verbo, e o Verbo estava com Deus, e o Verbo era Deus.",
+    "aprendizado": "Leia João 1 e veja o que o texto diz sobre o Verbo e a luz."
+  },
+  {
+    "id": "JHN-002",
+    "livro": "João",
+    "pergunta": "Ao ver Jesus, como João o chamou?",
+    "opcoes": [
+      "O filho do carpinteiro",
+      "O Cordeiro de Deus, que tira o pecado do mundo",
+      "O novo rei de Israel"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Jo 1:29",
+    "versiculo": "João 1:29",
+    "texto": "No dia seguinte João viu a Jesus, que vinha para ele, e disse: Eis aqui o Cordeiro de Deus, que tira o pecado do mundo.",
+    "aprendizado": "Leia João 1 e veja como os primeiros discípulos foram atrás de Jesus."
+  },
+  {
+    "id": "JHN-003",
+    "livro": "João",
+    "pergunta": "Onde Jesus principiou os seus sinais?",
+    "opcoes": [
+      "Em Jerusalém",
+      "Em Belém",
+      "Em Caná da Galileia"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Jo 2:11",
+    "versiculo": "João 2:11",
+    "texto": "Jesus principiou assim os seus sinais em Caná da Galileia, e manifestou a sua glória; e os seus discípulos creram nele.",
+    "aprendizado": "Leia João 2 e veja o que Jesus fez na festa de casamento."
+  },
+  {
+    "id": "JHN-004",
+    "livro": "João",
+    "pergunta": "O que Jesus disse a Nicodemos que é preciso para ver o reino de Deus?",
+    "opcoes": [
+      "Nascer de novo",
+      "Ser fariseu",
+      "Ir ao templo todo dia"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Jo 3:1-3",
+    "versiculo": "João 3:1-3",
+    "texto": "1 E havia entre os fariseus um homem, chamado Nicodemos, príncipe dos judeus. 2 Este foi ter de noite com Jesus, e disse-lhe: Rabi, bem sabemos que és Mestre, vindo de Deus: porque ninguém pode fazer estes sinais que tu fazes, se Deus não for com ele. 3 Jesus respondeu, e disse-lhe: Na verdade, na verdade te digo que aquele que não nascer de novo, não pode ver o reino de Deus.",
+    "aprendizado": "Leia João 3 e veja a conversa de Jesus com Nicodemos à noite."
+  },
+  {
+    "id": "JHN-005",
+    "livro": "João",
+    "pergunta": "Segundo João 3:16, o que Deus deu porque amou o mundo?",
+    "opcoes": [
+      "A lei de Moisés",
+      "O seu Filho unigênito",
+      "A terra de Canaã"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Jo 3:16",
+    "versiculo": "João 3:16",
+    "texto": "Porque Deus amou o mundo de tal maneira, que deu o seu Filho unigênito, para que todo aquele que nele crê não pereça, mas tenha a vida eterna.",
+    "aprendizado": "Leia João 3 e veja que todo aquele que nele crê tem a vida eterna."
+  },
+  {
+    "id": "JHN-006",
+    "livro": "João",
+    "pergunta": "O que Jesus pediu à mulher de Samaria junto ao poço?",
+    "opcoes": [
+      "Que fosse chamar os discípulos",
+      "Que lhe desse pão",
+      "Dá-me de beber"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Jo 4:7",
+    "versiculo": "João 4:7",
+    "texto": "Veio uma mulher de Samaria tirar água: disse-lhe Jesus: Dá-me de beber.",
+    "aprendizado": "Leia João 4 e veja a conversa de Jesus com aquela mulher."
+  },
+  {
+    "id": "JHN-007",
+    "livro": "João",
+    "pergunta": "O que acontece a quem beber da água que Jesus der?",
+    "opcoes": [
+      "Nunca terá sede",
+      "Terá sede de novo amanhã",
+      "Ficará rico"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Jo 4:14",
+    "versiculo": "João 4:14",
+    "texto": "Mas aquele que beber da água que eu lhe der nunca terá sede, porque a água que eu lhe der se fará nele uma fonte de água que salte para a vida eterna.",
+    "aprendizado": "Leia João 4 e veja o que a mulher contou na cidade."
+  },
+  {
+    "id": "JHN-008",
+    "livro": "João",
+    "pergunta": "O que Jesus mandou o homem enfermo fazer junto ao tanque?",
+    "opcoes": [
+      "Esperar o anjo mover a água",
+      "Levantar-se, tomar a sua cama e andar",
+      "Ir mostrar-se ao sacerdote"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Jo 5:8",
+    "versiculo": "João 5:8",
+    "texto": "Jesus disse-lhe: Levanta-te, toma a tua cama, e anda.",
+    "aprendizado": "Leia João 5 e veja há quanto tempo aquele homem estava enfermo."
+  },
+  {
+    "id": "JHN-009",
+    "livro": "João",
+    "pergunta": "Quem tinha os cinco pães de cevada e os dois peixinhos?",
+    "opcoes": [
+      "Filipe",
+      "Pedro",
+      "Um rapaz"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Jo 6:9",
+    "versiculo": "João 6:9",
+    "texto": "Está aqui um rapaz que tem cinco pães de cevada e dois peixinhos: mas que é isto para tantos?",
+    "aprendizado": "Leia João 6 e veja o que Jesus fez com o pouco daquele rapaz."
+  },
+  {
+    "id": "JHN-010",
+    "livro": "João",
+    "pergunta": "O que Jesus disse de si mesmo depois de alimentar a multidão?",
+    "opcoes": [
+      "Eu sou o pão da vida",
+      "Eu sou o rei dos pães",
+      "Eu sou o maná do deserto"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Jo 6:35",
+    "versiculo": "João 6:35",
+    "texto": "E Jesus lhes disse: Eu sou o pão da vida; aquele que vem a mim não terá fome, e quem crê em mim nunca terá sede.",
+    "aprendizado": "Leia João 6 e veja o que acontece a quem vem a Jesus."
+  },
+  {
+    "id": "JHN-011",
+    "livro": "João",
+    "pergunta": "O que os servidores disseram quando voltaram sem prender Jesus?",
+    "opcoes": [
+      "Ele fugiu de nós",
+      "Nunca homem algum falou assim como este homem",
+      "Ele estava escondido"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Jo 7:46",
+    "versiculo": "João 7:46",
+    "texto": "Responderam os servidores: Nunca homem algum falou assim como este homem.",
+    "aprendizado": "Leia João 7 e veja a divisão do povo por causa de Jesus."
+  },
+  {
+    "id": "JHN-012",
+    "livro": "João",
+    "pergunta": "Segundo Jesus, o que tem quem o segue?",
+    "opcoes": [
+      "Muitas riquezas",
+      "Fama entre os homens",
+      "Não andará em trevas, mas terá a luz da vida"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Jo 8:12",
+    "versiculo": "João 8:12",
+    "texto": "Falou-lhes pois Jesus outra vez, dizendo: Eu sou a luz do mundo; quem me segue não andará em trevas, mas terá a luz da vida.",
+    "aprendizado": "Leia João 8 e veja por que Jesus disse: Eu sou a luz do mundo."
+  },
+  {
+    "id": "JHN-013",
+    "livro": "João",
+    "pergunta": "Onde Jesus mandou o cego de nascença se lavar?",
+    "opcoes": [
+      "No tanque de Siloé",
+      "No rio Jordão",
+      "No mar da Galileia"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Jo 9:7",
+    "versiculo": "João 9:7",
+    "texto": "E disse-lhe: Vai, lava-te no tanque de Siloé (que significa o Enviado). Foi pois, e lavou-se, e voltou vendo.",
+    "aprendizado": "Leia João 9 e veja o que aconteceu quando ele voltou vendo."
+  },
+  {
+    "id": "JHN-014",
+    "livro": "João",
+    "pergunta": "Interrogado pelos fariseus, o que o homem curado disse que sabia?",
+    "opcoes": [
+      "Que Jesus era pecador",
+      "Uma coisa sei: havendo eu sido cego, agora vejo",
+      "Que tudo foi um engano"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Jo 9:25",
+    "versiculo": "João 9:25",
+    "texto": "Respondeu ele pois, e disse: Se é pecador, não sei: uma coisa sei, que, havendo eu sido cego, agora vejo.",
+    "aprendizado": "Leia João 9 e veja o homem dizer que antes era cego e agora via."
+  },
+  {
+    "id": "JHN-015",
+    "livro": "João",
+    "pergunta": "O que faz o bom Pastor, segundo Jesus?",
+    "opcoes": [
+      "Vende as ovelhas",
+      "Foge quando vem o lobo",
+      "Dá a sua vida pelas ovelhas"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Jo 10:11",
+    "versiculo": "João 10:11",
+    "texto": "Eu sou o bom Pastor: o bom Pastor dá a sua vida pelas ovelhas.",
+    "aprendizado": "Leia João 10 e veja como as ovelhas conhecem a voz do pastor."
+  },
+  {
+    "id": "JHN-016",
+    "livro": "João",
+    "pergunta": "A Marta, o que Jesus disse de si mesmo?",
+    "opcoes": [
+      "Eu sou a ressurreição e a vida",
+      "Eu sou só um mestre",
+      "Eu sou o profeta Elias"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Jo 11:25",
+    "versiculo": "João 11:25",
+    "texto": "Disse-lhe Jesus: Eu sou a ressurreição e a vida; quem crê em mim, ainda que esteja morto, viverá;",
+    "aprendizado": "Leia João 11 e veja a fé de Marta e o que Jesus fez por Lázaro."
+  },
+  {
+    "id": "JHN-017",
+    "livro": "João",
+    "pergunta": "O que Maria fez com o unguento de nardo puro?",
+    "opcoes": [
+      "Vendeu-o para os pobres",
+      "Ungiu os pés de Jesus e os enxugou com os seus cabelos",
+      "Guardou-o no templo"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Jo 12:3",
+    "versiculo": "João 12:3",
+    "texto": "Então Maria, tomando um arrátel de unguento de nardo puro, de muito preço, ungiu os pés de Jesus, e enxugou-lhe os pés com os seus cabelos; e encheu-se a casa do cheiro do unguento.",
+    "aprendizado": "Leia João 12 e veja como a casa se encheu do cheiro do unguento."
+  },
+  {
+    "id": "JHN-018",
+    "livro": "João",
+    "pergunta": "O que Jesus fez com a bacia e a toalha?",
+    "opcoes": [
+      "Lavou as próprias mãos",
+      "Preparou a ceia",
+      "Começou a lavar os pés aos discípulos"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Jo 13:5",
+    "versiculo": "João 13:5",
+    "texto": "Depois deitou água numa bacia, e começou a lavar os pés aos discípulos, e a enxugar-lhos com a toalha com que estava cingido.",
+    "aprendizado": "Leia João 13 e veja o exemplo que Jesus disse ter dado."
+  },
+  {
+    "id": "JHN-019",
+    "livro": "João",
+    "pergunta": "Qual foi o novo mandamento que Jesus deu?",
+    "opcoes": [
+      "Que vos ameis uns aos outros, como eu vos amei",
+      "Que guardeis o jejum",
+      "Que subais a Jerusalém todo ano"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Jo 13:34",
+    "versiculo": "João 13:34",
+    "texto": "Um novo mandamento vos dou: Que vos ameis uns aos outros, como eu vos amei a vós, que também vós uns a outros vos ameis.",
+    "aprendizado": "Leia João 13 e veja como todos conheceriam os discípulos de Jesus."
+  },
+  {
+    "id": "JHN-020",
+    "livro": "João",
+    "pergunta": "O que Jesus respondeu a Tomé sobre o caminho?",
+    "opcoes": [
+      "Há muitos caminhos até o Pai",
+      "Eu sou o caminho, e a verdade e a vida",
+      "O caminho é a lei de Moisés"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Jo 14:6",
+    "versiculo": "João 14:6",
+    "texto": "Disse-lhe Jesus: Eu sou o caminho, e a verdade e a vida. Ninguém vem ao Pai, senão por mim.",
+    "aprendizado": "Leia João 14 e veja a promessa das muitas moradas na casa do Pai."
+  },
+  {
+    "id": "JHN-021",
+    "livro": "João",
+    "pergunta": "Na comparação da videira, o que são os discípulos?",
+    "opcoes": [
+      "As raízes",
+      "Os frutos caídos",
+      "As varas"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Jo 15:5",
+    "versiculo": "João 15:5",
+    "texto": "Eu sou a videira, vós as varas: quem está em mim, e eu nele, esse dá muito fruto; porque sem mim nada podeis fazer.",
+    "aprendizado": "Leia João 15 e veja por que é preciso permanecer em Jesus."
+  },
+  {
+    "id": "JHN-022",
+    "livro": "João",
+    "pergunta": "Por que Jesus disse: tende bom ânimo, mesmo com aflição no mundo?",
+    "opcoes": [
+      "Porque ele venceu o mundo",
+      "Porque a aflição acabaria logo",
+      "Porque os discípulos eram fortes"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Jo 16:33",
+    "versiculo": "João 16:33",
+    "texto": "Tenho-vos dito estas coisas, para que em mim tenhais paz; no mundo tereis aflição, mas tende bom ânimo, eu venci o mundo.",
+    "aprendizado": "Leia João 16 e veja a paz que Jesus promete aos seus."
+  },
+  {
+    "id": "JHN-023",
+    "livro": "João",
+    "pergunta": "Na oração de Jesus, o que é a verdade?",
+    "opcoes": [
+      "O que cada um acha",
+      "A palavra do Pai",
+      "A lei de Roma"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Jo 17:17",
+    "versiculo": "João 17:17",
+    "texto": "Santifica-os na tua verdade: a tua palavra é a verdade.",
+    "aprendizado": "Leia João 17 e veja tudo o que Jesus pediu ao Pai pelos discípulos."
+  },
+  {
+    "id": "JHN-024",
+    "livro": "João",
+    "pergunta": "Depois de perguntar: Que é a verdade?, o que Pilatos disse aos judeus?",
+    "opcoes": [
+      "Ele é culpado",
+      "Levai-o ao rei Herodes",
+      "Não acho nele crime algum"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Jo 18:38",
+    "versiculo": "João 18:38",
+    "texto": "Disse-lhe Pilatos: Que é a verdade? E, dizendo isto, tornou a sair para os judeus, e disse-lhes: Não acho nele crime algum;",
+    "aprendizado": "Leia João 18 e veja a conversa de Jesus com Pilatos."
+  },
+  {
+    "id": "JHN-025",
+    "livro": "João",
+    "pergunta": "Na cruz, a quem Jesus entregou o cuidado de sua mãe?",
+    "opcoes": [
+      "Ao discípulo a quem ele amava",
+      "A Pedro",
+      "A José de Arimateia"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Jo 19:26-27",
+    "versiculo": "João 19:26-27",
+    "texto": "26 Ora Jesus, vendo ali a sua mãe, e o discípulo a quem ele amava estando presente, disse a sua mãe: Mulher, eis aí o teu filho. 27 Depois disse ao discípulo: Eis aí tua mãe. E desde aquela hora o discípulo a recebeu em sua casa.",
+    "aprendizado": "Leia João 19 e veja que o discípulo a recebeu em sua casa."
+  },
+  {
+    "id": "JHN-026",
+    "livro": "João",
+    "pergunta": "Quando Maria Magdalena reconheceu Jesus ressuscitado?",
+    "opcoes": [
+      "Quando viu as suas vestes",
+      "Quando ele a chamou pelo nome: Maria!",
+      "Quando os anjos apontaram para ele"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Jo 20:16",
+    "versiculo": "João 20:16",
+    "texto": "Disse-lhe Jesus: Maria! Ela, voltando-se, disse-lhe: Raboni (que quer dizer, Mestre).",
+    "aprendizado": "Leia João 20 e veja o recado que Jesus mandou aos discípulos."
+  },
+  {
+    "id": "JHN-027",
+    "livro": "João",
+    "pergunta": "O que Tomé disse quando Jesus lhe mostrou as mãos e o lado?",
+    "opcoes": [
+      "Ainda não creio",
+      "Mestre, és tu um espírito?",
+      "Senhor meu, e Deus meu!"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Jo 20:27-28",
+    "versiculo": "João 20:27-28",
+    "texto": "27 Depois disse a Tomé: Chega aqui o teu dedo, e vê as minhas mãos; e chega a tua mão, e mete-a no meu lado; e não sejas incrédulo, mas crente. 28 Tomé respondeu, e disse-lhe: Senhor meu, e Deus meu!",
+    "aprendizado": "Leia João 20 e veja o que Jesus disse sobre os que não viram e creram."
+  },
+  {
+    "id": "JHN-028",
+    "livro": "João",
+    "pergunta": "Para que foram escritas as coisas deste livro, segundo João?",
+    "opcoes": [
+      "Para que creiais que Jesus é o Cristo, o Filho de Deus, e tenhais vida",
+      "Para contar a história dos reis",
+      "Para ensinar leis do templo"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Jo 20:31",
+    "versiculo": "João 20:31",
+    "texto": "Porém estes foram escritos para que creiais que Jesus é o Cristo, o Filho de Deus, e para que, crendo, tenhais vida em seu nome.",
+    "aprendizado": "Leia João 20 e veja como o próprio livro explica o seu propósito."
+  },
+  {
+    "id": "JHN-029",
+    "livro": "João",
+    "pergunta": "O que aconteceu quando os discípulos lançaram a rede à banda direita do barco?",
+    "opcoes": [
+      "A rede veio vazia",
+      "Já não a podiam tirar, pela multidão dos peixes",
+      "O barco virou"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Jo 21:6",
+    "versiculo": "João 21:6",
+    "texto": "E ele lhes disse: Lançai a rede para a banda direita do barco, e achareis. Lançaram-na pois, e já não a podiam tirar, pela multidão dos peixes.",
+    "aprendizado": "Leia João 21 e veja quem reconheceu primeiro que era o Senhor."
+  },
+  {
+    "id": "JHN-030",
+    "livro": "João",
+    "pergunta": "Depois de perguntar três vezes: Amas-me?, o que Jesus mandou Pedro fazer?",
+    "opcoes": [
+      "Voltar a pescar",
+      "Ficar calado",
+      "Apascentar as suas ovelhas"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Jo 21:17",
+    "versiculo": "João 21:17",
+    "texto": "Disse-lhe terceira vez: Simão, filho de Jonas, amas-me? Simão entristeceu-se por lhe ter dito terceira vez: Amas-me? e disse-lhe: Senhor, tu sabes todas as coisas; tu sabes que eu te amo. Jesus disse-lhe: Apascenta as minhas ovelhas.",
+    "aprendizado": "Leia João 21 e veja Jesus dizer a Pedro: Apascenta as minhas ovelhas."
+  }
+]

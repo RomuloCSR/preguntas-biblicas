@@ -1,0 +1,452 @@
+[
+ {
+  "id": "PRO-001",
+  "livro": "Provérbios",
+  "pergunta": "Segundo o primeiro versículo do livro, de quem são os Provérbios?",
+  "opcoes": [
+   "De Davi, filho de Jessé",
+   "De Salomão, filho de Davi, rei de Israel",
+   "De Ezequias, rei de Judá"
+  ],
+  "correta": "B",
+  "dica": "Dica: leia Pv 1:1",
+  "versiculo": "Provérbios 1:1",
+  "texto": "Provérbios de Salomão, filho de Davi, rei de Israel;",
+  "aprendizado": "Leia Provérbios 1 e veja para que foram escritos estes provérbios."
+ },
+ {
+  "id": "PRO-002",
+  "livro": "Provérbios",
+  "pergunta": "Segundo Provérbios 1:7, qual é o princípio da ciência?",
+  "opcoes": [
+   "A riqueza dos pais",
+   "O temor do Senhor",
+   "A força da mocidade"
+  ],
+  "correta": "B",
+  "dica": "Dica: leia Pv 1:7",
+  "versiculo": "Provérbios 1:7",
+  "texto": "O temor do Senhor é o princípio da ciência: os loucos desprezam a sabedoria e a instrução.",
+  "aprendizado": "Leia Provérbios 1 e veja o que acontece com quem despreza a sabedoria."
+ },
+ {
+  "id": "PRO-003",
+  "livro": "Provérbios",
+  "pergunta": "Que o filho deve fazer com a instrução do pai e a doutrina da mãe?",
+  "opcoes": [
+   "Esquecê-las quando crescer",
+   "Ouvir a instrução e não deixar a doutrina",
+   "Guardá-las só para os dias maus"
+  ],
+  "correta": "B",
+  "dica": "Dica: leia Pv 1:8",
+  "versiculo": "Provérbios 1:8",
+  "texto": "Filho meu, ouve a instrução de teu pai, e não deixes a doutrina de tua mãe.",
+  "aprendizado": "Leia Provérbios 1 e veja os conselhos do pai ao filho."
+ },
+ {
+  "id": "PRO-004",
+  "livro": "Provérbios",
+  "pergunta": "Segundo Provérbios 2, quem dá a sabedoria?",
+  "opcoes": [
+   "Os anciãos da cidade",
+   "Os livros dos reis",
+   "O Senhor"
+  ],
+  "correta": "C",
+  "dica": "Dica: leia Pv 2:6",
+  "versiculo": "Provérbios 2:6",
+  "texto": "Porque o Senhor é o que dá a sabedoria: da sua boca é que sai o conhecimento e o entendimento.",
+  "aprendizado": "Leia Provérbios 2 e veja como buscar a sabedoria como a tesouros escondidos."
+ },
+ {
+  "id": "PRO-005",
+  "livro": "Provérbios",
+  "pergunta": "Segundo Provérbios 3:5, em que não devemos nos estribar?",
+  "opcoes": [
+   "No nosso próprio entendimento",
+   "Na palavra do Senhor",
+   "Na promessa de Deus"
+  ],
+  "correta": "A",
+  "dica": "Dica: leia Pv 3:5-6",
+  "versiculo": "Provérbios 3:5-6",
+  "texto": "5 Confia no Senhor com todo o teu coração, e não te estribes no teu próprio entendimento. 6 Reconhece-o em todos os teus caminhos, e ele endireitará as tuas veredas.",
+  "aprendizado": "Leia Provérbios 3 e veja a promessa para quem reconhece o Senhor em todos os caminhos."
+ },
+ {
+  "id": "PRO-006",
+  "livro": "Provérbios",
+  "pergunta": "Segundo Provérbios 3:9, com que devemos honrar ao Senhor?",
+  "opcoes": [
+   "Com a fazenda e as primícias de toda a renda",
+   "Só com palavras bonitas",
+   "Com o que sobrar no fim do ano"
+  ],
+  "correta": "A",
+  "dica": "Dica: leia Pv 3:9",
+  "versiculo": "Provérbios 3:9",
+  "texto": "Honra ao Senhor com a tua fazenda, e com as primícias de toda a tua renda.",
+  "aprendizado": "Leia Provérbios 3 e veja o que acompanha quem honra ao Senhor."
+ },
+ {
+  "id": "PRO-007",
+  "livro": "Provérbios",
+  "pergunta": "Por que o filho não deve rejeitar a correção do Senhor?",
+  "opcoes": [
+   "Porque o Senhor repreende aquele a quem ama",
+   "Porque a correção dura pouco",
+   "Porque os outros estão vendo"
+  ],
+  "correta": "A",
+  "dica": "Dica: leia Pv 3:11-12",
+  "versiculo": "Provérbios 3:11-12",
+  "texto": "11 Filho meu, não rejeites a correção do Senhor, nem te enojes da sua repreensão. 12 Porque o Senhor repreende aquele a quem ama, assim como o pai ao filho a quem quer bem.",
+  "aprendizado": "Leia Provérbios 3 e veja como o Senhor corrige como um pai."
+ },
+ {
+  "id": "PRO-008",
+  "livro": "Provérbios",
+  "pergunta": "Segundo Provérbios 4:23, que devemos guardar sobre tudo?",
+  "opcoes": [
+   "O ouro",
+   "O coração",
+   "A casa"
+  ],
+  "correta": "B",
+  "dica": "Dica: leia Pv 4:23",
+  "versiculo": "Provérbios 4:23",
+  "texto": "Sobre tudo o que se deve guardar, guarda o teu coração, porque dele procedem as saídas da vida.",
+  "aprendizado": "Leia Provérbios 4 e veja por que o coração deve ser guardado."
+ },
+ {
+  "id": "PRO-009",
+  "livro": "Provérbios",
+  "pergunta": "Que pequeno animal o preguiçoso deve observar para ser sábio?",
+  "opcoes": [
+   "O leão",
+   "A formiga",
+   "A pomba"
+  ],
+  "correta": "B",
+  "dica": "Dica: leia Pv 6:6",
+  "versiculo": "Provérbios 6:6",
+  "texto": "Vai-te à formiga, ó preguiçoso: olha para os seus caminhos, e sê sábio.",
+  "aprendizado": "Leia Provérbios 6 e veja o que a formiga ensina ao preguiçoso."
+ },
+ {
+  "id": "PRO-010",
+  "livro": "Provérbios",
+  "pergunta": "Segundo Provérbios 10:12, que cobre todas as transgressões?",
+  "opcoes": [
+   "O ódio",
+   "O silêncio",
+   "O amor"
+  ],
+  "correta": "C",
+  "dica": "Dica: leia Pv 10:12",
+  "versiculo": "Provérbios 10:12",
+  "texto": "O ódio excita contendas, mas o amor cobre todas as transgressões.",
+  "aprendizado": "Leia Provérbios 10 e veja a diferença entre o justo e o ímpio."
+ },
+ {
+  "id": "PRO-011",
+  "livro": "Provérbios",
+  "pergunta": "Que são os lábios mentirosos para o Senhor?",
+  "opcoes": [
+   "Indiferentes",
+   "Agradáveis",
+   "Abomináveis"
+  ],
+  "correta": "C",
+  "dica": "Dica: leia Pv 12:22",
+  "versiculo": "Provérbios 12:22",
+  "texto": "Os lábios mentirosos são abomináveis ao Senhor, mas os que obram fielmente são o seu deleite.",
+  "aprendizado": "Leia Provérbios 12 e veja quem é o deleite do Senhor."
+ },
+ {
+  "id": "PRO-012",
+  "livro": "Provérbios",
+  "pergunta": "Segundo Provérbios 13:20, que acontece com quem anda com os sábios?",
+  "opcoes": [
+   "Ficará rico",
+   "Ficará sábio",
+   "Ficará sozinho"
+  ],
+  "correta": "B",
+  "dica": "Dica: leia Pv 13:20",
+  "versiculo": "Provérbios 13:20",
+  "texto": "O que anda com os sábios, ficará sábio, mas o companheiro dos tolos sofrerá severamente.",
+  "aprendizado": "Leia Provérbios 13 e veja o que sofre o companheiro dos tolos."
+ },
+ {
+  "id": "PRO-013",
+  "livro": "Provérbios",
+  "pergunta": "Que diz Provérbios 14:12 sobre o caminho que ao homem parece direito?",
+  "opcoes": [
+   "Sempre leva à vida",
+   "O fim dele são os caminhos da morte",
+   "Leva à casa do rei"
+  ],
+  "correta": "B",
+  "dica": "Dica: leia Pv 14:12",
+  "versiculo": "Provérbios 14:12",
+  "texto": "Há caminho que ao homem parece direito, mas o fim dele são os caminhos da morte.",
+  "aprendizado": "Leia Provérbios 14 e veja por que não basta o caminho parecer direito."
+ },
+ {
+  "id": "PRO-014",
+  "livro": "Provérbios",
+  "pergunta": "Segundo Provérbios 15:1, que desvia o furor?",
+  "opcoes": [
+   "A palavra de dor",
+   "O grito mais alto",
+   "A resposta branda"
+  ],
+  "correta": "C",
+  "dica": "Dica: leia Pv 15:1",
+  "versiculo": "Provérbios 15:1",
+  "texto": "A resposta branda desvia o furor, mas a palavra de dor suscita a ira.",
+  "aprendizado": "Leia Provérbios 15 e veja o poder da língua para o bem e para o mal."
+ },
+ {
+  "id": "PRO-015",
+  "livro": "Provérbios",
+  "pergunta": "Segundo Provérbios 16:18, que precede a ruína?",
+  "opcoes": [
+   "A soberba",
+   "A pobreza",
+   "A doença"
+  ],
+  "correta": "A",
+  "dica": "Dica: leia Pv 16:18",
+  "versiculo": "Provérbios 16:18",
+  "texto": "A soberba precede a ruína, e a altivez do espírito precede a queda.",
+  "aprendizado": "Leia Provérbios 16 e veja o que vem antes da queda."
+ },
+ {
+  "id": "PRO-016",
+  "livro": "Provérbios",
+  "pergunta": "Quem é melhor do que o que toma uma cidade?",
+  "opcoes": [
+   "O que governa o seu espírito",
+   "O que tem mais soldados",
+   "O que tem muito ouro"
+  ],
+  "correta": "A",
+  "dica": "Dica: leia Pv 16:32",
+  "versiculo": "Provérbios 16:32",
+  "texto": "Melhor é o longânimo do que o valente, e o que governa o seu espírito do que o que toma uma cidade.",
+  "aprendizado": "Leia Provérbios 16 e veja o valor de quem é longânimo."
+ },
+ {
+  "id": "PRO-017",
+  "livro": "Provérbios",
+  "pergunta": "Segundo Provérbios 17:17, em que tempo ama o amigo?",
+  "opcoes": [
+   "Em todo o tempo",
+   "Só nos dias de festa",
+   "Só quando recebe algo"
+  ],
+  "correta": "A",
+  "dica": "Dica: leia Pv 17:17",
+  "versiculo": "Provérbios 17:17",
+  "texto": "Em todo o tempo ama o amigo; e para a angústia nasce o irmão.",
+  "aprendizado": "Leia Provérbios 17 e veja para que nasce o irmão."
+ },
+ {
+  "id": "PRO-018",
+  "livro": "Provérbios",
+  "pergunta": "Segundo Provérbios 18:10, que é torre forte?",
+  "opcoes": [
+   "O nome do Senhor",
+   "O muro da cidade",
+   "O palácio do rei"
+  ],
+  "correta": "A",
+  "dica": "Dica: leia Pv 18:10",
+  "versiculo": "Provérbios 18:10",
+  "texto": "Torre forte é o nome do Senhor; a ele correrá o justo, e estará em alto retiro.",
+  "aprendizado": "Leia Provérbios 18 e veja para onde corre o justo."
+ },
+ {
+  "id": "PRO-019",
+  "livro": "Provérbios",
+  "pergunta": "A quem empresta o que se compadece do pobre?",
+  "opcoes": [
+   "Ao rei",
+   "Aos vizinhos",
+   "Ao Senhor"
+  ],
+  "correta": "C",
+  "dica": "Dica: leia Pv 19:17",
+  "versiculo": "Provérbios 19:17",
+  "texto": "Ao Senhor empresta o que se compadece do pobre, e ele lhe pagará o seu benefício.",
+  "aprendizado": "Leia Provérbios 19 e veja quem pagará o benefício feito ao pobre."
+ },
+ {
+  "id": "PRO-020",
+  "livro": "Provérbios",
+  "pergunta": "Segundo Provérbios 22:1, que é mais digno de ser escolhido do que as muitas riquezas?",
+  "opcoes": [
+   "A casa grande",
+   "O bom nome",
+   "Muitas terras"
+  ],
+  "correta": "B",
+  "dica": "Dica: leia Pv 22:1",
+  "versiculo": "Provérbios 22:1",
+  "texto": "Mais digno de ser escolhido é o bom nome do que as muitas riquezas; e a graça é melhor do que a riqueza e o ouro.",
+  "aprendizado": "Leia Provérbios 22 e veja o valor do bom nome e da graça."
+ },
+ {
+  "id": "PRO-021",
+  "livro": "Provérbios",
+  "pergunta": "Que diz Provérbios 22:6 de quem é instruído conforme o seu caminho quando menino?",
+  "opcoes": [
+   "Até quando envelhecer não se desviará dele",
+   "Ficará rico bem cedo",
+   "Nunca terá trabalho"
+  ],
+  "correta": "A",
+  "dica": "Dica: leia Pv 22:6",
+  "versiculo": "Provérbios 22:6",
+  "texto": "Instrui ao menino conforme o seu caminho; e até quando envelhecer não se desviará dele.",
+  "aprendizado": "Leia Provérbios 22 e veja o conselho sobre instruir desde cedo."
+ },
+ {
+  "id": "PRO-022",
+  "livro": "Provérbios",
+  "pergunta": "Segundo Provérbios 24:16, quantas vezes o justo cai e se levanta?",
+  "opcoes": [
+   "Três vezes",
+   "Uma vez",
+   "Sete vezes"
+  ],
+  "correta": "C",
+  "dica": "Dica: leia Pv 24:16",
+  "versiculo": "Provérbios 24:16",
+  "texto": "Porque sete vezes cairá o justo, e se levantará; mas os ímpios tropeçarão no mal.",
+  "aprendizado": "Leia Provérbios 24 e veja a diferença entre o justo e o ímpio que tropeça."
+ },
+ {
+  "id": "PRO-023",
+  "livro": "Provérbios",
+  "pergunta": "Que manda fazer Provérbios 25:21 quando o que te aborrece tiver fome?",
+  "opcoes": [
+   "Deixá-lo com fome",
+   "Contar a todos a sua falta",
+   "Dar-lhe pão para comer"
+  ],
+  "correta": "C",
+  "dica": "Dica: leia Pv 25:21",
+  "versiculo": "Provérbios 25:21",
+  "texto": "Se o que te aborrece tiver fome, dá-lhe pão para comer; e se tiver sede, dá-lhe água para beber;",
+  "aprendizado": "Leia Provérbios 25 e veja o que o texto diz sobre tratar quem te aborrece."
+ },
+ {
+  "id": "PRO-024",
+  "livro": "Provérbios",
+  "pergunta": "Segundo Provérbios 26:20, que acontece com a contenda quando não há murmurador?",
+  "opcoes": [
+   "Ficará maior",
+   "Cessará",
+   "Passará para outra casa"
+  ],
+  "correta": "B",
+  "dica": "Dica: leia Pv 26:20",
+  "versiculo": "Provérbios 26:20",
+  "texto": "Sem lenha, o fogo se apagará; e, não havendo murmurador, cessará a contenda.",
+  "aprendizado": "Leia Provérbios 26 e veja como o fogo se apaga sem lenha."
+ },
+ {
+  "id": "PRO-025",
+  "livro": "Provérbios",
+  "pergunta": "Por que não devemos presumir do dia de amanhã?",
+  "opcoes": [
+   "Porque amanhã será sempre pior",
+   "Porque não sabemos o que o dia trará",
+   "Porque o dia de amanhã nunca chega"
+  ],
+  "correta": "B",
+  "dica": "Dica: leia Pv 27:1",
+  "versiculo": "Provérbios 27:1",
+  "texto": "Não presumas do dia de amanhã, porque não sabes o que parirá o dia.",
+  "aprendizado": "Leia Provérbios 27 e veja o conselho de não presumir do amanhã."
+ },
+ {
+  "id": "PRO-026",
+  "livro": "Provérbios",
+  "pergunta": "Como o ferro com o ferro se aguça, assim o homem aguça o quê?",
+  "opcoes": [
+   "O rosto do seu amigo",
+   "A sua espada",
+   "A sua enxada"
+  ],
+  "correta": "A",
+  "dica": "Dica: leia Pv 27:17",
+  "versiculo": "Provérbios 27:17",
+  "texto": "Como o ferro com o ferro se aguça, assim o homem aguça o rosto do seu amigo.",
+  "aprendizado": "Leia Provérbios 27 e veja outros conselhos sobre o amigo."
+ },
+ {
+  "id": "PRO-027",
+  "livro": "Provérbios",
+  "pergunta": "Que alcança o que confessa e deixa as suas transgressões?",
+  "opcoes": [
+   "Riquezas",
+   "Fama",
+   "Misericórdia"
+  ],
+  "correta": "C",
+  "dica": "Dica: leia Pv 28:13",
+  "versiculo": "Provérbios 28:13",
+  "texto": "O que encobre as suas transgressões nunca prosperará, mas o que as confessa e deixa alcançará misericórdia.",
+  "aprendizado": "Leia Provérbios 28 e veja o que acontece com quem encobre as transgressões."
+ },
+ {
+  "id": "PRO-028",
+  "livro": "Provérbios",
+  "pergunta": "Segundo Provérbios 30:5, como é toda a palavra de Deus?",
+  "opcoes": [
+   "Pura",
+   "Difícil",
+   "Antiga demais"
+  ],
+  "correta": "A",
+  "dica": "Dica: leia Pv 30:5",
+  "versiculo": "Provérbios 30:5",
+  "texto": "Toda a palavra de Deus é pura; escudo é para os que confiam nele.",
+  "aprendizado": "Leia Provérbios 30 e veja as palavras de Agur, filho de Jaque."
+ },
+ {
+  "id": "PRO-029",
+  "livro": "Provérbios",
+  "pergunta": "Quem ensinou ao rei Lemuel as palavras de Provérbios 31?",
+  "opcoes": [
+   "O seu pai",
+   "Um profeta",
+   "A sua mãe"
+  ],
+  "correta": "C",
+  "dica": "Dica: leia Pv 31:1",
+  "versiculo": "Provérbios 31:1",
+  "texto": "Palavras do rei Lemuel: a profecia com que lhe ensinou a sua mãe.",
+  "aprendizado": "Leia Provérbios 31 e veja os conselhos que o rei Lemuel recebeu."
+ },
+ {
+  "id": "PRO-030",
+  "livro": "Provérbios",
+  "pergunta": "Segundo Provérbios 31:30, que mulher será louvada?",
+  "opcoes": [
+   "A mais formosa",
+   "A mais rica",
+   "A que teme ao Senhor"
+  ],
+  "correta": "C",
+  "dica": "Dica: leia Pv 31:30",
+  "versiculo": "Provérbios 31:30",
+  "texto": "Sin. Enganosa é a graça e vaidade a formosura, mas a mulher que teme ao Senhor essa será louvada.",
+  "aprendizado": "Leia Provérbios 31 e veja o retrato da mulher virtuosa."
+ }
+]

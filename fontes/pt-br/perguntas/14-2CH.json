@@ -1,0 +1,452 @@
+[
+  {
+    "id": "2CH-001",
+    "livro": "2 Crônicas",
+    "pergunta": "O que Salomão pediu quando Deus disse: Pede o que quiseres?",
+    "opcoes": [
+      "Riquezas e honra",
+      "Sabedoria e conhecimento",
+      "Muitos dias de vida"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 2Cr 1:10",
+    "versiculo": "2 Crônicas 1:10",
+    "texto": "Dá-me pois agora sabedoria e conhecimento, para que possa sair e entrar perante este povo: porque quem poderia julgar a este teu tão grande povo?",
+    "aprendizado": "Leia 2 Crônicas 1 e veja o que Deus deu a Salomão além do que ele pediu."
+  },
+  {
+    "id": "2CH-002",
+    "livro": "2 Crônicas",
+    "pergunta": "Onde Salomão começou a edificar a casa do Senhor?",
+    "opcoes": [
+      "No monte Carmelo",
+      "No monte das Oliveiras",
+      "No monte de Moria"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 2Cr 3:1",
+    "versiculo": "2 Crônicas 3:1",
+    "texto": "E começou Salomão a edificar a casa do Senhor em Jerusalém, no monte de Moria, onde o Senhor se tinha mostrado a Davi seu pai, no lugar que Davi tinha preparado na eira de Ornã, jebuseu.",
+    "aprendizado": "Leia 2 Crônicas 3 e veja que a casa foi feita no lugar que Davi tinha preparado."
+  },
+  {
+    "id": "2CH-003",
+    "livro": "2 Crônicas",
+    "pergunta": "O que havia dentro da arca quando ela foi posta na casa?",
+    "opcoes": [
+      "O cetro de ouro do rei",
+      "Somente as duas tábuas que Moisés pôs junto a Horebe",
+      "Os vasos de ouro do templo"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 2Cr 5:10",
+    "versiculo": "2 Crônicas 5:10",
+    "texto": "Na arca não havia, senão somente as duas tábuas, que Moisés tinha posto junto a Horebe, quando o Senhor fez concerto com os filhos de Israel, saindo eles do Egito.",
+    "aprendizado": "Leia 2 Crônicas 5 e veja como a arca foi levada ao seu lugar."
+  },
+  {
+    "id": "2CH-004",
+    "livro": "2 Crônicas",
+    "pergunta": "Por que os sacerdotes não podiam ter-se em pé para ministrar?",
+    "opcoes": [
+      "Porque estavam cansados da viagem",
+      "Porque o rei os mandou sair",
+      "Por causa da nuvem da glória do Senhor"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 2Cr 5:13-14",
+    "versiculo": "2 Crônicas 5:13-14",
+    "texto": "13 Eles uniformemente tocavam as trombetas, e cantavam para fazerem ouvir uma só voz, bendizendo e louvando ao Senhor: e levantando eles a voz com trombetas, e címbalos, e outros instrumentos músicos, e bendizendo ao Senhor, porque era bom, porque a sua benignidade durava para sempre, a casa se encheu de uma nuvem, a saber: a casa do Senhor. 14 E não podiam os sacerdotes ter-se em pé, para ministrar, por causa da nuvem: porque a glória do Senhor encheu a casa de Deus.",
+    "aprendizado": "Leia 2 Crônicas 5 e veja o louvor a uma só voz antes de a glória encher a casa."
+  },
+  {
+    "id": "2CH-005",
+    "livro": "2 Crônicas",
+    "pergunta": "Por quem mais Salomão pediu que Deus ouvisse, quando orasse naquela casa?",
+    "opcoes": [
+      "Pelo estrangeiro que viesse de terras remotas",
+      "Só pelos sacerdotes",
+      "Só pela família do rei"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 2Cr 6:32-33",
+    "versiculo": "2 Crônicas 6:32-33",
+    "texto": "32 Assim também ao estrangeiro, que não for do teu povo Israel, mas vier de terras remotas por amor do teu grande nome, e da tua poderosa mão, e do teu braço estendido: vindo eles e orando nesta casa, 33 Então ouve tu desde os céus, do assento da tua habitação, e faze conforme a tudo o que o estrangeiro te suplicar; a fim de que todos os povos da terra conheçam o teu nome, e te temam, como o teu povo Israel; e a fim de saberem que pelo teu nome é chamada esta casa que edifiquei.",
+    "aprendizado": "Leia 2 Crônicas 6 e veja a oração de Salomão para que todos os povos conhecessem o nome do Senhor."
+  },
+  {
+    "id": "2CH-006",
+    "livro": "2 Crônicas",
+    "pergunta": "O que aconteceu quando Salomão acabou de orar?",
+    "opcoes": [
+      "Desceu fogo do céu e a glória do Senhor encheu a casa",
+      "Houve um grande terremoto",
+      "O povo voltou para casa calado"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 2Cr 7:1",
+    "versiculo": "2 Crônicas 7:1",
+    "texto": "E acabando Salomão de orar, desceu o fogo do céu, e consumiu o holocausto e os sacrifícios: e a glória do Senhor encheu a casa.",
+    "aprendizado": "Leia 2 Crônicas 7 e veja como o povo adorou e louvou ao Senhor."
+  },
+  {
+    "id": "2CH-007",
+    "livro": "2 Crônicas",
+    "pergunta": "Segundo 2 Crônicas 7:14, o que o povo devia fazer para Deus ouvir e sarar a terra?",
+    "opcoes": [
+      "Humilhar-se, orar, buscar a face de Deus e converter-se",
+      "Edificar mais altares pelas cidades",
+      "Dar ouro ao templo todo mês"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 2Cr 7:14",
+    "versiculo": "2 Crônicas 7:14",
+    "texto": "E se o meu povo, que se chama pelo meu nome, se humilhar, e orar, e buscar a minha face e se converter dos seus maus caminhos, então eu ouvirei dos céus, e perdoarei os seus pecados, e sararei a sua terra.",
+    "aprendizado": "Leia 2 Crônicas 7 e veja a resposta de Deus à oração de Salomão."
+  },
+  {
+    "id": "2CH-008",
+    "livro": "2 Crônicas",
+    "pergunta": "O que a rainha de Sabá disse depois de ver a sabedoria de Salomão?",
+    "opcoes": [
+      "Que a fama era maior do que a verdade",
+      "Que o seu reino era mais rico",
+      "Que não lhe tinham dito a metade"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 2Cr 9:6",
+    "versiculo": "2 Crônicas 9:6",
+    "texto": "Porém não cria as suas palavras, até que vim, e meus olhos o viram, e eis que me não disseram a metade da grandeza da tua sabedoria: sobrepujaste à fama que ouvi.",
+    "aprendizado": "Leia 2 Crônicas 9 e veja como a rainha de Sabá bendisse ao Senhor."
+  },
+  {
+    "id": "2CH-009",
+    "livro": "2 Crônicas",
+    "pergunta": "De quem Roboão seguiu o conselho?",
+    "opcoes": [
+      "Dos anciãos que serviram seu pai",
+      "Dos mancebos que haviam crescido com ele",
+      "Do profeta Semaías"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 2Cr 10:8",
+    "versiculo": "2 Crônicas 10:8",
+    "texto": "Porém ele deixou o conselho, que os anciãos lhe deram: e teve conselho com os mancebos, que haviam crescido com ele, e estavam perante ele.",
+    "aprendizado": "Leia 2 Crônicas 10 e veja o que aconteceu ao reino depois da resposta áspera de Roboão."
+  },
+  {
+    "id": "2CH-010",
+    "livro": "2 Crônicas",
+    "pergunta": "Por que Roboão e Judá não foram pelejar contra Jeroboão?",
+    "opcoes": [
+      "Porque o exército era pequeno",
+      "Porque Jeroboão pediu paz",
+      "Porque ouviram as palavras do Senhor"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 2Cr 11:4",
+    "versiculo": "2 Crônicas 11:4",
+    "texto": "Assim diz o Senhor: Não subireis, nem pelejareis contra os vossos irmãos, tornai cada um à sua casa; porque de mim proveu isto. E ouviram as palavras do Senhor, e tornaram de irem contra Jeroboão.",
+    "aprendizado": "Leia 2 Crônicas 11 e veja que eles obedeceram e cada um voltou à sua casa."
+  },
+  {
+    "id": "2CH-011",
+    "livro": "2 Crônicas",
+    "pergunta": "O que o Senhor disse quando o rei e os príncipes se humilharam?",
+    "opcoes": [
+      "Humilharam-se, não os destruirei",
+      "Já é tarde, não os ouvirei",
+      "Paguem tributo e os livrarei"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 2Cr 12:6-7",
+    "versiculo": "2 Crônicas 12:6-7",
+    "texto": "6 Então se humilharam os príncipes de Israel, e o rei, e disseram: O Senhor é justo. 7 Vendo pois o Senhor que se humilhavam, veio a palavra do Senhor a Semaías, dizendo: Humilharam-se, não os destruirei; antes em breve lhes darei lugar de escaparem, para que o meu furor se não derrame sobre Jerusalém, por mão de Sisaque.",
+    "aprendizado": "Leia 2 Crônicas 12 e veja que eles disseram: O Senhor é justo."
+  },
+  {
+    "id": "2CH-012",
+    "livro": "2 Crônicas",
+    "pergunta": "Na sua oração, o que Asa disse que é nada para o Senhor?",
+    "opcoes": [
+      "Ajudar, quer o poderoso quer o de nenhuma força",
+      "Contar as estrelas do céu",
+      "Derrubar os muros de uma cidade"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 2Cr 14:11",
+    "versiculo": "2 Crônicas 14:11",
+    "texto": "E Asa clamou ao Senhor seu Deus, e disse: Senhor, nada para ti é ajudar, quer o poderoso quer o de nenhuma força; ajuda-nos, pois, Senhor nosso Deus, porque em ti confiamos, e no teu nome viemos contra esta multidão: Senhor, tu és nosso Deus, não prevaleça contra ti o homem.",
+    "aprendizado": "Leia 2 Crônicas 14 e veja que Asa clamou ao Senhor porque nele confiava."
+  },
+  {
+    "id": "2CH-013",
+    "livro": "2 Crônicas",
+    "pergunta": "O que Azarias disse a Asa sobre estar com o Senhor?",
+    "opcoes": [
+      "O Senhor está com quem tem mais força",
+      "O Senhor só está no templo",
+      "O Senhor está convosco, enquanto vós estais com ele"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 2Cr 15:2",
+    "versiculo": "2 Crônicas 15:2",
+    "texto": "E saiu ao encontro de Asa, e disse-lhe: Ouvi-me, Asa, e todo o Judá e Benjamin: O Senhor está convosco, enquanto vós estais com ele, e, se o buscardes, o achareis; porém, se o deixardes, vos deixará.",
+    "aprendizado": "Leia 2 Crônicas 15 e veja que o povo buscou ao Senhor de todo o coração e achou repouso."
+  },
+  {
+    "id": "2CH-014",
+    "livro": "2 Crônicas",
+    "pergunta": "Para que os olhos do Senhor passam por toda a terra?",
+    "opcoes": [
+      "Para mostrar-se forte com os de coração perfeito para com ele",
+      "Para contar os reis da terra",
+      "Para achar ouro escondido"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 2Cr 16:9",
+    "versiculo": "2 Crônicas 16:9",
+    "texto": "Porque, quanto ao Senhor, seus olhos passam por toda a terra, para mostrar-se forte para com aqueles cujo coração é perfeito para com ele; nisto pois fizeste loucamente porque desde agora haverá guerras contra ti.",
+    "aprendizado": "Leia 2 Crônicas 16 e veja o aviso do vidente Hanani ao rei Asa."
+  },
+  {
+    "id": "2CH-015",
+    "livro": "2 Crônicas",
+    "pergunta": "O que os enviados de Josafá levavam ao ensinar pelas cidades de Judá?",
+    "opcoes": [
+      "As cartas do rei da Síria",
+      "Os tesouros do templo",
+      "O livro da lei do Senhor"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 2Cr 17:9",
+    "versiculo": "2 Crônicas 17:9",
+    "texto": "E ensinaram em Judá e tinham consigo o livro da lei do Senhor: e rodearam todas as cidades de Judá, e ensinaram entre o povo.",
+    "aprendizado": "Leia 2 Crônicas 17 e veja que Josafá buscou ao Deus de seu pai."
+  },
+  {
+    "id": "2CH-016",
+    "livro": "2 Crônicas",
+    "pergunta": "O que Micha respondeu quando lhe pediram que falasse como os outros profetas?",
+    "opcoes": [
+      "Falarei o que o rei quiser ouvir",
+      "Não falarei mais nada",
+      "O que meu Deus me disser, isso falarei"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 2Cr 18:12-13",
+    "versiculo": "2 Crônicas 18:12-13",
+    "texto": "12 E o mensageiro, que foi chamar a Micha, lhe falou, dizendo: Eis que as palavras dos profetas, a uma boca, são boas para com o rei: seja pois também a tua palavra como a de um deles, e fala o que é bom. 13 Porém Micha disse: Vive o Senhor, que o que meu Deus me disser, isso falarei.",
+    "aprendizado": "Leia 2 Crônicas 18 e veja como Micha falou a palavra do Senhor diante dos reis."
+  },
+  {
+    "id": "2CH-017",
+    "livro": "2 Crônicas",
+    "pergunta": "Na oração de Josafá diante da grande multidão, para onde estavam postos os olhos do povo?",
+    "opcoes": [
+      "No exército do rei",
+      "Nos muros de Jerusalém",
+      "No Senhor"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 2Cr 20:12",
+    "versiculo": "2 Crônicas 20:12",
+    "texto": "Ah Deus nosso, acaso não os julgarás? porque em nós não há força perante esta grande multidão que vem contra nós, e não sabemos nós o que faremos; porém os nossos olhos estão postos em ti.",
+    "aprendizado": "Leia 2 Crônicas 20 e veja que Judá jejuou e buscou ao Senhor."
+  },
+  {
+    "id": "2CH-018",
+    "livro": "2 Crônicas",
+    "pergunta": "Quem Josafá pôs saindo diante dos armados?",
+    "opcoes": [
+      "Os carros de guerra",
+      "Cantores que louvavam ao Senhor",
+      "Os filhos do rei"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 2Cr 20:21-22",
+    "versiculo": "2 Crônicas 20:21-22",
+    "texto": "21 E aconselhou-se com o povo, e ordenou cantores para o Senhor, que louvassem a Majestade santa, saindo diante dos armados, e dizendo: Louvai ao Senhor, porque a sua benignidade dura para sempre. 22 E, ao tempo que começaram com júbilo e louvor, o Senhor pôs emboscadas contra os filhos de Amom e de Moabe, e os das montanhas de Seir, que vieram contra Judá e foram desbaratados.",
+    "aprendizado": "Leia 2 Crônicas 20 e veja que a peleja não era de Judá, senão de Deus."
+  },
+  {
+    "id": "2CH-019",
+    "livro": "2 Crônicas",
+    "pergunta": "Quanto tempo Joás ficou escondido na casa de Deus?",
+    "opcoes": [
+      "Seis anos",
+      "Seis meses",
+      "Um ano"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 2Cr 22:12",
+    "versiculo": "2 Crônicas 22:12",
+    "texto": "E esteve com eles escondido na casa de Deus seis anos: e Atalia reinou sobre a terra.",
+    "aprendizado": "Leia 2 Crônicas 22 e veja que Joás ficou seis anos escondido na casa de Deus."
+  },
+  {
+    "id": "2CH-020",
+    "livro": "2 Crônicas",
+    "pergunta": "Até quando Joás fez o que era reto aos olhos do Senhor?",
+    "opcoes": [
+      "Até o fim da sua vida",
+      "Só no primeiro ano do reinado",
+      "Todos os dias do sacerdote Joiada"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 2Cr 24:2",
+    "versiculo": "2 Crônicas 24:2",
+    "texto": "E fez Joás o que era reto aos olhos do Senhor, todos os dias do sacerdote Joiada.",
+    "aprendizado": "Leia 2 Crônicas 24 e veja como o povo trouxe ofertas com alegria para reparar a casa."
+  },
+  {
+    "id": "2CH-021",
+    "livro": "2 Crônicas",
+    "pergunta": "O que o homem de Deus respondeu a Amasias sobre os cem talentos perdidos?",
+    "opcoes": [
+      "Pede o dinheiro de volta ao rei de Israel",
+      "Esse dinheiro não tem valor",
+      "Mais tem o Senhor que te dar do que isso"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 2Cr 25:9",
+    "versiculo": "2 Crônicas 25:9",
+    "texto": "E disse Amasias ao homem de Deus: Que se fará pois dos cem talentos de prata que dei às tropas de Israel? E disse o homem de Deus: Mais tem o Senhor que te dar do que isso.",
+    "aprendizado": "Leia 2 Crônicas 25 e veja o conselho que Amasias recebeu do homem de Deus."
+  },
+  {
+    "id": "2CH-022",
+    "livro": "2 Crônicas",
+    "pergunta": "O que aconteceu ao coração de Uzias depois que se fortificou?",
+    "opcoes": [
+      "Encheu-se de medo dos inimigos",
+      "Desejou deixar o reino",
+      "Exaltou-se até se corromper"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 2Cr 26:16",
+    "versiculo": "2 Crônicas 26:16",
+    "texto": "Mas, havendo-se já fortificado, exaltou-se o seu coração até se corromper: e transgrediu contra o Senhor, seu Deus, porque entrou no templo do Senhor para queimar incenso no altar do incenso.",
+    "aprendizado": "Leia 2 Crônicas 26 e veja que Uzias prosperou enquanto buscou ao Senhor."
+  },
+  {
+    "id": "2CH-023",
+    "livro": "2 Crônicas",
+    "pergunta": "O que os homens de Efraim fizeram com os presos de Judá?",
+    "opcoes": [
+      "Venderam-nos como servos",
+      "Prenderam-nos em Samaria",
+      "Vestiram-nos, deram-lhes de comer e os levaram a Jericó"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 2Cr 28:15",
+    "versiculo": "2 Crônicas 28:15",
+    "texto": "E os homens que foram apontados por seus nomes se levantaram, e tomaram os presos, e vestiram do despojo a todos os que de entre eles estavam nus; e os vestiram, e os calçaram, e lhes deram de comer e de beber, e os ungiram, e a todos os que estavam fracos levaram sobre jumentos, e os trouxeram a Jericó, à cidade das palmeiras, a seus irmãos: depois voltaram para Samaria.",
+    "aprendizado": "Leia 2 Crônicas 28 e veja como ouviram o aviso do profeta Odede."
+  },
+  {
+    "id": "2CH-024",
+    "livro": "2 Crônicas",
+    "pergunta": "O que Ezequias fez no primeiro mês do seu reinado?",
+    "opcoes": [
+      "Edificou um palácio novo",
+      "Abriu as portas da casa do Senhor e as reparou",
+      "Foi à guerra contra os filisteus"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 2Cr 29:3",
+    "versiculo": "2 Crônicas 29:3",
+    "texto": "Este, no ano primeiro do seu reinado, no mês primeiro, abriu as portas da casa do Senhor, e as reparou.",
+    "aprendizado": "Leia 2 Crônicas 29 e veja como a casa do Senhor foi purificada e o canto recomeçou."
+  },
+  {
+    "id": "2CH-025",
+    "livro": "2 Crônicas",
+    "pergunta": "Como muitos responderam ao convite de Ezequias para a Páscoa?",
+    "opcoes": [
+      "Riram-se e zombaram, mas alguns se humilharam e vieram",
+      "Todos vieram logo, sem exceção",
+      "Ninguém respondeu ao convite"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 2Cr 30:10-11",
+    "versiculo": "2 Crônicas 30:10-11",
+    "texto": "10 E os correios foram passando de cidade em cidade, pela terra de Efraim e Manassés até Zebulom; porém riram-se e zombaram deles. 11 Todavia alguns de Aser, e de Manassés, e de Zebulom, se humilharam, e vieram a Jerusalém.",
+    "aprendizado": "Leia 2 Crônicas 30 e veja a grande alegria em Jerusalém naquela Páscoa."
+  },
+  {
+    "id": "2CH-026",
+    "livro": "2 Crônicas",
+    "pergunta": "O que o sumo sacerdote Azarias disse sobre as ofertas trazidas à casa do Senhor?",
+    "opcoes": [
+      "Faltou para os levitas",
+      "Tudo foi levado ao palácio",
+      "Houve que comer, fartar-se e ainda sobejo"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 2Cr 31:10",
+    "versiculo": "2 Crônicas 31:10",
+    "texto": "E Azarias, o sumo sacerdote da casa de Zadoque, lhe falou, dizendo: Desde que esta oferta se começou a trazer à casa do Senhor, houve que comer e de que se fartar, e ainda sobejo em abundância; porque o Senhor bendisse ao seu povo, e sobejou esta abastança.",
+    "aprendizado": "Leia 2 Crônicas 31 e veja que Ezequias fez tudo de todo o seu coração e prosperou."
+  },
+  {
+    "id": "2CH-027",
+    "livro": "2 Crônicas",
+    "pergunta": "Com que palavras Ezequias animou o povo diante do rei da Assíria?",
+    "opcoes": [
+      "Vamos fugir enquanto há tempo",
+      "Há um maior conosco do que com ele",
+      "Paguemos o tributo que ele pede"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 2Cr 32:7-8",
+    "versiculo": "2 Crônicas 32:7-8",
+    "texto": "7 Esforçai-vos, e tende bom ânimo; não temais, nem vos espanteis, por causa do rei de Assíria, nem por causa de toda a multidão que está com ele, porque há um maior conosco do que com ele. 8 Com ele está o braço de carne, mas conosco o Senhor nosso Deus, para nos ajudar, e para guerrear nossas guerras. E o povo descansou nas palavras de Ezequias, rei de Judá.",
+    "aprendizado": "Leia 2 Crônicas 32 e veja que o povo descansou nas palavras de Ezequias."
+  },
+  {
+    "id": "2CH-028",
+    "livro": "2 Crônicas",
+    "pergunta": "O que Manassés conheceu depois que Deus ouviu a sua súplica?",
+    "opcoes": [
+      "Que os ídolos o tinham salvado",
+      "Que o Senhor era Deus",
+      "Que Babilônia era mais forte"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 2Cr 33:12-13",
+    "versiculo": "2 Crônicas 33:12-13",
+    "texto": "12 E ele, angustiado, orou deveras ao Senhor seu Deus, e humilhou-se muito perante o Deus de seus pais; 13 E lhe fez oração, e Deus se aplacou para com ele, e ouviu a sua súplica, e o tornou a trazer a Jerusalém, ao seu reino: então conheceu Manassés que o Senhor era Deus.",
+    "aprendizado": "Leia 2 Crônicas 33 e veja que Manassés, angustiado, se humilhou muito perante Deus."
+  },
+  {
+    "id": "2CH-029",
+    "livro": "2 Crônicas",
+    "pergunta": "Por que o Senhor disse a Josias: também eu te tenho ouvido?",
+    "opcoes": [
+      "Porque ele venceu muitas guerras",
+      "Porque o seu coração se enterneceu e ele se humilhou",
+      "Porque edificou muitas cidades"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 2Cr 34:27",
+    "versiculo": "2 Crônicas 34:27",
+    "texto": "Porque o teu coração se enterneceu, e te humilhaste perante Deus, ouvindo as suas palavras contra este lugar, e contra os seus habitantes, e te humilhaste perante mim, e rasgaste os teus vestidos, e choraste perante mim, também eu te tenho ouvido, diz o Senhor.",
+    "aprendizado": "Leia 2 Crônicas 34 e veja o que aconteceu quando o livro da lei foi achado."
+  },
+  {
+    "id": "2CH-030",
+    "livro": "2 Crônicas",
+    "pergunta": "O que Ciro, rei da Pérsia, disse ao povo do Senhor?",
+    "opcoes": [
+      "Que ficasse para sempre na Pérsia",
+      "Que subisse para edificar a casa em Jerusalém",
+      "Que levasse ouro ao seu palácio"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 2Cr 36:22-23",
+    "versiculo": "2 Crônicas 36:22-23",
+    "texto": "22 Porém, no primeiro ano de Ciro, rei da Pérsia (para que se cumprisse a palavra do Senhor pela boca de Jeremias), despertou o Senhor o espírito de Ciro, rei da Pérsia, o qual fez passar pregão por todo o seu reino, como também por escrito, dizendo: 23 Assim diz Ciro, rei da Pérsia: O Senhor, Deus dos céus, me deu todos os reinos da terra, e me encarregou de lhe edificar uma casa em Jerusalém, que está em Judá; quem de vós há entre todo o seu povo, o Senhor seu Deus seja com ele, e suba.",
+    "aprendizado": "Leia 2 Crônicas 36 e veja que o Senhor despertou o espírito de Ciro."
+  }
+]

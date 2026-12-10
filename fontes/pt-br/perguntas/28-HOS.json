@@ -1,0 +1,302 @@
+[
+  {
+    "id": "HOS-001",
+    "livro": "Oseias",
+    "pergunta": "Com quem Oseias se casou, conforme a palavra do Senhor?",
+    "opcoes": [
+      "Gomer, filha de Diblaim",
+      "Rute, a moabita",
+      "Mical, filha de Saul"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Os 1:3",
+    "versiculo": "Oseias 1:3",
+    "texto": "E foi-se, e tomou a Gomer, filha de Diblaim, e ela concebeu, e lhe pariu um filho.",
+    "aprendizado": "Oseias tomou Gomer, filha de Diblaim, e ela lhe deu um filho. Leia Oseias 1 e veja os nomes dos filhos."
+  },
+  {
+    "id": "HOS-002",
+    "livro": "Oseias",
+    "pergunta": "Onde se dizia \"Vós não sois meu povo\", o que se diria depois?",
+    "opcoes": [
+      "Vós sois estrangeiros",
+      "Vós sois filhos do Deus vivo",
+      "Vós sois servos de Baal"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Os 1:10",
+    "versiculo": "Oseias 1:10",
+    "texto": "Todavia o número dos filhos de Israel será como a areia do mar, que não pode medir-se nem contar-se; e acontecerá que no lugar onde se lhes dizia: Vós não sois meu povo, se lhes dirá: Vós sois filhos do Deus vivo.",
+    "aprendizado": "Onde se dizia que não eram povo de Deus, seriam chamados filhos do Deus vivo. Leia Oseias 1 e veja."
+  },
+  {
+    "id": "HOS-003",
+    "livro": "Oseias",
+    "pergunta": "O que Deus diz que fará depois de levar o seu povo para o deserto?",
+    "opcoes": [
+      "Deixá-lo sozinho",
+      "Entregá-lo aos inimigos",
+      "Falar-lhe ao coração"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Os 2:14",
+    "versiculo": "Oseias 2:14",
+    "texto": "Portanto, eis que eu a atrairei, e a levarei para o deserto, e lhe falarei ao coração.",
+    "aprendizado": "Deus atrai o povo infiel para falar-lhe ao coração. Leia Oseias 2:14-23 e veja o amor de Deus."
+  },
+  {
+    "id": "HOS-004",
+    "livro": "Oseias",
+    "pergunta": "O vale de Acor seria dado ao povo como o quê?",
+    "opcoes": [
+      "Porta de esperança",
+      "Campo de batalha",
+      "Lugar de juízo"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Os 2:15",
+    "versiculo": "Oseias 2:15",
+    "texto": "E lhe darei as suas vinhas dali, e o vale de Acor, para porta de esperança; e ali cantará, como nos dias da sua mocidade, e como no dia em que subiu da terra do Egito.",
+    "aprendizado": "O vale de Acor seria dado como porta de esperança, e ali o povo cantaria. Leia Oseias 2 e veja."
+  },
+  {
+    "id": "HOS-005",
+    "livro": "Oseias",
+    "pergunta": "O que Deus dirá a Lo-ami no fim de Oseias 2?",
+    "opcoes": [
+      "Tu não és meu povo",
+      "Tu és meu povo",
+      "Vai-te de mim"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Os 2:23",
+    "versiculo": "Oseias 2:23",
+    "texto": "E semeá-la-ei para mim na terra, e apiedar-me-ei de Lo-ruhama; e a Lo-ami direi: Tu és meu povo; e ele dirá: Ó meu Deus!",
+    "aprendizado": "Deus diria a Lo-ami: Tu és meu povo, e ele responderia: Ó meu Deus. Leia Oseias 2 e veja."
+  },
+  {
+    "id": "HOS-006",
+    "livro": "Oseias",
+    "pergunta": "Depois de muitos dias, o que os filhos de Israel farão, segundo Oseias 3?",
+    "opcoes": [
+      "Irão morar no Egito",
+      "Esquecerão o Senhor para sempre",
+      "Tornarão e buscarão ao Senhor seu Deus"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Os 3:5",
+    "versiculo": "Oseias 3:5",
+    "texto": "Depois tornarão os filhos de Israel, e buscarão ao Senhor seu Deus, e a Davi, seu rei; e temerão ao Senhor, e à sua bondade, no fim dos dias.",
+    "aprendizado": "Oseias amou de novo, como o Senhor ama Israel. Leia Oseias 3 e veja a volta do povo."
+  },
+  {
+    "id": "HOS-007",
+    "livro": "Oseias",
+    "pergunta": "Por que o povo foi destruído, segundo Oseias 4:6?",
+    "opcoes": [
+      "Porque lhe faltou o conhecimento",
+      "Porque lhe faltou ouro",
+      "Porque lhe faltou exército"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Os 4:6",
+    "versiculo": "Oseias 4:6",
+    "texto": "O meu povo foi destruído, porque lhe faltou o conhecimento: porque tu rejeitaste o conhecimento, também eu te rejeitarei, para que não sejas sacerdote diante de mim; e, visto que te esqueceste da lei do teu Deus, também eu me esquecerei de teus filhos.",
+    "aprendizado": "O povo foi destruído porque lhe faltou o conhecimento e porque rejeitou o conhecimento. Leia Oseias 4 e veja."
+  },
+  {
+    "id": "HOS-008",
+    "livro": "Oseias",
+    "pergunta": "Quando o povo buscaria a face de Deus, segundo Oseias 5:15?",
+    "opcoes": [
+      "Só no fim da vida",
+      "Estando angustiados, de madrugada",
+      "Nas festas de alegria"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Os 5:15",
+    "versiculo": "Oseias 5:15",
+    "texto": "Andarei, e tornarei ao meu lugar, até que se reconheçam culpados e busquem a minha face: estando eles angustiados, de madrugada me buscarão.",
+    "aprendizado": "Deus espera que o povo reconheça a culpa e o busque. Leia Oseias 5 e veja o que o texto diz."
+  },
+  {
+    "id": "HOS-009",
+    "livro": "Oseias",
+    "pergunta": "Por que o povo diz \"Vinde, e tornemos ao Senhor\"?",
+    "opcoes": [
+      "Porque os ídolos nos salvaram",
+      "Porque o rei mandou",
+      "Porque ele despedaçou, e nos sarará"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Os 6:1",
+    "versiculo": "Oseias 6:1",
+    "texto": "Vinde, e tornemos ao Senhor, porque ele despedaçou, e nos sarará, feriu, e nos atará a ferida.",
+    "aprendizado": "Quem feriu também ata a ferida. Leia Oseias 6 e veja o chamado para voltar."
+  },
+  {
+    "id": "HOS-010",
+    "livro": "Oseias",
+    "pergunta": "O que Deus diz que quer, em Oseias 6:6?",
+    "opcoes": [
+      "A misericórdia, e não o sacrifício",
+      "Templos maiores",
+      "Mais holocaustos no altar"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Os 6:6",
+    "versiculo": "Oseias 6:6",
+    "texto": "Porque o que eu quero é a misericórdia, e não o sacrifício; e o conhecimento de Deus, mais do que os holocaustos.",
+    "aprendizado": "Deus quer misericórdia e o conhecimento dele. Leia Oseias 6 e veja o que agrada a Deus."
+  },
+  {
+    "id": "HOS-011",
+    "livro": "Oseias",
+    "pergunta": "Com que Efraim é comparado em Oseias 7:8?",
+    "opcoes": [
+      "Com uma árvore frondosa",
+      "Com um bolo que não foi virado",
+      "Com um leão forte"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Os 7:8",
+    "versiculo": "Oseias 7:8",
+    "texto": "Efraim com os povos se mistura; Efraim é um bolo que não foi virado.",
+    "aprendizado": "Efraim se misturou com os povos. Leia Oseias 7 e veja as figuras que o profeta usa."
+  },
+  {
+    "id": "HOS-012",
+    "livro": "Oseias",
+    "pergunta": "Vento semearam, e o que segarão?",
+    "opcoes": [
+      "Flores",
+      "Trigo",
+      "Tormenta"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Os 8:7",
+    "versiculo": "Oseias 8:7",
+    "texto": "Porque vento semearam, e segarão tormenta: seara não haverá, a erva não dará farinha: se a der, tragá-la-ão os estrangeiros.",
+    "aprendizado": "O povo semeou vento e segaria tormenta; seara não haveria, e a erva não daria farinha. Leia Oseias 8 e veja."
+  },
+  {
+    "id": "HOS-013",
+    "livro": "Oseias",
+    "pergunta": "Como Deus achou Israel no princípio, segundo Oseias 9:10?",
+    "opcoes": [
+      "Como uvas no deserto",
+      "Como pedras no caminho",
+      "Como palha no vento"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Os 9:10",
+    "versiculo": "Oseias 9:10",
+    "texto": "Achei a Israel como uvas no deserto, vi a vossos pais como a fruta temporã da figueira no seu princípio; porém entraram a Baal-peor, e se apartaram para essa vergonha, e se tornaram abomináveis como aquilo que amaram.",
+    "aprendizado": "Deus achou Israel como uvas no deserto, mas os pais entraram a Baal-peor. Leia Oseias 9 e veja."
+  },
+  {
+    "id": "HOS-014",
+    "livro": "Oseias",
+    "pergunta": "\"Semeai para vós a justiça\"... por que, segundo Oseias 10:12?",
+    "opcoes": [
+      "Porque o rei pediu tributo",
+      "Porque o tempo é de buscar ao Senhor",
+      "Porque a colheita já passou"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Os 10:12",
+    "versiculo": "Oseias 10:12",
+    "texto": "Semeai para vós a justiça, segai para beneficência, e lavrai o campo de lavoura; porque o tempo é de buscar ao Senhor, até que venha e chova a justiça sobre vós.",
+    "aprendizado": "É tempo de buscar o Senhor até que chova a justiça. Leia Oseias 10:12 e veja o convite."
+  },
+  {
+    "id": "HOS-015",
+    "livro": "Oseias",
+    "pergunta": "Com que Deus diz que atraiu o seu povo?",
+    "opcoes": [
+      "Com correntes de ferro",
+      "Com promessas de ouro",
+      "Com cordas de amor"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Os 11:4",
+    "versiculo": "Oseias 11:4",
+    "texto": "Atraí-os com cordas humanas, com cordas de amor, e fui para eles como os que levantam o jugo de sobre as suas queixadas, e lhe dei mantimento.",
+    "aprendizado": "Deus ensinou o povo a andar e o atraiu com amor. Leia Oseias 11 e veja o cuidado de Deus."
+  },
+  {
+    "id": "HOS-016",
+    "livro": "Oseias",
+    "pergunta": "Por que Deus não executaria o furor da sua ira sobre Efraim?",
+    "opcoes": [
+      "Porque eu sou Deus e não homem",
+      "Porque o profeta pediu",
+      "Porque Efraim era forte"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Os 11:9",
+    "versiculo": "Oseias 11:9",
+    "texto": "Não executarei o furor da minha ira: não me tornarei para destruir a Efraim, porque eu sou Deus e não homem, o Santo no meio de ti, e não entrarei na cidade.",
+    "aprendizado": "Deus não destruiria Efraim, porque ele é Deus e não homem, o Santo no meio do povo. Leia Oseias 11 e veja."
+  },
+  {
+    "id": "HOS-017",
+    "livro": "Oseias",
+    "pergunta": "Segundo Oseias 12, onde Jacó achou o anjo, depois de chorar e suplicar?",
+    "opcoes": [
+      "Em Gilgal",
+      "Em Betel",
+      "Em Samaria"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Os 12:4",
+    "versiculo": "Oseias 12:4",
+    "texto": "Como príncipe se houve com o anjo, e prevaleceu; chorou, e lhe suplicou: em Betel o achou, e ali falou conosco,",
+    "aprendizado": "Jacó chorou e suplicou, e prevaleceu. Leia Oseias 12 e veja o chamado a esperar em Deus."
+  },
+  {
+    "id": "HOS-018",
+    "livro": "Oseias",
+    "pergunta": "Segundo Oseias 13:4, quem é o único Salvador?",
+    "opcoes": [
+      "O exército de Efraim",
+      "O rei da Assíria",
+      "O Senhor, o Deus de Israel"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Os 13:4",
+    "versiculo": "Oseias 13:4",
+    "texto": "Eu pois sou o Senhor teu Deus desde a terra do Egito; portanto não reconhecerás outro Deus fora de mim, porque não há Salvador senão eu.",
+    "aprendizado": "Deus lembra que não há Salvador senão ele. Leia Oseias 13 e veja o que o texto diz."
+  },
+  {
+    "id": "HOS-019",
+    "livro": "Oseias",
+    "pergunta": "Segundo Oseias 14:5, Israel florescerá como o quê?",
+    "opcoes": [
+      "Como o lírio",
+      "Como o espinho",
+      "Como a palha"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Os 14:5",
+    "versiculo": "Oseias 14:5",
+    "texto": "Eu serei a Israel como orvalho, ele florescerá como o lírio, e espalhará as suas raízes como o Líbano.",
+    "aprendizado": "Deus sara e ama voluntariamente quem volta. Leia Oseias 14 e veja as promessas."
+  },
+  {
+    "id": "HOS-020",
+    "livro": "Oseias",
+    "pergunta": "Como são os caminhos do Senhor, no último versículo de Oseias?",
+    "opcoes": [
+      "Pesados",
+      "Retos",
+      "Escondidos"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Os 14:9",
+    "versiculo": "Oseias 14:9",
+    "texto": "Quem é sábio, para que entenda estas coisas; quem é prudente, para que as saiba? porque os caminhos do Senhor são retos, e os justos andarão neles, mas os transgressores cairão neles.",
+    "aprendizado": "Os justos andarão nos caminhos do Senhor. Leia Oseias 14 e veja o fim do livro."
+  }
+]

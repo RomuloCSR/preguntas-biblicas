@@ -1,0 +1,302 @@
+[
+  {
+    "id": "HEB-001",
+    "livro": "Hebreus",
+    "pergunta": "Por quem Deus nos falou nestes últimos dias?",
+    "opcoes": [
+      "Pelos anjos",
+      "Pelo Filho",
+      "Por Moisés"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Hb 1:1",
+    "versiculo": "Hebreus 1:1",
+    "texto": "Havendo Deus antigamente falado muitas vezes, e em muitas maneiras, aos pais, pelos profetas, a nós falou-nos nestes últimos dias pelo Filho,",
+    "aprendizado": "Leia Hebreus 1 e veja como Deus falou antigamente e agora."
+  },
+  {
+    "id": "HEB-002",
+    "livro": "Hebreus",
+    "pergunta": "O que são os anjos, segundo Hebreus 1:14?",
+    "opcoes": [
+      "Reis sobre a terra",
+      "Espíritos ministradores enviados para servir",
+      "Juízes dos homens"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Hb 1:14",
+    "versiculo": "Hebreus 1:14",
+    "texto": "Não são acaso todos eles espíritos ministradores, enviados para servir a favor daqueles que hão de herdar a salvação?",
+    "aprendizado": "Leia Hebreus 1 e veja por que o Filho é maior do que os anjos."
+  },
+  {
+    "id": "HEB-003",
+    "livro": "Hebreus",
+    "pergunta": "Por que Jesus pode socorrer os que são tentados?",
+    "opcoes": [
+      "Porque ele mesmo, sendo tentado, padeceu",
+      "Porque nunca foi tentado",
+      "Porque é um anjo"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Hb 2:18",
+    "versiculo": "Hebreus 2:18",
+    "texto": "Porque naquilo que ele mesmo, sendo tentado, padeceu, pode socorrer aos que são tentados.",
+    "aprendizado": "Leia Hebreus 2 e veja por que convinha que fosse semelhante aos irmãos."
+  },
+  {
+    "id": "HEB-004",
+    "livro": "Hebreus",
+    "pergunta": "Quem é tido por digno de maior glória do que Moisés?",
+    "opcoes": [
+      "Aarão",
+      "Jesus Cristo",
+      "Josué"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Hb 3:1-3",
+    "versiculo": "Hebreus 3:1-3",
+    "texto": "1 Pelo que, irmãos santos, participantes da vocação celestial, considerai a Jesus Cristo, apóstolo e sumo sacerdote da nossa confissão, 2 Sendo fiel ao que o constituiu, como também Moisés, em toda a sua casa. 3 Porque ele é tido por digno de tanto maior glória do que Moisés, quanto mais honra do que a casa tem aquele que a edificou.",
+    "aprendizado": "Leia Hebreus 3 e veja a comparação entre a casa e quem a edificou."
+  },
+  {
+    "id": "HEB-005",
+    "livro": "Hebreus",
+    "pergunta": "Por que os que saíram do Egito não puderam entrar no repouso?",
+    "opcoes": [
+      "Porque eram poucos",
+      "Por causa da sua incredulidade",
+      "Porque não tinham armas"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Hb 3:19",
+    "versiculo": "Hebreus 3:19",
+    "texto": "E vemos que não puderam entrar por causa da sua incredulidade.",
+    "aprendizado": "Leia Hebreus 3 e veja o aviso: hoje, se ouvirdes a sua voz."
+  },
+  {
+    "id": "HEB-006",
+    "livro": "Hebreus",
+    "pergunta": "A palavra de Deus é mais penetrante do que o quê?",
+    "opcoes": [
+      "Do que espada alguma de dois gumes",
+      "Do que a luz do sol",
+      "Do que o fogo"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Hb 4:12",
+    "versiculo": "Hebreus 4:12",
+    "texto": "Porque a palavra de Deus é viva e eficaz, e mais penetrante do que espada alguma de dois gumes, e penetra até à divisão da alma e do espírito, e das junturas e medulas, e é apta para discernir os pensamentos e intenções do coração.",
+    "aprendizado": "Leia Hebreus 4 e veja o que a palavra de Deus discerne."
+  },
+  {
+    "id": "HEB-007",
+    "livro": "Hebreus",
+    "pergunta": "Como devemos chegar ao trono da graça?",
+    "opcoes": [
+      "Com medo",
+      "Com confiança",
+      "Somente uma vez no ano"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Hb 4:16",
+    "versiculo": "Hebreus 4:16",
+    "texto": "Cheguemos pois com confiança ao trono da graça, para que possamos alcançar misericórdia e achar graça, para sermos ajudados em tempo oportuno.",
+    "aprendizado": "Leia Hebreus 4 e veja o sumo sacerdote que se compadece de nós."
+  },
+  {
+    "id": "HEB-008",
+    "livro": "Hebreus",
+    "pergunta": "Segundo que ordem Cristo é sacerdote eternamente?",
+    "opcoes": [
+      "Segundo a ordem de Aarão",
+      "Segundo a ordem de Levi",
+      "Segundo a ordem de Melquisedeque"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Hb 5:6",
+    "versiculo": "Hebreus 5:6",
+    "texto": "Como também diz noutro lugar: Tu és Sacerdote eternamente, segundo a ordem de Melquisedeque,",
+    "aprendizado": "Leia Hebreus 5 e veja como Cristo foi chamado sumo sacerdote."
+  },
+  {
+    "id": "HEB-009",
+    "livro": "Hebreus",
+    "pergunta": "A que o texto compara a esperança que temos?",
+    "opcoes": [
+      "A uma torre alta",
+      "A uma âncora da alma, segura e firme",
+      "A uma lâmpada acesa"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Hb 6:19",
+    "versiculo": "Hebreus 6:19",
+    "texto": "A qual temos como uma âncora da alma segura e firme, e que entra até dentro do véu,",
+    "aprendizado": "Leia Hebreus 6 e veja a promessa que Deus confirmou com juramento."
+  },
+  {
+    "id": "HEB-010",
+    "livro": "Hebreus",
+    "pergunta": "De que cidade Melquisedeque era rei?",
+    "opcoes": [
+      "De Jericó",
+      "De Salém",
+      "De Damasco"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Hb 7:1",
+    "versiculo": "Hebreus 7:1",
+    "texto": "Porque este Melquisedeque era rei de Salém, sacerdote do Deus Altíssimo, o qual saiu ao encontro de Abraão, quando ele regressava da matança dos reis, e o abençoou:",
+    "aprendizado": "Leia Hebreus 7 e veja quem saiu ao encontro de Abraão."
+  },
+  {
+    "id": "HEB-011",
+    "livro": "Hebreus",
+    "pergunta": "De que tribo procedeu nosso Senhor?",
+    "opcoes": [
+      "De Levi",
+      "De Benjamim",
+      "De Judá"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Hb 7:14",
+    "versiculo": "Hebreus 7:14",
+    "texto": "Visto ser manifesto que nosso Senhor procedeu de Judá, sobre a qual tribo nunca Moisés falou de sacerdócio.",
+    "aprendizado": "Leia Hebreus 7 e veja o sacerdote de outra tribo."
+  },
+  {
+    "id": "HEB-012",
+    "livro": "Hebreus",
+    "pergunta": "O que havia na arca do concerto, segundo Hebreus?",
+    "opcoes": [
+      "A talha do maná, a vara de Aarão e as tábuas do concerto",
+      "A coroa de Davi",
+      "A espada de Golias"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Hb 9:4",
+    "versiculo": "Hebreus 9:4",
+    "texto": "Que tinha o incensário de ouro, e a arca do concerto, coberta de ouro toda em redor: em que estava a talha de ouro, que continha o maná, e a vara de Aarão, que tinha florescido, e as tábuas do concerto;",
+    "aprendizado": "Leia Hebreus 9 e veja como era o tabernáculo."
+  },
+  {
+    "id": "HEB-013",
+    "livro": "Hebreus",
+    "pergunta": "Quantas vezes no ano o sumo sacerdote entrava no segundo tabernáculo?",
+    "opcoes": [
+      "Uma vez no ano",
+      "Todos os dias",
+      "Sete vezes no ano"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Hb 9:7",
+    "versiculo": "Hebreus 9:7",
+    "texto": "Mas no segundo só o sumo sacerdote, uma vez no ano, não sem sangue, o qual oferecia por si mesmo e pelas culpas do povo:",
+    "aprendizado": "Leia Hebreus 9 e veja o sangue que Cristo ofereceu uma vez."
+  },
+  {
+    "id": "HEB-014",
+    "livro": "Hebreus",
+    "pergunta": "O que o texto diz para não deixarmos, como é costume de alguns?",
+    "opcoes": [
+      "O nosso trabalho",
+      "A nossa terra",
+      "A nossa reunião"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Hb 10:25",
+    "versiculo": "Hebreus 10:25",
+    "texto": "Não deixando a nossa reunião, como é o costume de alguns, antes admoestando-nos uns aos outros; e tanto mais, quando virdes que se vai chegando aquele dia.",
+    "aprendizado": "Leia Hebreus 10 e veja como estimular uns aos outros."
+  },
+  {
+    "id": "HEB-015",
+    "livro": "Hebreus",
+    "pergunta": "O que é a fé, segundo Hebreus 11:1?",
+    "opcoes": [
+      "Um sentimento passageiro",
+      "Uma tradição dos pais",
+      "O firme fundamento das coisas que se esperam"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Hb 11:1",
+    "versiculo": "Hebreus 11:1",
+    "texto": "Ora, a fé é o firme fundamento das coisas que se esperam, e a prova das coisas que se não veem.",
+    "aprendizado": "Leia Hebreus 11 e veja os antigos que alcançaram testemunho pela fé."
+  },
+  {
+    "id": "HEB-016",
+    "livro": "Hebreus",
+    "pergunta": "Sem o quê é impossível agradar a Deus?",
+    "opcoes": [
+      "Sem fé",
+      "Sem riquezas",
+      "Sem sacrifícios de animais"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Hb 11:6",
+    "versiculo": "Hebreus 11:6",
+    "texto": "Ora, sem fé é impossível agradar a Deus: porque é necessário que aquele que se aproxima de Deus creia que ele existe, e que é galardoador dos que o buscam.",
+    "aprendizado": "Leia Hebreus 11 e veja o que crê quem se aproxima de Deus."
+  },
+  {
+    "id": "HEB-017",
+    "livro": "Hebreus",
+    "pergunta": "Quem, pela fé, foi trasladado para não ver a morte?",
+    "opcoes": [
+      "Enoque",
+      "Noé",
+      "Abel"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Hb 11:5",
+    "versiculo": "Hebreus 11:5",
+    "texto": "Pela fé Enoque foi trasladado para não ver a morte, e não foi achado, porque Deus o trasladara; porque antes da sua trasladação alcançou testemunho de que agradava a Deus.",
+    "aprendizado": "Leia Hebreus 11 e veja os exemplos de fé dos antigos."
+  },
+  {
+    "id": "HEB-018",
+    "livro": "Hebreus",
+    "pergunta": "O que Esaú vendeu por um manjar?",
+    "opcoes": [
+      "A sua terra",
+      "O seu rebanho",
+      "O seu direito de primogenitura"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Hb 12:16",
+    "versiculo": "Hebreus 12:16",
+    "texto": "Que ninguém seja fornicário, ou profano, como Esaú, que por um manjar vendeu o seu direito de primogenitura.",
+    "aprendizado": "Leia Hebreus 12 e veja o aviso contra a raiz de amargura."
+  },
+  {
+    "id": "HEB-019",
+    "livro": "Hebreus",
+    "pergunta": "Por que não devemos nos esquecer da hospitalidade?",
+    "opcoes": [
+      "Porque é lei de Roma",
+      "Porque traz riquezas",
+      "Porque alguns, sem saber, hospedaram anjos"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Hb 13:2",
+    "versiculo": "Hebreus 13:2",
+    "texto": "Não vos esqueçais da hospitalidade, porque por ela alguns, não o sabendo, hospedaram anjos.",
+    "aprendizado": "Leia Hebreus 13 e veja a caridade fraternal."
+  },
+  {
+    "id": "HEB-020",
+    "livro": "Hebreus",
+    "pergunta": "Como é Jesus Cristo, segundo Hebreus 13:8?",
+    "opcoes": [
+      "O mesmo ontem, e hoje, e eternamente",
+      "Diferente a cada tempo",
+      "Somente de ontem"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Hb 13:8",
+    "versiculo": "Hebreus 13:8",
+    "texto": "Jesus Cristo é o mesmo ontem, e hoje, e eternamente.",
+    "aprendizado": "Leia Hebreus 13 e veja por que não ser levado por doutrinas estranhas."
+  }
+]

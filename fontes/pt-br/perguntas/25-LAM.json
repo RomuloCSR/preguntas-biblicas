@@ -1,0 +1,182 @@
+[
+ {
+  "id": "LAM-001",
+  "livro": "Lamentações",
+  "pergunta": "No começo de Lamentações, a cidade que era populosa tornou-se como quem?",
+  "opcoes": [
+   "Como rainha",
+   "Como noiva",
+   "Como viúva"
+  ],
+  "correta": "C",
+  "dica": "Dica: leia Lm 1:1",
+  "versiculo": "Lamentações 1:1",
+  "texto": "Como assim solitária está assentada aquela cidade, de antes tão populosa! tornou-se como viúva; a que foi grande entre as nações, como a princesa entre as províncias, tornou-se tributária!",
+  "aprendizado": "Leia Lamentações 1 e veja o choro por Jerusalém."
+ },
+ {
+  "id": "LAM-002",
+  "livro": "Lamentações",
+  "pergunta": "Em Lamentações 1:18, por que Jerusalém diz que o Senhor é justo?",
+  "opcoes": [
+   "Porque os inimigos foram vencidos",
+   "Porque ela se rebelou contra a sua boca",
+   "Porque a cidade ficou rica"
+  ],
+  "correta": "B",
+  "dica": "Dica: leia Lm 1:18",
+  "versiculo": "Lamentações 1:18",
+  "texto": "Justo é o Senhor, pois me rebelei contra a sua boca: ouvi, pois, todos os povos, e vede a minha dor; as minhas virgens e os meus mancebos se foram para o cativeiro.",
+  "aprendizado": "Leia Lamentações 1 e veja como Jerusalém clama ao Senhor na sua dor."
+ },
+ {
+  "id": "LAM-003",
+  "livro": "Lamentações",
+  "pergunta": "Segundo Lamentações 2:17, que fez o Senhor com a sua palavra?",
+  "opcoes": [
+   "Esqueceu a sua palavra",
+   "Mudou a sua palavra",
+   "Cumpriu a sua palavra, que mandara desde a antiguidade"
+  ],
+  "correta": "C",
+  "dica": "Dica: leia Lm 2:17",
+  "versiculo": "Lamentações 2:17",
+  "texto": "Fez o Senhor o que intentou; cumpriu a sua palavra, que mandara desde os dias da antiguidade: derrubou, e não se apiedou; e alegrou o inimigo sobre ti, exaltou o poder dos teus adversários.",
+  "aprendizado": "Leia Lamentações 2 e veja o que o texto diz do dia da ira do Senhor."
+ },
+ {
+  "id": "LAM-004",
+  "livro": "Lamentações",
+  "pergunta": "Segundo Lamentações 3:25, para quem é bom o Senhor?",
+  "opcoes": [
+   "Para os que se atêm a ele, para a alma que o busca",
+   "Só para os reis",
+   "Só para os fortes"
+  ],
+  "correta": "A",
+  "dica": "Dica: leia Lm 3:25",
+  "versiculo": "Lamentações 3:25",
+  "texto": "Bom é o Senhor para os que se atêm a ele, para a alma que o busca.",
+  "aprendizado": "Leia Lamentações 3 e veja que o Senhor é bom para a alma que o busca."
+ },
+ {
+  "id": "LAM-005",
+  "livro": "Lamentações",
+  "pergunta": "Segundo Lamentações 3:22, por que não somos consumidos?",
+  "opcoes": [
+   "Por causa das misericórdias do Senhor",
+   "Por causa da nossa força",
+   "Por causa dos nossos muros"
+  ],
+  "correta": "A",
+  "dica": "Dica: leia Lm 3:22",
+  "versiculo": "Lamentações 3:22",
+  "texto": "As misericórdias do Senhor são a causa de não sermos consumidos; porque as suas misericórdias não têm fim.",
+  "aprendizado": "As misericórdias do Senhor são a causa de não sermos consumidos. Leia Lamentações 3 e veja que elas não têm fim."
+ },
+ {
+  "id": "LAM-006",
+  "livro": "Lamentações",
+  "pergunta": "Segundo Lamentações 3:23, quando as misericórdias do Senhor são novas?",
+  "opcoes": [
+   "Cada manhã",
+   "Uma vez por ano",
+   "Só no sábado"
+  ],
+  "correta": "A",
+  "dica": "Dica: leia Lm 3:23",
+  "versiculo": "Lamentações 3:23",
+  "texto": "Novas são cada manhã; grande é a tua fidelidade.",
+  "aprendizado": "As misericórdias do Senhor são novas cada manhã, e grande é a sua fidelidade. Leia Lamentações 3 e veja."
+ },
+ {
+  "id": "LAM-007",
+  "livro": "Lamentações",
+  "pergunta": "Que diz a alma em Lamentações 3:24?",
+  "opcoes": [
+   "A minha porção é o Senhor",
+   "A minha porção é a minha terra",
+   "A minha porção é o meu trabalho"
+  ],
+  "correta": "A",
+  "dica": "Dica: leia Lm 3:24",
+  "versiculo": "Lamentações 3:24",
+  "texto": "A minha porção é o Senhor, diz a minha alma; portanto esperarei nele.",
+  "aprendizado": "A alma diz que o Senhor é a sua porção e que esperará nele. Leia Lamentações 3 e veja."
+ },
+ {
+  "id": "LAM-008",
+  "livro": "Lamentações",
+  "pergunta": "Que convite faz Lamentações 3:40?",
+  "opcoes": [
+   "Esquadrinhemos os nossos caminhos, e voltemos para o Senhor",
+   "Fujamos para o Egito",
+   "Esqueçamos tudo o que passou"
+  ],
+  "correta": "A",
+  "dica": "Dica: leia Lm 3:40",
+  "versiculo": "Lamentações 3:40",
+  "texto": "Esquadrinhemos os nossos caminhos, e investiguemo-los, e voltemos para o Senhor.",
+  "aprendizado": "Leia Lamentações 3 e veja a oração de quem reconhece o próprio erro."
+ },
+ {
+  "id": "LAM-009",
+  "livro": "Lamentações",
+  "pergunta": "Que disse o Senhor no dia em que foi invocado, em Lamentações 3:57?",
+  "opcoes": [
+   "Espera mais um ano",
+   "Não te ouvirei",
+   "Não temas"
+  ],
+  "correta": "C",
+  "dica": "Dica: leia Lm 3:57",
+  "versiculo": "Lamentações 3:57",
+  "texto": "Tu te chegaste no dia em que te invoquei; disseste: Não temas.",
+  "aprendizado": "No dia em que foi invocado, o Senhor se chegou e disse: Não temas. Leia Lamentações 3 e veja."
+ },
+ {
+  "id": "LAM-010",
+  "livro": "Lamentações",
+  "pergunta": "Em Lamentações 4:2, os preciosos filhos de Sião são agora reputados como quê?",
+  "opcoes": [
+   "Pedras preciosas",
+   "Vasos de barro, obra das mãos do oleiro",
+   "Taças de prata"
+  ],
+  "correta": "B",
+  "dica": "Dica: leia Lm 4:2",
+  "versiculo": "Lamentações 4:2",
+  "texto": "Os preciosos filhos de Sião, avaliados a puro ouro, como são agora reputados por vasos de barro, obra das mãos do oleiro!",
+  "aprendizado": "Leia Lamentações 4 e veja como se escureceu o ouro."
+ },
+ {
+  "id": "LAM-011",
+  "livro": "Lamentações",
+  "pergunta": "Segundo Lamentações 5:19, como permanece o Senhor?",
+  "opcoes": [
+   "Só por um tempo",
+   "Eternamente, e o seu trono de geração em geração",
+   "Só enquanto houver templo"
+  ],
+  "correta": "B",
+  "dica": "Dica: leia Lm 5:19",
+  "versiculo": "Lamentações 5:19",
+  "texto": "Tu, Senhor, permaneces eternamente, e o teu trono de geração em geração.",
+  "aprendizado": "Leia Lamentações 5 e veja a oração final do povo."
+ },
+ {
+  "id": "LAM-012",
+  "livro": "Lamentações",
+  "pergunta": "Que pede o povo ao Senhor em Lamentações 5:21?",
+  "opcoes": [
+   "Dá-nos ouro e prata",
+   "Leva-nos para longe daqui",
+   "Converte-nos, Senhor, a ti, e renova os nossos dias"
+  ],
+  "correta": "C",
+  "dica": "Dica: leia Lm 5:21",
+  "versiculo": "Lamentações 5:21",
+  "texto": "Converte-nos, Senhor, a ti, e nos converteremos: renova os nossos dias como de antes.",
+  "aprendizado": "Leia Lamentações 5 e veja o pedido de renovação no fim do livro."
+ }
+]

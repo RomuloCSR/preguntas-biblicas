@@ -1,0 +1,452 @@
+[
+  {
+    "id": "EZK-001",
+    "livro": "Ezequiel",
+    "pergunta": "Onde Ezequiel estava quando os céus se abriram e ele viu visões de Deus?",
+    "opcoes": [
+      "Junto ao rio Quebar, no meio dos cativos",
+      "Junto ao rio Jordão, no deserto",
+      "No templo de Jerusalém"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Ez 1:1",
+    "versiculo": "Ezequiel 1:1",
+    "texto": "E aconteceu que aos trinta anos, no quarto mês, no dia quinto do mês, estando eu no meio dos cativos, junto ao rio Quebar, se abriram os céus, e eu vi visões de Deus.",
+    "aprendizado": "Ezequiel estava entre os cativos, junto ao rio Quebar, quando os céus se abriram. Leia Ezequiel 1 e veja a visão."
+  },
+  {
+    "id": "EZK-002",
+    "livro": "Ezequiel",
+    "pergunta": "O que Ezequiel fez quando viu a semelhança da glória do Senhor?",
+    "opcoes": [
+      "Contou tudo ao rei",
+      "Caiu sobre o seu rosto",
+      "Fugiu para o deserto"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Ez 1:28",
+    "versiculo": "Ezequiel 1:28",
+    "texto": "Como o aspecto do arco que aparece na nuvem no dia da chuva, assim era o aspecto do resplandor em redor: este era o aspecto da semelhança da glória do Senhor: e, vendo-a eu, caí sobre o meu rosto, e ouvi a voz de quem falava.",
+    "aprendizado": "Diante da glória do Senhor, Ezequiel caiu sobre o rosto e ouviu a voz. Leia Ezequiel 1 e veja a glória."
+  },
+  {
+    "id": "EZK-003",
+    "livro": "Ezequiel",
+    "pergunta": "Quer o povo ouvisse quer não, o que eles saberiam, segundo Deus?",
+    "opcoes": [
+      "Que o cativeiro acabaria no mesmo ano",
+      "Que Ezequiel era rei",
+      "Que esteve no meio deles um profeta"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Ez 2:5",
+    "versiculo": "Ezequiel 2:5",
+    "texto": "E eles, quer ouçam quer deixem de ouvir (porque eles são casa rebelde), saberão, contudo, que esteve no meio deles um profeta.",
+    "aprendizado": "Ezequiel devia falar mesmo à casa rebelde. Leia Ezequiel 2 e veja o chamado do profeta."
+  },
+  {
+    "id": "EZK-004",
+    "livro": "Ezequiel",
+    "pergunta": "Como era o rolo na boca de Ezequiel quando ele o comeu?",
+    "opcoes": [
+      "Doce como o mel",
+      "Duro como pedra",
+      "Amargo como fel"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Ez 3:3",
+    "versiculo": "Ezequiel 3:3",
+    "texto": "E disse-me: Filho do homem, dá de comer ao teu ventre, e enche as tuas entranhas deste rolo que eu te dou. Então o comi, e era na minha boca doce como o mel.",
+    "aprendizado": "Ezequiel comeu o rolo que Deus lhe deu antes de falar ao povo. Leia Ezequiel 3 e veja o que ele recebeu."
+  },
+  {
+    "id": "EZK-005",
+    "livro": "Ezequiel",
+    "pergunta": "Para que Deus deu Ezequiel por atalaia sobre a casa de Israel?",
+    "opcoes": [
+      "Para guardar os muros de Babilônia",
+      "Para ouvir a palavra de Deus e avisar o povo",
+      "Para contar os cativos"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Ez 3:17",
+    "versiculo": "Ezequiel 3:17",
+    "texto": "Filho do homem: Eu te dei por atalaia sobre a casa de Israel; e tu da minha boca ouvirás a palavra, e os avisarás da minha parte.",
+    "aprendizado": "O atalaia ouve da boca de Deus e avisa o povo. Leia Ezequiel 3 e veja a tarefa do atalaia."
+  },
+  {
+    "id": "EZK-006",
+    "livro": "Ezequiel",
+    "pergunta": "Se o atalaia avisa o ímpio e ele não se converte, o que acontece com o atalaia?",
+    "opcoes": [
+      "Ele perde o seu ofício",
+      "Ele responde pelo sangue do ímpio",
+      "Ele livrou a sua alma"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Ez 3:19",
+    "versiculo": "Ezequiel 3:19",
+    "texto": "Porém, se avisares ao ímpio, e ele não se converter da sua impiedade e do seu caminho ímpio, ele morrerá na sua maldade, e tu livraste a tua alma.",
+    "aprendizado": "Se Ezequiel avisasse o ímpio, livraria a sua alma, ainda que o ímpio não se convertesse. Leia Ezequiel 3 e veja."
+  },
+  {
+    "id": "EZK-007",
+    "livro": "Ezequiel",
+    "pergunta": "Em que Deus mandou Ezequiel gravar a cidade de Jerusalém?",
+    "opcoes": [
+      "Num tijolo",
+      "Numa tábua de pedra",
+      "Num rolo de livro"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Ez 4:1",
+    "versiculo": "Ezequiel 4:1",
+    "texto": "Tu pois, ó filho do homem, toma um tijolo, e pô-lo-ás diante de ti, e grava nele a cidade de Jerusalém.",
+    "aprendizado": "Ezequiel devia gravar a cidade de Jerusalém num tijolo. Leia Ezequiel 4 e veja o que faria depois."
+  },
+  {
+    "id": "EZK-008",
+    "livro": "Ezequiel",
+    "pergunta": "Quem devia ser marcado com um sinal na testa, em Jerusalém?",
+    "opcoes": [
+      "Os que moravam perto do templo",
+      "Os que suspiravam e gemiam pelas abominações",
+      "Os que tinham mais riquezas"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Ez 9:4",
+    "versiculo": "Ezequiel 9:4",
+    "texto": "E disse-lhe o Senhor: Passa pelo meio da cidade, pelo meio de Jerusalém, e marca com um sinal as testas dos homens que suspiram e que gemem por causa de todas as abominações que se cometem no meio dela.",
+    "aprendizado": "Receberiam um sinal na testa os que suspiravam e gemiam pelas abominações de Jerusalém. Leia Ezequiel 9 e veja."
+  },
+  {
+    "id": "EZK-009",
+    "livro": "Ezequiel",
+    "pergunta": "O que Deus prometeu tirar e dar ao seu povo espalhado?",
+    "opcoes": [
+      "Tirar a terra e dar ouro",
+      "Tirar o rei e dar um juiz",
+      "Tirar o coração de pedra e dar um coração de carne"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Ez 11:19",
+    "versiculo": "Ezequiel 11:19",
+    "texto": "E lhes darei um mesmo coração, e espírito novo porei dentro deles; e tirarei da sua carne o coração de pedra, e lhes darei um coração de carne;",
+    "aprendizado": "Deus promete um mesmo coração e espírito novo. Leia Ezequiel 11 e veja a promessa aos espalhados."
+  },
+  {
+    "id": "EZK-010",
+    "livro": "Ezequiel",
+    "pergunta": "O povo dizia que a visão de Ezequiel era para muitos dias. O que Deus respondeu?",
+    "opcoes": [
+      "Nenhuma das suas palavras seria mais diferida",
+      "O profeta tinha errado a visão",
+      "A visão só se cumpriria depois de mil anos"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Ez 12:27-28",
+    "versiculo": "Ezequiel 12:27-28",
+    "texto": "27 Filho do homem, eis que os da casa de Israel dizem: A visão que este vê é para muitos dias, e ele profetiza de tempos que estão longe. 28 Portanto dize-lhes: Assim diz o Senhor JEOVÁ: Não será diferida mais alguma das minhas palavras: e a palavra que falei se fará, diz o Senhor JEOVÁ.",
+    "aprendizado": "Nenhuma das palavras do Senhor seria mais diferida, e a palavra falada se faria. Leia Ezequiel 12 e veja."
+  },
+  {
+    "id": "EZK-011",
+    "livro": "Ezequiel",
+    "pergunta": "O que os falsos profetas diziam para enganar o povo?",
+    "opcoes": [
+      "Convertei-vos ao Senhor",
+      "Paz, não havendo paz",
+      "Ai de vós, casa rebelde"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Ez 13:10",
+    "versiculo": "Ezequiel 13:10",
+    "texto": "Porque, sim, porque andam enganando o meu povo, dizendo: Paz, não havendo paz; e um edifica a parede de lodo, e eis que outros a rebocam de cal não adubada;",
+    "aprendizado": "Deus repreende quem anuncia paz que não existe. Leia Ezequiel 13 e veja a parede mal rebocada."
+  },
+  {
+    "id": "EZK-012",
+    "livro": "Ezequiel",
+    "pergunta": "Quais três homens o Senhor cita, dizendo que livrariam só a própria alma pela sua justiça?",
+    "opcoes": [
+      "Moisés, Arão e Samuel",
+      "Abraão, Isaque e Jacó",
+      "Noé, Daniel e Jó"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Ez 14:14",
+    "versiculo": "Ezequiel 14:14",
+    "texto": "Ainda que estivessem no meio dela estes três homens, Noé, Daniel e Jó, eles pela sua justiça livrariam somente a sua alma, diz o Senhor JEOVÁ.",
+    "aprendizado": "Noé, Daniel e Jó livrariam somente a própria alma pela sua justiça. Leia Ezequiel 14 e veja."
+  },
+  {
+    "id": "EZK-013",
+    "livro": "Ezequiel",
+    "pergunta": "Mesmo depois da infidelidade, o que Deus promete estabelecer com Jerusalém?",
+    "opcoes": [
+      "Um concerto eterno",
+      "Um novo rei estrangeiro",
+      "Um muro de ferro"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Ez 16:60",
+    "versiculo": "Ezequiel 16:60",
+    "texto": "Contudo eu me lembrarei do meu concerto contigo nos dias da tua mocidade; e estabelecerei contigo um concerto eterno.",
+    "aprendizado": "Deus se lembra do concerto dos dias da mocidade. Leia Ezequiel 16:59-63 e veja a promessa."
+  },
+  {
+    "id": "EZK-014",
+    "livro": "Ezequiel",
+    "pergunta": "Segundo Deus, o que ele faz com a árvore seca?",
+    "opcoes": [
+      "Deixa como está",
+      "Faz reverdecer",
+      "Corta e lança no fogo"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Ez 17:24",
+    "versiculo": "Ezequiel 17:24",
+    "texto": "Assim saberão todas as árvores do campo que eu, o Senhor, abaixei a árvore alta, alcei a árvore baixa, sequei a árvore verde, e fiz reverdecer a árvore seca: eu, o Senhor, o falei, e o farei.",
+    "aprendizado": "O Senhor abaixa a árvore alta e alça a baixa. Leia Ezequiel 17 e veja o ramo tenro plantado."
+  },
+  {
+    "id": "EZK-015",
+    "livro": "Ezequiel",
+    "pergunta": "Que ditado Deus disse que não seria mais usado em Israel?",
+    "opcoes": [
+      "Quem semeia vento colhe tormenta",
+      "Tal pai, tal filho",
+      "Os pais comeram uvas verdes, e os dentes dos filhos se embotaram"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Ez 18:2-3",
+    "versiculo": "Ezequiel 18:2-3",
+    "texto": "2 Que tendes vós, vós que dizeis esta parábola da terra de Israel, dizendo: Os pais comeram uvas verdes, e os dentes dos filhos se embotaram? 3 Vivo eu, diz o Senhor JEOVÁ, que nunca mais direis esta parábola em Israel.",
+    "aprendizado": "Deus corrige um ditado do povo. Leia Ezequiel 18 e veja por quê."
+  },
+  {
+    "id": "EZK-016",
+    "livro": "Ezequiel",
+    "pergunta": "Segundo Ezequiel 18:20, o filho levará a maldade do pai?",
+    "opcoes": [
+      "Não; a alma que pecar, essa morrerá",
+      "Só se morar na casa do pai",
+      "Sim, até a terceira geração"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Ez 18:20",
+    "versiculo": "Ezequiel 18:20",
+    "texto": "A alma que pecar, essa morrerá: o filho não levará a maldade do pai, nem o pai levará a maldade do filho: a justiça do justo será sobre ele, e a impiedade do ímpio será sobre ele.",
+    "aprendizado": "Cada um responde pelo seu próprio caminho. Leia Ezequiel 18 e veja o que o Senhor ensina."
+  },
+  {
+    "id": "EZK-017",
+    "livro": "Ezequiel",
+    "pergunta": "O que Deus manda a casa de Israel fazer em Ezequiel 18:31?",
+    "opcoes": [
+      "Construir um altar novo",
+      "Fazer um coração novo e um espírito novo",
+      "Mudar para outra terra"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Ez 18:31",
+    "versiculo": "Ezequiel 18:31",
+    "texto": "Lançai de vós todas as vossas transgressões com que transgredistes, e fazei-vos um coração novo e um espírito novo; pois por que razão morreríeis, ó casa de Israel?",
+    "aprendizado": "Deus chama a lançar fora as transgressões e viver. Leia Ezequiel 18 e veja o convite final."
+  },
+  {
+    "id": "EZK-018",
+    "livro": "Ezequiel",
+    "pergunta": "O que Deus buscou entre o povo e não achou?",
+    "opcoes": [
+      "Um rei que tivesse riquezas",
+      "Um sacerdote que soubesse ler",
+      "Um homem que estivesse na brecha por esta terra"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Ez 22:30",
+    "versiculo": "Ezequiel 22:30",
+    "texto": "E busquei de entre eles um homem que estivesse tapando o muro, e estivesse na brecha perante mim por esta terra, para que eu não a destruísse; porém a ninguém achei.",
+    "aprendizado": "Deus buscou alguém que se pusesse na brecha. Leia Ezequiel 22 e veja o que o texto diz."
+  },
+  {
+    "id": "EZK-019",
+    "livro": "Ezequiel",
+    "pergunta": "O que dizia o coração elevado do príncipe de Tiro?",
+    "opcoes": [
+      "Eu sou Deus",
+      "Eu sou servo do Senhor",
+      "Eu sou o menor de todos"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Ez 28:2",
+    "versiculo": "Ezequiel 28:2",
+    "texto": "Filho do homem, dize ao príncipe de Tiro: Assim diz o Senhor JEOVÁ: Porque se eleva o teu coração, e dizes: Eu sou Deus, na cadeira de Deus me assento no meio dos mares (sendo tu homem, e não Deus), e estimas o teu coração como se fora o coração de Deus;",
+    "aprendizado": "O texto lembra que ele era homem, e não Deus. Leia Ezequiel 28 e veja a palavra contra a soberba."
+  },
+  {
+    "id": "EZK-020",
+    "livro": "Ezequiel",
+    "pergunta": "Quando Deus congregar Israel, como o povo habitará na terra?",
+    "opcoes": [
+      "Em tendas, sem plantar",
+      "Seguro, edificando casas e plantando vinhas",
+      "Escondido em cavernas"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Ez 28:26",
+    "versiculo": "Ezequiel 28:26",
+    "texto": "E habitarão nela seguros, e edificarão casas, e plantarão vinhas, e habitarão seguros, quando eu executar juízos contra todos os que roubam nos seus contornos; e saberão que eu sou o Senhor seu Deus.",
+    "aprendizado": "Deus promete segurança ao povo reunido. Leia Ezequiel 28 e veja a promessa a Israel."
+  },
+  {
+    "id": "EZK-021",
+    "livro": "Ezequiel",
+    "pergunta": "Em que o Senhor diz que não tem prazer?",
+    "opcoes": [
+      "Nos cânticos do povo",
+      "Nas ofertas voluntárias",
+      "Na morte do ímpio"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Ez 33:11",
+    "versiculo": "Ezequiel 33:11",
+    "texto": "Dize-lhes: Vivo eu, diz o Senhor JEOVÁ, que não tenho prazer na morte do ímpio, mas que o ímpio se converta do seu caminho, e viva: convertei-vos, convertei-vos dos vossos maus caminhos; pois por que razão morrereis, ó casa de Israel?",
+    "aprendizado": "Deus quer que o ímpio se converta do seu caminho e viva. Leia Ezequiel 33 e veja o chamado."
+  },
+  {
+    "id": "EZK-022",
+    "livro": "Ezequiel",
+    "pergunta": "Como o povo tratava as palavras de Ezequiel?",
+    "opcoes": [
+      "Ouviam, mas não as punham por obra",
+      "Fugiam para não ouvir",
+      "Escreviam e guardavam todas"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Ez 33:32",
+    "versiculo": "Ezequiel 33:32",
+    "texto": "E eis que tu lhe és como uma canção de amores, de quem tem voz suave, e que bem tange; porque ouvem as tuas palavras, mas não as põem por obra.",
+    "aprendizado": "O povo ouvia as palavras de Ezequiel, mas não as punha por obra. Leia Ezequiel 33 e veja."
+  },
+  {
+    "id": "EZK-023",
+    "livro": "Ezequiel",
+    "pergunta": "O que Deus promete fazer com a ovelha perdida?",
+    "opcoes": [
+      "Deixá-la no deserto",
+      "Buscá-la",
+      "Vendê-la"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Ez 34:16",
+    "versiculo": "Ezequiel 34:16",
+    "texto": "A perdida buscarei, e a desgarrada tornarei a trazer, e a quebrada atarei, e a enferma fortalecerei; mas a gorda e a forte destruirei; apascentá-las-ei com juízo.",
+    "aprendizado": "O Senhor mesmo busca, traz, ata e fortalece as suas ovelhas. Leia Ezequiel 34 e veja o cuidado de Deus."
+  },
+  {
+    "id": "EZK-024",
+    "livro": "Ezequiel",
+    "pergunta": "Segundo Ezequiel 36, o que dirão da terra que estava assolada?",
+    "opcoes": [
+      "Ficou como deserto para sempre",
+      "Ficou como o mar Morto",
+      "Ficou como jardim do Éden"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Ez 36:35",
+    "versiculo": "Ezequiel 36:35",
+    "texto": "E dirão: Esta terra assolada ficou como jardim do Éden; e as cidades solitárias, e assoladas, e destruídas, estão fortalecidas e habitadas.",
+    "aprendizado": "Deus restaura o que estava destruído. Leia Ezequiel 36 e veja a promessa de restauração."
+  },
+  {
+    "id": "EZK-025",
+    "livro": "Ezequiel",
+    "pergunta": "Quando Deus perguntou se os ossos secos viveriam, o que Ezequiel respondeu?",
+    "opcoes": [
+      "Senhor JEOVÁ, tu o sabes",
+      "Não, estão secos demais",
+      "Sim, eu os farei viver"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Ez 37:3",
+    "versiculo": "Ezequiel 37:3",
+    "texto": "E me disse: Filho do homem, acaso viverão estes ossos? E eu disse: Senhor JEOVÁ, tu o sabes.",
+    "aprendizado": "Ezequiel deixou a resposta com Deus. Leia Ezequiel 37 e veja o vale de ossos secos."
+  },
+  {
+    "id": "EZK-026",
+    "livro": "Ezequiel",
+    "pergunta": "Segundo Deus, quem eram os ossos secos do vale?",
+    "opcoes": [
+      "Os profetas antigos",
+      "Toda a casa de Israel",
+      "Os inimigos de Babilônia"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Ez 37:11",
+    "versiculo": "Ezequiel 37:11",
+    "texto": "Então me disse: Filho do homem, estes ossos são toda a casa de Israel: eis que dizem: Os nossos ossos se secaram, e pereceu a nossa esperança: nós estamos cortados.",
+    "aprendizado": "O povo dizia que a esperança tinha perecido, mas Deus prometeu vida. Leia Ezequiel 37 e veja a promessa."
+  },
+  {
+    "id": "EZK-027",
+    "livro": "Ezequiel",
+    "pergunta": "O que aconteceu com os dois paus, de Judá e de José, na mão de Ezequiel?",
+    "opcoes": [
+      "Foram quebrados ao meio",
+      "Foram queimados no fogo",
+      "Foram unidos e se tornaram um só pau"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Ez 37:16-17",
+    "versiculo": "Ezequiel 37:16-17",
+    "texto": "16 Tu, pois, ó filho do homem, toma um pau, e escreve nele: A Judá e aos filhos de Israel, seus companheiros. E toma outro pau, e escreve nele: A José, o pau de Efraim, e de toda a casa de Israel, seus companheiros. 17 E ajunta um ao outro, para que sejam um pau; e serão unidos na tua mão.",
+    "aprendizado": "Deus promete fazer do povo uma só nação. Leia Ezequiel 37 e veja os dois paus."
+  },
+  {
+    "id": "EZK-028",
+    "livro": "Ezequiel",
+    "pergunta": "Como era a voz da glória do Deus de Israel que vinha do oriente?",
+    "opcoes": [
+      "Como a voz de muitas águas",
+      "Como o som de uma harpa",
+      "Como um sussurro suave"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Ez 43:2",
+    "versiculo": "Ezequiel 43:2",
+    "texto": "E eis que a glória do Deus de Israel vinha do caminho do oriente; e a sua voz era como a voz de muitas águas, e a terra resplandeceu por causa da sua glória.",
+    "aprendizado": "A glória do Senhor volta e enche o templo. Leia Ezequiel 43 e veja a glória voltar."
+  },
+  {
+    "id": "EZK-029",
+    "livro": "Ezequiel",
+    "pergunta": "Para que serviria a folha das árvores junto ao rio que saía do santuário?",
+    "opcoes": [
+      "De vestido",
+      "De remédio",
+      "De lenha"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Ez 47:12",
+    "versiculo": "Ezequiel 47:12",
+    "texto": "E junto ao ribeiro, à sua borda, de uma e de outra banda, subirá toda a sorte de árvore que dá fruto para se comer: não cairá a sua folha, nem perecerá o seu fruto: nos seus meses produzirá novos frutos, porque as suas águas saem do santuário; e o seu fruto servirá de comida e a sua folha de remédio.",
+    "aprendizado": "Onde chegam as águas do santuário há vida e fruto. Leia Ezequiel 47 e veja o rio que sai do templo."
+  },
+  {
+    "id": "EZK-030",
+    "livro": "Ezequiel",
+    "pergunta": "Qual será o nome da cidade, no fim do livro de Ezequiel?",
+    "opcoes": [
+      "Nova Babilônia",
+      "Cidade do grande rei",
+      "O Senhor está ali"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Ez 48:35",
+    "versiculo": "Ezequiel 48:35",
+    "texto": "Dezoito mil medidas em redor; e o nome da cidade desde aquele dia será: O Senhor está ali.",
+    "aprendizado": "O livro termina com a presença do Senhor. Leia Ezequiel 48 e veja o nome da cidade."
+  }
+]

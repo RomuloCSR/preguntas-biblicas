@@ -1,0 +1,182 @@
+[
+  {
+    "id": "2PE-001",
+    "livro": "2 Pedro",
+    "pergunta": "Como se apresenta o autor da segunda carta de Pedro?",
+    "opcoes": [
+      "Tiago, irmão do Senhor",
+      "João, o ancião",
+      "Simão Pedro, servo e apóstolo de Jesus Cristo"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 2Pe 1:1",
+    "versiculo": "2 Pedro 1:1",
+    "texto": "Simão Pedro, servo e apóstolo de Jesus Cristo, aos que conosco alcançaram fé igualmente preciosa pela justiça do nosso Deus e Salvador Jesus Cristo:",
+    "aprendizado": "Leia 2 Pedro 1 e veja a quem a carta foi escrita."
+  },
+  {
+    "id": "2PE-002",
+    "livro": "2 Pedro",
+    "pergunta": "Segundo Pedro, o que acrescentar primeiro à fé?",
+    "opcoes": [
+      "A riqueza",
+      "A fama",
+      "A virtude"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 2Pe 1:5",
+    "versiculo": "2 Pedro 1:5",
+    "texto": "E vós também, pondo nisto mesmo toda a diligência, acrescentai à vossa fé a virtude, e à virtude a ciência,",
+    "aprendizado": "Leia 2 Pedro 1 e veja o que Pedro manda acrescentar à fé."
+  },
+  {
+    "id": "2PE-003",
+    "livro": "2 Pedro",
+    "pergunta": "O que Pedro diz que brevemente havia de deixar?",
+    "opcoes": [
+      "Este seu tabernáculo",
+      "A cidade de Roma",
+      "O seu barco"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 2Pe 1:14",
+    "versiculo": "2 Pedro 1:14",
+    "texto": "Sabendo que brevemente hei de deixar este meu tabernáculo, como também nosso Senhor Jesus Cristo já mo tem revelado.",
+    "aprendizado": "Leia 2 Pedro 1 e veja o que Pedro queria que lembrassem."
+  },
+  {
+    "id": "2PE-004",
+    "livro": "2 Pedro",
+    "pergunta": "Onde Pedro estava com Jesus quando ouviu a voz enviada do céu?",
+    "opcoes": [
+      "No mar da Galileia",
+      "No templo",
+      "No monte santo"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 2Pe 1:17-18",
+    "versiculo": "2 Pedro 1:17-18",
+    "texto": "17 Porque recebeu de Deus Pai honra e glória, quando da magnífica glória lhe foi enviada uma tal voz: Este é o meu Filho amado, em quem me tenho comprazido. 18 E ouvimos esta voz enviada do céu, estando nós com ele no monte santo;",
+    "aprendizado": "Leia 2 Pedro 1 e veja o que Pedro viu da majestade de Jesus."
+  },
+  {
+    "id": "2PE-005",
+    "livro": "2 Pedro",
+    "pergunta": "Como falaram os homens santos de Deus?",
+    "opcoes": [
+      "Inspirados pelo Espírito Santo",
+      "Pela sua própria sabedoria",
+      "Seguindo sonhos da noite"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 2Pe 1:21",
+    "versiculo": "2 Pedro 1:21",
+    "texto": "Porque a profecia não foi antigamente produzida por vontade de homem algum, mas os homens santos de Deus falaram inspirados pelo Espírito Santo.",
+    "aprendizado": "Leia 2 Pedro 1 e veja a firme palavra dos profetas."
+  },
+  {
+    "id": "2PE-006",
+    "livro": "2 Pedro",
+    "pergunta": "Quem Deus guardou, como pregoeiro da justiça, quando trouxe o dilúvio?",
+    "opcoes": [
+      "Ló",
+      "Noé",
+      "Abraão"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 2Pe 2:5",
+    "versiculo": "2 Pedro 2:5",
+    "texto": "E não perdoou ao mundo antigo, mas guardou a Noé, oitavo pregoeiro da justiça, trazendo o dilúvio sobre o mundo dos ímpios;",
+    "aprendizado": "Leia 2 Pedro 2 e veja como o Senhor sabe livrar os piedosos."
+  },
+  {
+    "id": "2PE-007",
+    "livro": "2 Pedro",
+    "pergunta": "Por que o justo Ló afligia a sua alma todos os dias?",
+    "opcoes": [
+      "Porque era pobre",
+      "Porque estava doente",
+      "Vendo e ouvindo as obras injustas"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 2Pe 2:7-8",
+    "versiculo": "2 Pedro 2:7-8",
+    "texto": "7 E livrou o justo Ló, enfadado da vida dissoluta dos homens abomináveis 8 (Porque este justo, habitando entre eles, afligia todos os dias a sua alma justa, vendo e ouvindo suas obras injustas);",
+    "aprendizado": "Leia 2 Pedro 2 e veja como Deus livrou o justo Ló."
+  },
+  {
+    "id": "2PE-008",
+    "livro": "2 Pedro",
+    "pergunta": "Que profeta foi repreendido por um animal que falou com voz humana?",
+    "opcoes": [
+      "Jonas",
+      "Balaão",
+      "Elias"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 2Pe 2:15-16",
+    "versiculo": "2 Pedro 2:15-16",
+    "texto": "15 Os quais, deixando o caminho direito, erraram seguindo o caminho de Balaão, filho de Bosor, que amou o galardão da injustiça; 16 Porém teve a repreensão da sua transgressão; o mudo animal do jugo, falando com voz humana, impediu a loucura do profeta.",
+    "aprendizado": "Leia 2 Pedro 2 e veja o caminho que os falsos doutores seguem."
+  },
+  {
+    "id": "2PE-009",
+    "livro": "2 Pedro",
+    "pergunta": "O que diriam os escarnecedores dos últimos dias?",
+    "opcoes": [
+      "Bendito o que vem",
+      "Onde está a promessa da sua vinda?",
+      "Já vimos o Senhor"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 2Pe 3:3-4",
+    "versiculo": "2 Pedro 3:3-4",
+    "texto": "3 Sabendo primeiro isto: que nos últimos dias virão escarnecedores, andando segundo as suas próprias concupiscências, 4 E dizendo: Onde está a promessa da sua vinda? porque desde que os pais dormiram todas as coisas permanecem como desde o princípio da criação.",
+    "aprendizado": "Leia 2 Pedro 3 e veja o que eles voluntariamente ignoram."
+  },
+  {
+    "id": "2PE-010",
+    "livro": "2 Pedro",
+    "pergunta": "Para com o Senhor, um dia é como quanto tempo?",
+    "opcoes": [
+      "Como um mês",
+      "Como mil anos",
+      "Como cem anos"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 2Pe 3:8",
+    "versiculo": "2 Pedro 3:8",
+    "texto": "Porém, amados, não ignoreis uma coisa: que um dia para com o Senhor é como mil anos, e mil anos como um dia.",
+    "aprendizado": "Leia 2 Pedro 3 e veja por que o Senhor é longânimo."
+  },
+  {
+    "id": "2PE-011",
+    "livro": "2 Pedro",
+    "pergunta": "Por que o Senhor é longânimo para conosco?",
+    "opcoes": [
+      "Porque não quer que alguns se percam, mas que todos venham a arrepender-se",
+      "Porque esqueceu",
+      "Porque está longe"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 2Pe 3:9",
+    "versiculo": "2 Pedro 3:9",
+    "texto": "O Senhor não retarda a sua promessa, como alguns a têm por tardia; mas é longânimo para conosco, não querendo que alguns se percam, senão que todos venham a arrepender-se.",
+    "aprendizado": "Leia 2 Pedro 3 e veja a paciência do Senhor."
+  },
+  {
+    "id": "2PE-012",
+    "livro": "2 Pedro",
+    "pergunta": "Em que Pedro manda crescer no fim da carta?",
+    "opcoes": [
+      "Na graça e conhecimento de nosso Senhor e Salvador Jesus Cristo",
+      "Nas riquezas",
+      "Em fama entre os homens"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 2Pe 3:18",
+    "versiculo": "2 Pedro 3:18",
+    "texto": "Antes crescei na graça e conhecimento de nosso Senhor e Salvador, Jesus Cristo. A ele seja a glória, assim agora, como no dia da eternidade. Amém.",
+    "aprendizado": "Leia 2 Pedro 3 e veja como guardar a firmeza."
+  }
+]

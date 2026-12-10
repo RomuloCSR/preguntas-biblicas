@@ -1,0 +1,182 @@
+[
+  {
+    "id": "JAS-001",
+    "livro": "Tiago",
+    "pergunta": "A quem Tiago escreve a sua carta?",
+    "opcoes": [
+      "Às doze tribos que andam dispersas",
+      "À igreja em Roma",
+      "A Timóteo"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Tg 1:1",
+    "versiculo": "Tiago 1:1",
+    "texto": "Tiago, servo de Deus, e do Senhor Jesus Cristo, às doze tribos que andam dispersas, saúde.",
+    "aprendizado": "Leia Tiago 1 e veja a saudação de Tiago."
+  },
+  {
+    "id": "JAS-002",
+    "livro": "Tiago",
+    "pergunta": "Se alguém tem falta de sabedoria, o que deve fazer?",
+    "opcoes": [
+      "Comprá-la dos sábios",
+      "Pedi-la a Deus",
+      "Esperar a velhice"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Tg 1:5",
+    "versiculo": "Tiago 1:5",
+    "texto": "E, se algum de vós tem falta de sabedoria, peça-a a Deus, que a todos dá liberalmente, e o não lança em rosto, e ser-lhe-á dada.",
+    "aprendizado": "Leia Tiago 1 e veja como Deus dá a todos liberalmente."
+  },
+  {
+    "id": "JAS-003",
+    "livro": "Tiago",
+    "pergunta": "Com que se parece o que pede duvidando?",
+    "opcoes": [
+      "Com a rocha firme",
+      "Com a onda do mar levada pelo vento",
+      "Com a árvore plantada"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Tg 1:6",
+    "versiculo": "Tiago 1:6",
+    "texto": "Porém peça-a com fé, não duvidando; porque o que duvida é semelhante à onda do mar, que é levada pelo vento, e lançada de uma para outra parte.",
+    "aprendizado": "Leia Tiago 1 e veja como pedir com fé."
+  },
+  {
+    "id": "JAS-004",
+    "livro": "Tiago",
+    "pergunta": "O que receberá o varão que sofre a tentação, quando for provado?",
+    "opcoes": [
+      "A coroa da vida",
+      "Uma grande riqueza",
+      "Um lugar no templo"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Tg 1:12",
+    "versiculo": "Tiago 1:12",
+    "texto": "Bem-aventurado o varão que sofre a tentação; porque, quando for provado, receberá a coroa da vida, a qual o Senhor tem prometido aos que o amam.",
+    "aprendizado": "Leia Tiago 1 e veja a promessa aos que amam o Senhor."
+  },
+  {
+    "id": "JAS-005",
+    "livro": "Tiago",
+    "pergunta": "Como cada um é tentado, segundo Tiago?",
+    "opcoes": [
+      "Atraído e engodado pela sua própria concupiscência",
+      "Pelo próprio Deus",
+      "Pelos anjos do céu"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Tg 1:14",
+    "versiculo": "Tiago 1:14",
+    "texto": "Porém cada um é tentado, quando atraído e engodado pela sua própria concupiscência.",
+    "aprendizado": "Leia Tiago 1 e veja de onde vem toda a boa dádiva."
+  },
+  {
+    "id": "JAS-006",
+    "livro": "Tiago",
+    "pergunta": "Devemos ser obradores da palavra, e não somente o quê?",
+    "opcoes": [
+      "Mestres",
+      "Leitores",
+      "Ouvintes"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Tg 1:22",
+    "versiculo": "Tiago 1:22",
+    "texto": "E sede obradores da palavra, e não somente ouvintes, enganando-vos com falsos discursos.",
+    "aprendizado": "Leia Tiago 1 e veja a comparação do homem diante do espelho."
+  },
+  {
+    "id": "JAS-007",
+    "livro": "Tiago",
+    "pergunta": "O que é a religião pura e imaculada para com Deus?",
+    "opcoes": [
+      "Ter o lugar de honra no ajuntamento",
+      "Visitar os órfãos e as viúvas e guardar-se imaculado do mundo",
+      "Fazer longas orações em público"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Tg 1:27",
+    "versiculo": "Tiago 1:27",
+    "texto": "A religião pura e imaculada para com Deus o Pai é esta: Visitar os órfãos e as viúvas nas suas tribulações, e guardar-se imaculado do mundo.",
+    "aprendizado": "Leia Tiago 1 e veja o que torna a religião vã."
+  },
+  {
+    "id": "JAS-008",
+    "livro": "Tiago",
+    "pergunta": "Que erro Tiago aponta em dar lugar de honra ao rico e desprezar o pobre?",
+    "opcoes": [
+      "Ser generoso",
+      "Ser humilde",
+      "Fazer acepção de pessoas"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Tg 2:9",
+    "versiculo": "Tiago 2:9",
+    "texto": "Porém, se fazeis acepção de pessoas, cometeis pecado, e sois redarguidos pela lei como transgressores.",
+    "aprendizado": "Leia Tiago 2 e veja a lei real: amarás a teu próximo."
+  },
+  {
+    "id": "JAS-009",
+    "livro": "Tiago",
+    "pergunta": "Como está a fé que não tem as obras?",
+    "opcoes": [
+      "Mais forte",
+      "Perfeita",
+      "Morta em si mesma"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Tg 2:17",
+    "versiculo": "Tiago 2:17",
+    "texto": "Assim também a fé, se não tiver as obras, está morta em si mesma.",
+    "aprendizado": "Leia Tiago 2 e veja a fé mostrada pelas obras."
+  },
+  {
+    "id": "JAS-010",
+    "livro": "Tiago",
+    "pergunta": "Que exemplo Tiago usa para dizer que da mesma boca não convém sair bênção e maldição?",
+    "opcoes": [
+      "O navio no mar",
+      "A fonte que não deita água doce e amargosa",
+      "O lavrador que espera a chuva"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Tg 3:10-11",
+    "versiculo": "Tiago 3:10-11",
+    "texto": "10 De uma mesma boca procede bênção e maldição. Meus irmãos, não convém que isto se faça assim. 11 Acaso deita alguma fonte de um mesmo manancial água doce e água amargosa?",
+    "aprendizado": "Leia Tiago 3 e veja como guardar a língua."
+  },
+  {
+    "id": "JAS-011",
+    "livro": "Tiago",
+    "pergunta": "O que é a nossa vida, segundo Tiago?",
+    "opcoes": [
+      "Um vapor que aparece por um pouco",
+      "Uma rocha que não se move",
+      "Um rio que nunca seca"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Tg 4:14",
+    "versiculo": "Tiago 4:14",
+    "texto": "Digo-vos que não sabeis o que acontecerá amanhã. Porque, que é a vossa vida? É um vapor que aparece por um pouco, e depois se desvanece.",
+    "aprendizado": "Leia Tiago 4 e veja por que dizer: se o Senhor quiser."
+  },
+  {
+    "id": "JAS-012",
+    "livro": "Tiago",
+    "pergunta": "Quem orou para que não chovesse, e não choveu sobre a terra?",
+    "opcoes": [
+      "Moisés",
+      "Jó",
+      "Elias"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Tg 5:17",
+    "versiculo": "Tiago 5:17",
+    "texto": "Elias era homem sujeito às mesmas paixões que nós, e, orando, pediu que não chovesse, e, por três anos e seis meses, não choveu sobre a terra.",
+    "aprendizado": "Leia Tiago 5 e veja a força da oração do justo."
+  }
+]

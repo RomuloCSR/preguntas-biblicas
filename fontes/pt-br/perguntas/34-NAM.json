@@ -1,0 +1,182 @@
+[
+  {
+    "id": "NAM-001",
+    "livro": "Naum",
+    "pergunta": "Contra qual cidade é a carga do livro de Naum?",
+    "opcoes": [
+      "Babilônia",
+      "Nínive",
+      "Samaria"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Na 1:1",
+    "versiculo": "Naum 1:1",
+    "texto": "Carga de Nínive. Livro da visão de Naum, o elcoshita.",
+    "aprendizado": "O livro é a visão de Naum. Leia Naum 1 e veja o que ele diz do Senhor."
+  },
+  {
+    "id": "NAM-002",
+    "livro": "Naum",
+    "pergunta": "Como Naum é chamado no primeiro versículo do livro?",
+    "opcoes": [
+      "O elcoshita",
+      "O morastita",
+      "O tisbita"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Na 1:1",
+    "versiculo": "Naum 1:1",
+    "texto": "Carga de Nínive. Livro da visão de Naum, o elcoshita.",
+    "aprendizado": "Naum 1:1 apresenta o profeta e a sua visão. Leia Naum 1 e veja como o livro começa."
+  },
+  {
+    "id": "NAM-003",
+    "livro": "Naum",
+    "pergunta": "Segundo Naum 1:3, como o Senhor é para irar-se?",
+    "opcoes": [
+      "Apressado em irar-se",
+      "Indiferente ao culpado",
+      "Tardio em irar-se, porém grande em força"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Na 1:3",
+    "versiculo": "Naum 1:3",
+    "texto": "O Senhor é tardio em irar-se, porém grande em força, e ao culpado não tem por inocente: o Senhor, cujo caminho é na tormenta, e na tempestade, e as nuvens são o pó dos seus pés.",
+    "aprendizado": "O Senhor não tem o culpado por inocente. Leia Naum 1 e veja a grandeza do Senhor."
+  },
+  {
+    "id": "NAM-004",
+    "livro": "Naum",
+    "pergunta": "O que o Senhor faz com o mar, segundo Naum 1:4?",
+    "opcoes": [
+      "Enche-o de peixes",
+      "Repreende-o e o faz secar",
+      "Esconde-se nele"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Na 1:4",
+    "versiculo": "Naum 1:4",
+    "texto": "Ele repreende ao mar, e o faz secar, e esgota todos os rios: desfalecem Basan e Carmelo, e a flor do Líbano se murchou.",
+    "aprendizado": "Diante do Senhor desfalecem Basan e Carmelo. Leia Naum 1 e veja o seu poder."
+  },
+  {
+    "id": "NAM-005",
+    "livro": "Naum",
+    "pergunta": "O que fazem os montes perante o Senhor?",
+    "opcoes": [
+      "Tremem",
+      "Cantam",
+      "Florescem"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Na 1:5",
+    "versiculo": "Naum 1:5",
+    "texto": "Os montes tremem perante ele, e os outeiros se derretem; e a terra se levanta na sua presença; e o mundo, e todos os que nele habitam.",
+    "aprendizado": "Os outeiros se derretem na presença dele. Leia Naum 1 e veja quem pode parar diante dele."
+  },
+  {
+    "id": "NAM-006",
+    "livro": "Naum",
+    "pergunta": "Segundo Naum 1:7, a quem o Senhor conhece?",
+    "opcoes": [
+      "Aos que têm muitos bens",
+      "Aos que moram em fortalezas",
+      "Aos que confiam nele"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Na 1:7",
+    "versiculo": "Naum 1:7",
+    "texto": "O Senhor é bom, ele serve de fortaleza no dia da angústia, e conhece aos que confiam nele.",
+    "aprendizado": "O Senhor é bom e fortaleza no dia da angústia. Leia Naum 1 e veja este versículo de consolo."
+  },
+  {
+    "id": "NAM-007",
+    "livro": "Naum",
+    "pergunta": "O que o Senhor promete quebrar de sobre o seu povo?",
+    "opcoes": [
+      "As suas vinhas",
+      "O jugo, e romper os seus laços",
+      "Os seus altares"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Na 1:13",
+    "versiculo": "Naum 1:13",
+    "texto": "Mas agora quebrarei o seu jugo de sobre ti, e romperei os teus laços.",
+    "aprendizado": "O Senhor diz: não te afligirei mais. Leia Naum 1 e veja a boa nova que vem depois."
+  },
+  {
+    "id": "NAM-008",
+    "livro": "Naum",
+    "pergunta": "O que se vê sobre os montes em Naum 1:15?",
+    "opcoes": [
+      "Os pés do que traz as boas novas e anuncia a paz",
+      "Um exército de cavaleiros",
+      "Fogo e fumaça"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Na 1:15",
+    "versiculo": "Naum 1:15",
+    "texto": "Eis que sobre os montes os pés do que traz as boas novas, do que anuncia a paz! celebra as tuas festas, ó Judá, cumpre os teus votos, porque o ímpio não tornará mais a passar por ti: ele é inteiramente exterminado.",
+    "aprendizado": "Judá é chamado a celebrar as festas e cumprir os votos. Leia Naum 1 e veja esta notícia."
+  },
+  {
+    "id": "NAM-009",
+    "livro": "Naum",
+    "pergunta": "O que o Senhor tornará, segundo Naum 2:2?",
+    "opcoes": [
+      "As riquezas de Nínive a Judá",
+      "O trono da Assíria a Davi",
+      "A excelência de Jacó como a excelência de Israel"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Na 2:2",
+    "versiculo": "Naum 2:2",
+    "texto": "Porque o Senhor tornará a excelência de Jacó como a excelência de Israel; porque os que despejam os vazaram, e corromperam os seus sarmentos.",
+    "aprendizado": "Os que despejam tinham vazado o povo. Leia Naum 2 e veja o que o Senhor promete."
+  },
+  {
+    "id": "NAM-010",
+    "livro": "Naum",
+    "pergunta": "Com que Naum compara Nínive desde que existiu?",
+    "opcoes": [
+      "Com uma torre de marfim",
+      "Com um tanque de águas",
+      "Com um jardim fechado"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Na 2:8",
+    "versiculo": "Naum 2:8",
+    "texto": "Nínive desde que existiu tem sido como um tanque de águas, porém elas agora fogem. Parai, parai, clamar-se-á; mas ninguém olhará para trás.",
+    "aprendizado": "As águas daquele tanque agora fogem. Leia Naum 2 e veja o que se clamaria."
+  },
+  {
+    "id": "NAM-011",
+    "livro": "Naum",
+    "pergunta": "Com que são comparadas as fortalezas de Nínive em Naum 3:12?",
+    "opcoes": [
+      "Com figueiras com figos temporãos",
+      "Com montes de bronze",
+      "Com rochas firmes"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Na 3:12",
+    "versiculo": "Naum 3:12",
+    "texto": "Todas as tuas fortalezas serão como figueiras com figos temporãos; se se sacodem, caem na boca do que os há de comer.",
+    "aprendizado": "Se as sacodem, os figos caem na boca de quem os come. Leia Naum 3 e veja esta imagem."
+  },
+  {
+    "id": "NAM-012",
+    "livro": "Naum",
+    "pergunta": "Com que são comparados os coroados de Nínive em Naum 3:17?",
+    "opcoes": [
+      "Com os leões",
+      "Com as águias",
+      "Com os gafanhotos"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Na 3:17",
+    "versiculo": "Naum 3:17",
+    "texto": "Os teus coroados são como os gafanhotos, e os teus chefes como os gafanhotos grandes, que se acampam nas sebes nos dias de frio; em subindo o sol voam, de modo que não se conhece mais o lugar onde estiveram.",
+    "aprendizado": "Em subindo o sol, voam, e não se conhece o lugar onde estiveram. Leia Naum 3 e veja."
+  }
+]

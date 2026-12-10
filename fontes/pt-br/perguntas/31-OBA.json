@@ -1,0 +1,92 @@
+[
+  {
+    "id": "OBA-001",
+    "livro": "Obadias",
+    "pergunta": "A quem é dirigida a visão de Obadias?",
+    "opcoes": [
+      "A Edom",
+      "A Nínive",
+      "A Babilônia"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Ob 1:1",
+    "versiculo": "Obadias 1:1",
+    "texto": "Visão de Obadias: Assim diz o Senhor JEOVÁ a Edom: Temos ouvido a pregação do Senhor, e foi enviado entre as nações um embaixador; levantai-vos, e levantemo-nos contra ela para a guerra.",
+    "aprendizado": "Assim diz o Senhor JEOVÁ a Edom. Leia Obadias 1 e veja a mensagem a Edom."
+  },
+  {
+    "id": "OBA-002",
+    "livro": "Obadias",
+    "pergunta": "O que enganou Edom, segundo Obadias 1:3?",
+    "opcoes": [
+      "Os seus profetas",
+      "A soberba do seu coração",
+      "Os seus inimigos"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Ob 1:3",
+    "versiculo": "Obadias 1:3",
+    "texto": "A soberba do teu coração te enganou, como o que habita nas fendas das rochas, na sua alta morada, que diz no seu coração: Quem me derribará em terra?",
+    "aprendizado": "A soberba engana quem se acha seguro. Leia Obadias 1 e veja o aviso."
+  },
+  {
+    "id": "OBA-003",
+    "livro": "Obadias",
+    "pergunta": "Mesmo que Edom pusesse o ninho entre as estrelas, o que o Senhor diz?",
+    "opcoes": [
+      "Ali estarás seguro",
+      "Ali te deixarei",
+      "Dali te derribarei"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Ob 1:4",
+    "versiculo": "Obadias 1:4",
+    "texto": "Se te elevares como águia, e puseres o teu ninho entre as estrelas, dali te derribarei, diz o Senhor.",
+    "aprendizado": "Ainda que Edom pusesse o ninho entre as estrelas, o Senhor disse que dali o derribaria. Leia Obadias 1 e veja."
+  },
+  {
+    "id": "OBA-004",
+    "livro": "Obadias",
+    "pergunta": "Por causa de que a confusão cobriria Edom?",
+    "opcoes": [
+      "Da violência feita a seu irmão Jacó",
+      "Da sua pobreza",
+      "Da falta de chuva"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Ob 1:10",
+    "versiculo": "Obadias 1:10",
+    "texto": "Por causa da violência feita a teu irmão Jacó, cobrir-te-á a confusão, e serás exterminado para sempre.",
+    "aprendizado": "Deus viu o mal feito ao irmão. Leia Obadias 1 e veja o que Edom não devia fazer."
+  },
+  {
+    "id": "OBA-005",
+    "livro": "Obadias",
+    "pergunta": "Segundo Obadias 1:15, o que se fará com Edom?",
+    "opcoes": [
+      "Serás perdoado sem mudança",
+      "Como tu fizeste, assim se fará contigo",
+      "Serás o maior das nações"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Ob 1:15",
+    "versiculo": "Obadias 1:15",
+    "texto": "Porque o dia do Senhor está perto, sobre todas as nações: como tu fizeste, assim se fará contigo: a tua recompensa tornará sobre a tua cabeça.",
+    "aprendizado": "O dia do Senhor está perto sobre todas as nações. Leia Obadias 1 e veja o aviso."
+  },
+  {
+    "id": "OBA-006",
+    "livro": "Obadias",
+    "pergunta": "O que haverá no monte de Sião, segundo Obadias 1:17?",
+    "opcoes": [
+      "Desolação",
+      "Guerra sem fim",
+      "Livramento"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Ob 1:17",
+    "versiculo": "Obadias 1:17",
+    "texto": "Porém no monte de Sião haverá livramento; e ele será santidade; e os da casa de Jacó possuirão as suas herdades.",
+    "aprendizado": "O livro termina dizendo que o reino será do Senhor. Leia Obadias 1 e veja a promessa."
+  }
+]

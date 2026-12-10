@@ -1,0 +1,452 @@
+[
+  {
+    "id": "JOS-001",
+    "livro": "Josué",
+    "pergunta": "O que Josué devia fazer com o livro da lei, segundo o Senhor?",
+    "opcoes": [
+      "Lê-lo uma vez por ano",
+      "Guardá-lo só para os sacerdotes",
+      "Meditar nele dia e noite"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Js 1:8",
+    "versiculo": "Josué 1:8",
+    "texto": "Não se aparte da tua boca o livro desta lei; antes medita nele dia e noite, para que tenhas cuidado de fazer conforme a tudo quanto nele está escrito; porque então farás prosperar o teu caminho, e então prudentemente te conduzirás.",
+    "aprendizado": "Leia Josué 1 e veja o que o Senhor prometeu a quem medita na sua lei."
+  },
+  {
+    "id": "JOS-002",
+    "livro": "Josué",
+    "pergunta": "Por que Josué não devia ter medo, segundo o Senhor?",
+    "opcoes": [
+      "Porque o seu exército era maior",
+      "Porque Canaã estava sem defesa",
+      "Porque o Senhor seu Deus era com ele"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Js 1:9",
+    "versiculo": "Josué 1:9",
+    "texto": "Não to mandei eu? esforça-te, e tem bom ânimo; não pasmes, nem te espantes: porque o Senhor teu Deus é contigo, por onde quer que andares.",
+    "aprendizado": "Leia Josué 1 e veja como o Senhor mandou Josué esforçar-se e ter bom ânimo."
+  },
+  {
+    "id": "JOS-003",
+    "livro": "Josué",
+    "pergunta": "O que Raabe disse sobre o Senhor aos espias?",
+    "opcoes": [
+      "Que ele era igual aos deuses de Jericó",
+      "Que ele é Deus em cima nos céus e em baixo na terra",
+      "Que ele era deus só do deserto"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Js 2:11",
+    "versiculo": "Josué 2:11",
+    "texto": "O que ouvindo, desmaiou o nosso coração, e em ninguém mais há ânimo algum, por causa da vossa presença: porque o Senhor vosso Deus é Deus em cima nos céus e em baixo na terra.",
+    "aprendizado": "Leia Josué 2 e veja como Raabe recebeu os espias e falou do Senhor."
+  },
+  {
+    "id": "JOS-004",
+    "livro": "Josué",
+    "pergunta": "Que sinal Raabe devia atar à janela?",
+    "opcoes": [
+      "Um ramo de oliveira",
+      "Um cordão de fio de escarlata",
+      "Um pano branco"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Js 2:18",
+    "versiculo": "Josué 2:18",
+    "texto": "Eis que, vindo nós à terra, atarás este cordão de fio de escarlata à janela por onde nos fizeste descer; e recolherás em casa contigo a teu pai, e a tua mãe, e a teus irmãos e a toda a família de teu pai.",
+    "aprendizado": "Leia Josué 2 e veja a promessa dos espias para a casa de Raabe."
+  },
+  {
+    "id": "JOS-005",
+    "livro": "Josué",
+    "pergunta": "Quando as águas do Jordão pararam?",
+    "opcoes": [
+      "Depois de o povo esperar sete dias na margem",
+      "Quando Josué bateu nas águas com uma vara",
+      "Quando os pés dos sacerdotes que levavam a arca se molharam na borda"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Js 3:15-16",
+    "versiculo": "Josué 3:15-16",
+    "texto": "15 E os que levavam a arca, quando chegaram até ao Jordão, e os pés dos sacerdotes que levavam a arca, se molharam na borda das águas, (porque o Jordão trasbordava sobre todas as suas ribanceiras, todos os dias da sega), 16 Pararam-se as águas, que vinham de cima; levantaram-se num montão, mui longe da cidade de Adam, que está da banda de Santan; e as que desciam ao mar das campinas, que é o mar salgado, faltavam de todo e separaram-se: então passou o povo defronte de Jericó.",
+    "aprendizado": "Leia Josué 3 e veja como todo o Israel passou o Jordão."
+  },
+  {
+    "id": "JOS-006",
+    "livro": "Josué",
+    "pergunta": "Quantas pedras foram tiradas do meio do Jordão?",
+    "opcoes": [
+      "Doze",
+      "Sete",
+      "Quarenta"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Js 4:3",
+    "versiculo": "Josué 4:3",
+    "texto": "E mandai-lhes, dizendo: Tomai-vos daqui, do meio do Jordão, do lugar do assento dos pés dos sacerdotes, doze pedras; e levai-as convosco à outra banda e depositai-as no alojamento em que haveis de passar esta noite.",
+    "aprendizado": "Leia Josué 4 e veja onde as pedras do Jordão foram levadas."
+  },
+  {
+    "id": "JOS-007",
+    "livro": "Josué",
+    "pergunta": "Para que serviriam as pedras tiradas do Jordão?",
+    "opcoes": [
+      "Para memorial, quando os filhos perguntassem o que significavam",
+      "Para construir um muro novo",
+      "Para marcar a divisa de Judá"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Js 4:6-7",
+    "versiculo": "Josué 4:6-7",
+    "texto": "6 Para que isto seja por sinal entre vós; e quando vossos filhos no futuro perguntarem, dizendo: Que vos significam estas pedras? 7 Então lhes direis que as águas do Jordão se separaram diante da arca do concerto do Senhor; passando ela pelo Jordão, separaram-se as águas do Jordão: assim que estas pedras serão para sempre por memorial aos filhos de Israel.",
+    "aprendizado": "Leia Josué 4 e veja o que os pais deviam contar aos filhos."
+  },
+  {
+    "id": "JOS-008",
+    "livro": "Josué",
+    "pergunta": "O que aconteceu com o maná depois que Israel comeu do trigo da terra?",
+    "opcoes": [
+      "O maná passou a cair só no sábado",
+      "O maná caiu em dobro",
+      "O maná cessou"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Js 5:12",
+    "versiculo": "Josué 5:12",
+    "texto": "E cessou o maná no dia seguinte, depois que comeram do trigo da terra do ano antecedente; e os filhos de Israel não tiveram mais maná; porém no mesmo ano comeram das novidades da terra de Canaã.",
+    "aprendizado": "Leia Josué 5 e veja o que Israel comeu ao entrar em Canaã."
+  },
+  {
+    "id": "JOS-009",
+    "livro": "Josué",
+    "pergunta": "O que o príncipe do exército do Senhor mandou Josué fazer?",
+    "opcoes": [
+      "Tocar a buzina diante do povo",
+      "Levantar um altar de pedras",
+      "Descalçar os sapatos, porque o lugar era santo"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Js 5:15",
+    "versiculo": "Josué 5:15",
+    "texto": "Então disse o príncipe do exército do Senhor a Josué: Descalça os sapatos de teus pés, porque o lugar em que estás é santo. E fez Josué assim.",
+    "aprendizado": "Leia Josué 5 e veja o encontro de Josué com o príncipe do exército do Senhor."
+  },
+  {
+    "id": "JOS-010",
+    "livro": "Josué",
+    "pergunta": "O que os homens de guerra deviam fazer nos seis primeiros dias em Jericó?",
+    "opcoes": [
+      "Rodear a cidade uma vez por dia",
+      "Ficar parados no arraial",
+      "Cavar debaixo do muro"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Js 6:3-4",
+    "versiculo": "Josué 6:3-4",
+    "texto": "3 Vós pois, todos os homens de guerra, rodeareis a cidade, cercando a cidade uma vez: assim fareis por seis dias. 4 E sete sacerdotes levarão sete buzinas de carneiros diante da arca, e no sétimo dia rodeareis a cidade sete vezes: e os sacerdotes tocarão as buzinas.",
+    "aprendizado": "Leia Josué 6 e veja a ordem do Senhor para tomar Jericó."
+  },
+  {
+    "id": "JOS-011",
+    "livro": "Josué",
+    "pergunta": "O que aconteceu quando o povo gritou com grande grita?",
+    "opcoes": [
+      "As portas se abriram sozinhas",
+      "O muro caiu abaixo",
+      "O rei de Jericó se rendeu"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Js 6:20",
+    "versiculo": "Josué 6:20",
+    "texto": "Gritou pois o povo, tocando os sacerdotes as buzinas: e sucedeu que, ouvindo o povo o sonido da buzina, gritou o povo com grande grita; e o muro caiu abaixo, e o povo subiu à cidade, cada qual em frente de si, e tomaram a cidade.",
+    "aprendizado": "Leia Josué 6 e veja como Israel obedeceu e o muro de Jericó caiu."
+  },
+  {
+    "id": "JOS-012",
+    "livro": "Josué",
+    "pergunta": "Por que Josué deu vida a Raabe e à família de seu pai?",
+    "opcoes": [
+      "Porque ela era da tribo de Judá",
+      "Porque ela escondera os mensageiros enviados a Jericó",
+      "Porque ela pagou um resgate em prata"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Js 6:25",
+    "versiculo": "Josué 6:25",
+    "texto": "Assim deu Josué vida à prostituta Raabe, e à família de seu pai, e a tudo quanto tinha; e habitou no meio de Israel até ao dia de hoje: porque escondera os mensageiros que Josué tinha enviado a espiar a Jericó.",
+    "aprendizado": "Leia Josué 6 e veja como a promessa feita a Raabe foi cumprida."
+  },
+  {
+    "id": "JOS-013",
+    "livro": "Josué",
+    "pergunta": "Quem tomou do anátema depois da queda de Jericó?",
+    "opcoes": [
+      "Calebe",
+      "Otniel",
+      "Acan"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Js 7:1",
+    "versiculo": "Josué 7:1",
+    "texto": "E trespassaram os filhos de Israel no anátema: porque Acan, filho de Carmi, filho de Zabdi, filho de Sera, da tribo de Judá, tomou do anátema, e a ira do Senhor se acendeu contra os filhos de Israel.",
+    "aprendizado": "Leia Josué 7 e veja como o pecado escondido trouxe derrota a Israel."
+  },
+  {
+    "id": "JOS-014",
+    "livro": "Josué",
+    "pergunta": "Por que Israel não pôde subsistir perante os seus inimigos?",
+    "opcoes": [
+      "Porque Israel pecou e tomou do anátema",
+      "Porque Josué estava doente",
+      "Porque o exército era pequeno"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Js 7:11-12",
+    "versiculo": "Josué 7:11-12",
+    "texto": "11 Israel pecou, e até transgrediram o meu concerto que lhes tinha ordenado, e até tomaram do anátema, e também furtaram, e também mentiram, e até debaixo da sua bagagem o puseram. 12 Pelo que os filhos de Israel não puderam subsistir perante os seus inimigos: viraram as costas diante dos seus inimigos; porque estão amaldiçoados: não serei mais convosco, se não desarreigardes o anátema do meio de vós.",
+    "aprendizado": "Leia Josué 7 e veja o que o Senhor disse a Josué sobre o anátema."
+  },
+  {
+    "id": "JOS-015",
+    "livro": "Josué",
+    "pergunta": "O que o Senhor disse a Josué antes de subir de novo a Hai?",
+    "opcoes": [
+      "Vai sozinho, sem o povo",
+      "Espera mais um ano",
+      "Não temas, e não te espantes"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Js 8:1",
+    "versiculo": "Josué 8:1",
+    "texto": "Então disse o Senhor a Josué: Não temas, e não te espantes; toma contigo toda a gente de guerra, e levanta-te, sobe a Hai: olha que te tenho dado na tua mão o rei de Hai, e o seu povo, e a sua cidade, e a sua terra.",
+    "aprendizado": "Leia Josué 8 e veja como o Senhor animou Josué depois da derrota."
+  },
+  {
+    "id": "JOS-016",
+    "livro": "Josué",
+    "pergunta": "Como os gibeonitas enganaram Israel?",
+    "opcoes": [
+      "Vestiram-se como sacerdotes",
+      "Fingiram vir de longe, com sacos velhos e pão seco",
+      "Mandaram ouro de presente"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Js 9:4-5",
+    "versiculo": "Josué 9:4-5",
+    "texto": "4 Usaram também de astúcia, e foram e se fingiram embaixadores: e tomaram sacos velhos sobre os seus jumentos, e odres de vinho velhos, e rotos, e remendados; 5 E nos seus pés sapatos velhos e manchados, e vestidos velhos sobre si: e todo o pão que traziam para o caminho era seco e bolorento.",
+    "aprendizado": "Leia Josué 9 e veja como os gibeonitas usaram de astúcia."
+  },
+  {
+    "id": "JOS-017",
+    "livro": "Josué",
+    "pergunta": "Qual foi o erro de Israel no caso dos gibeonitas?",
+    "opcoes": [
+      "Não contaram as provisões",
+      "Não pediram conselho à boca do Senhor",
+      "Não deram água aos jumentos"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Js 9:14",
+    "versiculo": "Josué 9:14",
+    "texto": "Então aqueles homens tomaram da sua provisão: e não pediram conselho à boca do Senhor.",
+    "aprendizado": "Leia Josué 9 e veja que os homens tomaram da provisão dos gibeonitas sem pedir conselho à boca do Senhor."
+  },
+  {
+    "id": "JOS-018",
+    "livro": "Josué",
+    "pergunta": "O que Josué disse ao falar ao Senhor no dia da batalha?",
+    "opcoes": [
+      "Sol, detém-te em Gibeon",
+      "Pare o rio Jordão outra vez",
+      "Chova fogo sobre os amorreus"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Js 10:12-13",
+    "versiculo": "Josué 10:12-13",
+    "texto": "12 Então Josué falou ao Senhor, no dia em que o Senhor deu os amorreus na mão dos filhos de Israel, e disse aos olhos dos israelitas: Sol, detém-te em Gibeon, e tu, lua, no vale de Aijalom. 13 E o sol se deteve, e a lua parou, até que o povo se vingou de seus inimigos. Isto não está escrito no livro do Reto? O sol pois se deteve no meio do céu, e não se apressou a pôr-se, quase um dia inteiro.",
+    "aprendizado": "Leia Josué 10 e veja o dia em que o sol se deteve."
+  },
+  {
+    "id": "JOS-019",
+    "livro": "Josué",
+    "pergunta": "O que tornou aquele dia diferente de todos, segundo o texto?",
+    "opcoes": [
+      "Israel venceu sem lutar",
+      "O Senhor ouviu assim a voz de um homem",
+      "Caiu maná duas vezes"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Js 10:14",
+    "versiculo": "Josué 10:14",
+    "texto": "E não houve dia semelhante a este, nem antes nem depois dele, ouvindo o Senhor assim a voz de um homem: porque o Senhor pelejava por Israel.",
+    "aprendizado": "Leia Josué 10 e veja como o Senhor pelejava por Israel."
+  },
+  {
+    "id": "JOS-020",
+    "livro": "Josué",
+    "pergunta": "Como Josué cumpriu o que o Senhor ordenara a Moisés?",
+    "opcoes": [
+      "Não tirou uma só palavra",
+      "Mudou o que achou difícil",
+      "Cumpriu só a metade"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Js 11:15",
+    "versiculo": "Josué 11:15",
+    "texto": "Como ordenara o Senhor a Moisés seu servo, assim Moisés ordenou a Josué: e assim Josué o fez; nem uma só palavra tirou de tudo o que o Senhor ordenara a Moisés.",
+    "aprendizado": "Leia Josué 11 e veja a obediência de Josué ao que Moisés ordenou."
+  },
+  {
+    "id": "JOS-021",
+    "livro": "Josué",
+    "pergunta": "Qual era a herança da tribo de Levi?",
+    "opcoes": [
+      "As terras além do Jordão",
+      "A cidade de Jericó",
+      "O Senhor Deus de Israel"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Js 13:33",
+    "versiculo": "Josué 13:33",
+    "texto": "Porém à tribo de Levi Moisés não deu herança: o Senhor Deus de Israel é a sua herança, como já lhe tinha dito.",
+    "aprendizado": "Leia Josué 13 e veja a terra que Moisés repartiu às tribos."
+  },
+  {
+    "id": "JOS-022",
+    "livro": "Josué",
+    "pergunta": "O que Calebe disse da sua força aos oitenta e cinco anos?",
+    "opcoes": [
+      "Que só tinha força para lavrar a terra",
+      "Que estava tão forte como no dia em que Moisés o enviou",
+      "Que já não podia sair à guerra"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Js 14:10-11",
+    "versiculo": "Josué 14:10-11",
+    "texto": "10 E agora eis que o Senhor me conservou em vida, como disse; quarenta e cinco anos há agora, desde que o Senhor falou esta palavra a Moisés, andando Israel ainda no deserto: e agora eis que já hoje sou de idade de oitenta e cinco anos. 11 E ainda hoje estou tão forte como no dia em que Moisés me enviou; qual a minha força então era, tal é agora a minha força, para a guerra, e para sair e para entrar.",
+    "aprendizado": "Leia Josué 14 e veja como Calebe perseverou em seguir o Senhor."
+  },
+  {
+    "id": "JOS-023",
+    "livro": "Josué",
+    "pergunta": "Que cidade Josué deu a Calebe em herança?",
+    "opcoes": [
+      "Jericó",
+      "Hebrom",
+      "Silo"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Js 14:13",
+    "versiculo": "Josué 14:13",
+    "texto": "E Josué o abençoou, e deu a Calebe, filho de Jefoné, a Hebrom em herança.",
+    "aprendizado": "Leia Josué 14 e veja o pedido de Calebe a Josué."
+  },
+  {
+    "id": "JOS-024",
+    "livro": "Josué",
+    "pergunta": "O que Acsa pediu a seu pai, além da terra seca?",
+    "opcoes": [
+      "Um rebanho de ovelhas",
+      "Uma casa na cidade",
+      "Fontes de águas"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Js 15:19",
+    "versiculo": "Josué 15:19",
+    "texto": "E ela disse; Dá-me uma bênção; pois me deste terra seca, dá-me também fontes de águas. Então lhe deu as fontes superiores e as fontes inferiores.",
+    "aprendizado": "Leia Josué 15 e veja a bênção que Acsa pediu a seu pai Calebe."
+  },
+  {
+    "id": "JOS-025",
+    "livro": "Josué",
+    "pergunta": "Onde a congregação armou a tenda da congregação?",
+    "opcoes": [
+      "Em Jericó",
+      "Em Hebrom",
+      "Em Silo"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Js 18:1",
+    "versiculo": "Josué 18:1",
+    "texto": "E toda a congregação dos filhos de Israel se ajuntou em Silo, e ali armaram a tenda da congregação, depois que a terra foi sujeita diante deles.",
+    "aprendizado": "Leia Josué 18 e veja como a terra foi repartida diante do Senhor."
+  },
+  {
+    "id": "JOS-026",
+    "livro": "Josué",
+    "pergunta": "Para quem eram as cidades de refúgio?",
+    "opcoes": [
+      "Para quem matasse alguma pessoa por erro",
+      "Para os estrangeiros ricos",
+      "Para os sacerdotes doentes"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Js 20:2-3",
+    "versiculo": "Josué 20:2-3",
+    "texto": "2 Fala aos filhos de Israel, dizendo: Apartai-vos as cidades de refúgio, de que vos falei pelo ministério de Moisés: 3 Para que fuja para ali o homicida, que matar alguma pessoa por erro, e não com intento: para que vos sejam por refúgio do vingador do sangue.",
+    "aprendizado": "Leia Josué 20 e veja como o Senhor mandou separar as cidades de refúgio."
+  },
+  {
+    "id": "JOS-027",
+    "livro": "Josué",
+    "pergunta": "O que o texto diz das boas palavras que o Senhor falara a Israel?",
+    "opcoes": [
+      "Nenhuma falhou; tudo se cumpriu",
+      "Metade ainda faltava cumprir",
+      "Foram esquecidas pelo povo"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Js 21:45",
+    "versiculo": "Josué 21:45",
+    "texto": "Palavra alguma falhou de todas as boas palavras que o Senhor falara à casa de Israel: tudo se cumpriu.",
+    "aprendizado": "Leia Josué 21 e veja como o Senhor deu a Israel a terra que jurou."
+  },
+  {
+    "id": "JOS-028",
+    "livro": "Josué",
+    "pergunta": "Para que Josué mandou o povo guardar muito as suas almas?",
+    "opcoes": [
+      "Para ficarem ricos na terra",
+      "Para amarem ao Senhor seu Deus",
+      "Para vencerem os gibeonitas"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Js 23:11",
+    "versiculo": "Josué 23:11",
+    "texto": "Portanto, guardai muito as vossas almas, para amardes ao Senhor vosso Deus.",
+    "aprendizado": "Leia Josué 23 e veja o último conselho de Josué ao povo."
+  },
+  {
+    "id": "JOS-029",
+    "livro": "Josué",
+    "pergunta": "O que Josué disse que ele e a sua casa fariam?",
+    "opcoes": [
+      "Serviriam ao Senhor",
+      "Escolheriam depois do povo",
+      "Voltariam para o Egito"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Js 24:15",
+    "versiculo": "Josué 24:15",
+    "texto": "Porém, se vos parece mal aos vossos olhos servir ao Senhor, escolhei-vos hoje a quem sirvais: se os deuses a quem serviram vossos pais, que estavam de além do rio, ou os deuses dos amorreus, em cuja terra habitais: porém eu e a minha casa serviremos ao Senhor.",
+    "aprendizado": "Leia Josué 24 e veja a escolha que Josué propôs ao povo."
+  },
+  {
+    "id": "JOS-030",
+    "livro": "Josué",
+    "pergunta": "Até quando Israel serviu ao Senhor, segundo o texto?",
+    "opcoes": [
+      "Todos os dias de Josué e dos anciãos que viveram depois dele",
+      "Só até a morte de Moisés",
+      "Só até a queda de Jericó"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Js 24:31",
+    "versiculo": "Josué 24:31",
+    "texto": "Serviu pois Israel ao Senhor todos os dias de Josué, e todos os dias dos anciãos que ainda viveram muito depois de Josué, e sabiam toda a obra que o Senhor tinha feito a Israel.",
+    "aprendizado": "Leia Josué 24 e veja como Israel renovou o concerto com o Senhor."
+  }
+]

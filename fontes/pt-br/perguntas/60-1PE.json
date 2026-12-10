@@ -1,0 +1,182 @@
+[
+  {
+    "id": "1PE-001",
+    "livro": "1 Pedro",
+    "pergunta": "A quem Pedro escreve a sua primeira carta?",
+    "opcoes": [
+      "Aos judeus de Jerusalém",
+      "À igreja de Corinto",
+      "Aos estrangeiros dispersos no Ponto, Galácia, Capadócia, Ásia e Bitínia"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 1Pe 1:1",
+    "versiculo": "1 Pedro 1:1",
+    "texto": "Pedro, apóstolo de Jesus Cristo, aos estrangeiros dispersos no Ponto, Galácia, Capadócia, Ásia e Bitínia;",
+    "aprendizado": "Leia 1 Pedro 1 e veja a saudação de Pedro."
+  },
+  {
+    "id": "1PE-002",
+    "livro": "1 Pedro",
+    "pergunta": "Onde está guardada a herança incorruptível dos que creem?",
+    "opcoes": [
+      "Nos céus",
+      "Em Jerusalém",
+      "Num tesouro da terra"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 1Pe 1:4",
+    "versiculo": "1 Pedro 1:4",
+    "texto": "Para herança incorruptível, incontaminável, e que se não pode murchar, guardada nos céus para vós,",
+    "aprendizado": "Leia 1 Pedro 1 e veja a viva esperança pela ressurreição de Jesus."
+  },
+  {
+    "id": "1PE-003",
+    "livro": "1 Pedro",
+    "pergunta": "Com o que fomos resgatados, segundo Pedro?",
+    "opcoes": [
+      "Com sacrifícios de touros",
+      "Com as nossas obras",
+      "Com o precioso sangue de Cristo"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 1Pe 1:18-19",
+    "versiculo": "1 Pedro 1:18-19",
+    "texto": "18 Sabendo que não com coisas corruptíveis, como prata ou ouro, fostes resgatados da vossa vã maneira de viver que por tradição recebestes dos pais, 19 Mas com o precioso sangue de Cristo, como de um cordeiro imaculado e incontaminado,",
+    "aprendizado": "Leia 1 Pedro 1 e veja o cordeiro imaculado e incontaminado."
+  },
+  {
+    "id": "1PE-004",
+    "livro": "1 Pedro",
+    "pergunta": "A erva seca e a flor cai. O que permanece para sempre?",
+    "opcoes": [
+      "A força dos reis",
+      "A palavra do Senhor",
+      "As riquezas"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 1Pe 1:24-25",
+    "versiculo": "1 Pedro 1:24-25",
+    "texto": "24 Porque toda a carne é como erva, e toda a glória do homem como a flor da erva. Secou-se a erva, e caiu a sua flor: 25 Mas a palavra do Senhor permanece para sempre; e esta é a palavra que entre vós foi evangelizada.",
+    "aprendizado": "Leia 1 Pedro 1 e veja a palavra que foi evangelizada."
+  },
+  {
+    "id": "1PE-005",
+    "livro": "1 Pedro",
+    "pergunta": "O que devemos desejar, como meninos novamente nascidos?",
+    "opcoes": [
+      "O ouro que perece",
+      "A fama dos homens",
+      "O leite racional, não falsificado"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 1Pe 2:2",
+    "versiculo": "1 Pedro 2:2",
+    "texto": "Desejai afetuosamente, como meninos novamente nascidos, o leite racional, não falsificado, para que por ele vades crescendo;",
+    "aprendizado": "Leia 1 Pedro 2 e veja como ir crescendo."
+  },
+  {
+    "id": "1PE-006",
+    "livro": "1 Pedro",
+    "pergunta": "Como Pedro chama os que creem, em 1 Pedro 2:9?",
+    "opcoes": [
+      "Povo sem esperança",
+      "Servos dos gentios",
+      "Geração eleita, sacerdócio real, nação santa"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 1Pe 2:9",
+    "versiculo": "1 Pedro 2:9",
+    "texto": "Mas vós sois a geração eleita, o sacerdócio real, a nação santa, o povo adquirido, para que anuncieis as virtudes daquele que vos chamou das trevas para a sua maravilhosa luz:",
+    "aprendizado": "Leia 1 Pedro 2 e veja por que anunciar as virtudes de Deus."
+  },
+  {
+    "id": "1PE-007",
+    "livro": "1 Pedro",
+    "pergunta": "O que Cristo fazia quando o injuriavam?",
+    "opcoes": [
+      "Injuriava também",
+      "Não injuriava",
+      "Fugia para o deserto"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 1Pe 2:23",
+    "versiculo": "1 Pedro 2:23",
+    "texto": "O qual, quando o injuriavam, não injuriava, e quando padecia não ameaçava, mas entregava-se àquele que julga justamente:",
+    "aprendizado": "Leia 1 Pedro 2 e veja o exemplo que Cristo nos deixou."
+  },
+  {
+    "id": "1PE-008",
+    "livro": "1 Pedro",
+    "pergunta": "Quantas almas se salvaram pela água, na arca, nos dias de Noé?",
+    "opcoes": [
+      "Oito",
+      "Doze",
+      "Sete"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 1Pe 3:20",
+    "versiculo": "1 Pedro 3:20",
+    "texto": "Os quais antigamente foram rebeldes, quando a longanimidade de Deus esperava nos dias de Noé, aparelhando-se a arca; na qual poucas (isto é oito) almas se salvaram pela água;",
+    "aprendizado": "Leia 1 Pedro 3 e veja a longanimidade de Deus nos dias de Noé."
+  },
+  {
+    "id": "1PE-009",
+    "livro": "1 Pedro",
+    "pergunta": "Como devemos responder a quem pedir a razão da nossa esperança?",
+    "opcoes": [
+      "Com mansidão e temor",
+      "Com ira",
+      "Em silêncio total"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 1Pe 3:15",
+    "versiculo": "1 Pedro 3:15",
+    "texto": "Antes santificai o Senhor Deus em vossos corações; e estai sempre preparados para responder com mansidão e temor a qualquer que vos pedir a razão da esperança que há em vós:",
+    "aprendizado": "Leia 1 Pedro 3 e veja como santificar o Senhor no coração."
+  },
+  {
+    "id": "1PE-010",
+    "livro": "1 Pedro",
+    "pergunta": "O que a caridade cobrirá, segundo Pedro?",
+    "opcoes": [
+      "As riquezas",
+      "A multidão de pecados",
+      "A terra inteira"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 1Pe 4:8",
+    "versiculo": "1 Pedro 4:8",
+    "texto": "Mas, sobretudo, tende ardente caridade uns para com os outros; porque a caridade cobrirá a multidão de pecados.",
+    "aprendizado": "Leia 1 Pedro 4 e veja a ardente caridade uns para com os outros."
+  },
+  {
+    "id": "1PE-011",
+    "livro": "1 Pedro",
+    "pergunta": "Por que podemos lançar sobre Deus toda a nossa solicitude?",
+    "opcoes": [
+      "Porque ele tem cuidado de vós",
+      "Porque ele precisa de nós",
+      "Porque assim ficamos ricos"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 1Pe 5:7",
+    "versiculo": "1 Pedro 5:7",
+    "texto": "Lançando sobre ele toda a vossa solicitude, porque ele tem cuidado de vós.",
+    "aprendizado": "Leia 1 Pedro 5 e veja o chamado a humilhar-se debaixo da mão de Deus."
+  },
+  {
+    "id": "1PE-012",
+    "livro": "1 Pedro",
+    "pergunta": "A que Pedro compara o diabo, nosso adversário?",
+    "opcoes": [
+      "A uma ovelha perdida",
+      "A um leão que anda bramando",
+      "A uma pomba"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 1Pe 5:8",
+    "versiculo": "1 Pedro 5:8",
+    "texto": "Sede sóbrios; vigiai; porque o diabo, vosso adversário, anda em derredor, bramando como leão, buscando a quem possa tragar.",
+    "aprendizado": "Leia 1 Pedro 5 e veja por que ser sóbrio e vigiar."
+  }
+]

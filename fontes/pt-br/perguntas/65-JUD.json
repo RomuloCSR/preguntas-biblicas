@@ -1,0 +1,92 @@
+[
+  {
+    "id": "JUD-001",
+    "livro": "Judas",
+    "pergunta": "Como Judas se apresenta no começo da carta?",
+    "opcoes": [
+      "Irmão de Pedro",
+      "Servo de Jesus Cristo e irmão de Tiago",
+      "Filho de Zebedeu"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Jd 1:1",
+    "versiculo": "Judas 1:1",
+    "texto": "Judas, servo de Jesus Cristo, e irmão de Tiago, aos chamados, santificados pelo Deus Pai, e conservados por Jesus Cristo:",
+    "aprendizado": "Leia Judas 1 e veja a quem Judas escreveu."
+  },
+  {
+    "id": "JUD-002",
+    "livro": "Judas",
+    "pergunta": "Judas exorta os leitores a batalhar pelo quê?",
+    "opcoes": [
+      "Pela terra de Israel",
+      "Pelas riquezas",
+      "Pela fé que uma vez foi entregue aos santos"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Jd 1:3",
+    "versiculo": "Judas 1:3",
+    "texto": "Amados, procurando eu escrever-vos com toda a diligência acerca da salvação comum, tive por necessidade escrever-vos, e exortar-vos a batalhar pela fé que uma vez foi entregue aos santos.",
+    "aprendizado": "Leia Judas 1 e veja por que Judas teve necessidade de escrever."
+  },
+  {
+    "id": "JUD-003",
+    "livro": "Judas",
+    "pergunta": "Quem contendia com o diabo a respeito do corpo de Moisés?",
+    "opcoes": [
+      "O arcanjo Miguel",
+      "O anjo Gabriel",
+      "O profeta Elias"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Jd 1:9",
+    "versiculo": "Judas 1:9",
+    "texto": "Porém o arcanjo Miguel, quando contendia com o diabo, e disputava a respeito do corpo de Moisés, não ousou pronunciar juízo de maldição contra ele; porém disse: O Senhor te repreenda.",
+    "aprendizado": "Leia Judas 1 e veja o que Miguel disse: O Senhor te repreenda."
+  },
+  {
+    "id": "JUD-004",
+    "livro": "Judas",
+    "pergunta": "Por qual caminho, diz Judas, entraram esses homens ímpios?",
+    "opcoes": [
+      "Pelo caminho de Caim",
+      "Pelo caminho de Abel",
+      "Pelo caminho de Enoque"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Jd 1:11",
+    "versiculo": "Judas 1:11",
+    "texto": "Ai deles! porque entraram pelo caminho de Caim, e foram levados pelo engano do galardão de Balaão, e pereceram pela contradição de Coré.",
+    "aprendizado": "Leia Judas 1 e veja o aviso: Ai deles!."
+  },
+  {
+    "id": "JUD-005",
+    "livro": "Judas",
+    "pergunta": "Quem, o sétimo depois de Adão, também profetizou desses homens?",
+    "opcoes": [
+      "Noé",
+      "Enoque",
+      "Matusalém"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Jd 1:14",
+    "versiculo": "Judas 1:14",
+    "texto": "E destes profetizou também Enoque, o sétimo depois de Adão, dizendo: Eis que é vindo o Senhor com milhares de seus santos;",
+    "aprendizado": "Leia Judas 1 e veja a profecia: Eis que é vindo o Senhor."
+  },
+  {
+    "id": "JUD-006",
+    "livro": "Judas",
+    "pergunta": "Sobre o que os amados devem edificar-se, orando no Espírito Santo?",
+    "opcoes": [
+      "Sobre as riquezas",
+      "Sobre tradições de homens",
+      "Sobre a sua santíssima fé"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Jd 1:20",
+    "versiculo": "Judas 1:20",
+    "texto": "Mas vós, amados, edificando-vos a vós mesmos sobre a vossa santíssima fé, orando no Espírito Santo,",
+    "aprendizado": "Leia Judas 1 e veja como conservar-se na caridade de Deus."
+  }
+]

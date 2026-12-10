@@ -1,0 +1,92 @@
+[
+  {
+    "id": "3JN-001",
+    "livro": "3 João",
+    "pergunta": "A quem o ancião escreve a terceira carta de João?",
+    "opcoes": [
+      "À senhora eleita",
+      "A Diótrefes",
+      "Ao amado Gaio"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 3Jo 1:1",
+    "versiculo": "3 João 1:1",
+    "texto": "O ancião ao amado Gaio, a quem em verdade eu amo.",
+    "aprendizado": "Leia 3 João 1 e veja o amor do ancião em verdade."
+  },
+  {
+    "id": "3JN-002",
+    "livro": "3 João",
+    "pergunta": "O que o ancião deseja a Gaio antes de tudo?",
+    "opcoes": [
+      "Que lhe vá bem e tenha saúde, como vai bem à sua alma",
+      "Que fique rico",
+      "Que mude de cidade"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 3Jo 1:2",
+    "versiculo": "3 João 1:2",
+    "texto": "Amado, antes de tudo desejo que te vá bem, e que tenhas saúde, assim como bem vai à tua alma.",
+    "aprendizado": "Leia 3 João 1 e veja o que o ancião desejava a Gaio."
+  },
+  {
+    "id": "3JN-003",
+    "livro": "3 João",
+    "pergunta": "Qual é o maior gozo do ancião?",
+    "opcoes": [
+      "Ouvir que os seus filhos andam na verdade",
+      "Ter muitos bens",
+      "Ser o primeiro na igreja"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 3Jo 1:4",
+    "versiculo": "3 João 1:4",
+    "texto": "Não tenho maior gozo do que nisto, de ouvir que os meus filhos andam na verdade.",
+    "aprendizado": "Leia 3 João 1 e veja o testemunho dos irmãos sobre Gaio."
+  },
+  {
+    "id": "3JN-004",
+    "livro": "3 João",
+    "pergunta": "Quem procurava ter o primado e não recebia o ancião?",
+    "opcoes": [
+      "Demétrio",
+      "Diótrefes",
+      "Gaio"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 3Jo 1:9",
+    "versiculo": "3 João 1:9",
+    "texto": "Tenho escrito à igreja; porém Diótrefes, que procura ter entre eles o primado, não nos recebe.",
+    "aprendizado": "Leia 3 João 1 e veja o que Diótrefes fazia com os irmãos."
+  },
+  {
+    "id": "3JN-005",
+    "livro": "3 João",
+    "pergunta": "O que o ancião diz de quem faz bem?",
+    "opcoes": [
+      "É do mundo",
+      "É de Deus",
+      "É mais sábio que os outros"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 3Jo 1:11",
+    "versiculo": "3 João 1:11",
+    "texto": "Amado, não sigas o mal, mas o bem. Quem faz bem é de Deus; mas quem faz mal não tem visto a Deus.",
+    "aprendizado": "Leia 3 João 1 e veja por que seguir o bem e não o mal."
+  },
+  {
+    "id": "3JN-006",
+    "livro": "3 João",
+    "pergunta": "De quem todos dão bom testemunho, até a mesma verdade?",
+    "opcoes": [
+      "De Diótrefes",
+      "De Alexandre",
+      "De Demétrio"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 3Jo 1:12",
+    "versiculo": "3 João 1:12",
+    "texto": "Todos dão testemunho de Demétrio, até a mesma verdade; e também nós testemunhamos; e vós bem sabeis que o nosso testemunho é verdadeiro.",
+    "aprendizado": "Leia 3 João 1 e veja o testemunho verdadeiro."
+  }
+]

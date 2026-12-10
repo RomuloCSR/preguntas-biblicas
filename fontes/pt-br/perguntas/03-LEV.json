@@ -1,0 +1,452 @@
+[
+  {
+    "id": "LEV-001",
+    "livro": "Levítico",
+    "pergunta": "Como o texto chama o holocausto queimado sobre o altar?",
+    "opcoes": [
+      "Oferta queimada, de cheiro suave ao Senhor",
+      "Oferta esquecida diante do Senhor",
+      "Oferta para os sacerdotes comerem"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Lv 1:9",
+    "versiculo": "Levítico 1:9",
+    "texto": "Porém a sua fressura e as suas pernas lavar-se-ão com água; e o sacerdote tudo isto queimará sobre o altar: holocausto é, oferta queimada, de cheiro suave ao Senhor.",
+    "aprendizado": "Leia Levítico 1 e veja como eram feitos os holocaustos."
+  },
+  {
+    "id": "LEV-002",
+    "livro": "Levítico",
+    "pergunta": "Que não podia faltar na oferta de manjares?",
+    "opcoes": [
+      "O sal do concerto",
+      "O mel",
+      "O fermento"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Lv 2:13",
+    "versiculo": "Levítico 2:13",
+    "texto": "E toda a oferta dos teus manjares salgarás com sal; e não deixarás faltar à tua oferta de manjares o sal do concerto do teu Deus: em toda a tua oferta oferecerás sal.",
+    "aprendizado": "Leia Levítico 2 e veja como se faziam as ofertas de manjares."
+  },
+  {
+    "id": "LEV-003",
+    "livro": "Levítico",
+    "pergunta": "Que devia acontecer com o fogo sobre o altar?",
+    "opcoes": [
+      "Apagar-se toda tarde",
+      "Acender-se só no sábado",
+      "Arder continuamente, sem se apagar"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Lv 6:13",
+    "versiculo": "Levítico 6:13",
+    "texto": "O fogo arderá continuamente sobre o altar; não se apagará.",
+    "aprendizado": "Leia Levítico 6 e veja as ordens para o fogo do altar."
+  },
+  {
+    "id": "LEV-004",
+    "livro": "Levítico",
+    "pergunta": "Que fez Moisés para santificar Aarão?",
+    "opcoes": [
+      "Derramou o azeite da unção sobre a sua cabeça",
+      "Deu-lhe uma coroa de ouro",
+      "Lavou-lhe os pés no rio"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Lv 8:12",
+    "versiculo": "Levítico 8:12",
+    "texto": "Depois derramou do azeite da unção sobre a cabeça de Aarão, e ungiu-o, para santificá-lo.",
+    "aprendizado": "Leia Levítico 8 e veja como Aarão e seus filhos foram consagrados."
+  },
+  {
+    "id": "LEV-005",
+    "livro": "Levítico",
+    "pergunta": "Depois das ofertas, que fizeram Moisés e Aarão ao povo?",
+    "opcoes": [
+      "Mandaram o povo embora",
+      "Abençoaram o povo",
+      "Contaram o povo"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Lv 9:22-23",
+    "versiculo": "Levítico 9:22-23",
+    "texto": "22 Depois Aarão levantou as suas mãos ao povo e os abençoou; e desceu, havendo feito a expiação do pecado, e o holocausto, e a oferta pacífica. 23 Então entraram Moisés e Aarão na tenda da congregação: depois saíram, e abençoaram ao povo; e a glória do Senhor apareceu a todo o povo,",
+    "aprendizado": "Leia Levítico 9 e veja como a glória do Senhor apareceu a todo o povo."
+  },
+  {
+    "id": "LEV-006",
+    "livro": "Levítico",
+    "pergunta": "Que fez o povo quando o fogo saiu de diante do Senhor?",
+    "opcoes": [
+      "Fugiram para as tendas",
+      "Apagaram o fogo com água",
+      "Jubilaram e caíram sobre as suas faces"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Lv 9:24",
+    "versiculo": "Levítico 9:24",
+    "texto": "Porque o fogo saiu de diante do Senhor, e consumiu o holocausto e a gordura sobre o altar: o que vendo todo o povo, jubilaram e caíram sobre as suas faces.",
+    "aprendizado": "Leia Levítico 9 e veja o primeiro serviço de Aarão no altar."
+  },
+  {
+    "id": "LEV-007",
+    "livro": "Levítico",
+    "pergunta": "Que animais o povo podia comer?",
+    "opcoes": [
+      "Todos os que vivem no campo",
+      "Os que têm unhas fendidas e remoem",
+      "Só os que voam"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Lv 11:3",
+    "versiculo": "Levítico 11:3",
+    "texto": "Tudo o que tem unhas fendidas, e a fenda das unhas se divide em duas, e remói, entre os animais, aquilo comereis.",
+    "aprendizado": "Leia Levítico 11 e veja as leis sobre animais limpos e imundos."
+  },
+  {
+    "id": "LEV-008",
+    "livro": "Levítico",
+    "pergunta": "Por que o povo devia ser santo?",
+    "opcoes": [
+      "Porque eram mais que os outros povos",
+      "Porque o Senhor é santo",
+      "Porque Moisés era santo"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Lv 11:44",
+    "versiculo": "Levítico 11:44",
+    "texto": "Porque eu sou o Senhor vosso Deus: portanto vós os santificareis, e sereis santos, porque eu sou santo; e não contaminareis as vossas almas por nenhum réptil que se arrasta sobre a terra;",
+    "aprendizado": "Leia Levítico 11 e veja as leis sobre o que se podia comer."
+  },
+  {
+    "id": "LEV-009",
+    "livro": "Levítico",
+    "pergunta": "Quem tinha na pele uma praga como de lepra devia ser levado a quem?",
+    "opcoes": [
+      "Ao sacerdote",
+      "Ao rei",
+      "Aos anciãos da cidade"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Lv 13:2",
+    "versiculo": "Levítico 13:2",
+    "texto": "O homem, quando na pele da sua carne houver inchação, ou pústula, ou empola branca, que estiver na pele de sua carne como praga da lepra, então será levado a Aarão o sacerdote, ou a um de seus filhos, os sacerdotes,",
+    "aprendizado": "Leia Levítico 13 e veja as leis sobre a lepra."
+  },
+  {
+    "id": "LEV-010",
+    "livro": "Levítico",
+    "pergunta": "No dia da expiação, sobre que animal Aarão confessava as iniquidades do povo?",
+    "opcoes": [
+      "O bode vivo",
+      "Um cordeiro de um ano",
+      "Uma pomba"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Lv 16:21",
+    "versiculo": "Levítico 16:21",
+    "texto": "E Aarão porá ambas as suas mãos sobre a cabeça do bode vivo, e sobre ele confessará todas as iniquidades dos filhos de Israel, e todas as suas transgressões, segundo todos os seus pecados: e os porá sobre a cabeça do bode, e enviá-lo-á ao deserto, pela mão de um homem designado para isso.",
+    "aprendizado": "Leia Levítico 16 e veja o dia da expiação."
+  },
+  {
+    "id": "LEV-011",
+    "livro": "Levítico",
+    "pergunta": "Em que dia era o dia da expiação?",
+    "opcoes": [
+      "Aos quatorze do primeiro mês",
+      "Aos dez do sétimo mês",
+      "No primeiro dia do ano"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Lv 16:29-30",
+    "versiculo": "Levítico 16:29-30",
+    "texto": "29 E isto vos será por estatuto perpétuo: no sétimo mês, aos dez do mês, afligireis as vossas almas, e nenhuma obra fareis, nem o natural nem o estrangeiro que peregrina entre vós. 30 Porque naquele dia fará expiação por vós, para purificar-vos: e sereis purificados de todos os vossos pecados perante o Senhor.",
+    "aprendizado": "Leia Levítico 16 e veja o estatuto perpétuo do dia da expiação."
+  },
+  {
+    "id": "LEV-012",
+    "livro": "Levítico",
+    "pergunta": "A quem Moisés devia dizer: Santos sereis?",
+    "opcoes": [
+      "Só aos sacerdotes",
+      "A toda a congregação dos filhos de Israel",
+      "Só aos anciãos"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Lv 19:2",
+    "versiculo": "Levítico 19:2",
+    "texto": "Fala a toda a congregação dos filhos de Israel, e dize-lhes: Santos sereis, porque Eu, o Senhor vosso Deus, sou santo.",
+    "aprendizado": "Leia Levítico 19 e veja como Deus chamou todo o povo à santidade."
+  },
+  {
+    "id": "LEV-013",
+    "livro": "Levítico",
+    "pergunta": "Que diz a lei sobre a paga do jornaleiro?",
+    "opcoes": [
+      "Não ficará com o patrão até a manhã",
+      "Pode ser paga no fim do ano",
+      "Pode ser paga só com comida"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Lv 19:13",
+    "versiculo": "Levítico 19:13",
+    "texto": "Não oprimirás o teu próximo, nem o roubarás: a paga do jornaleiro não ficará contigo até à manhã.",
+    "aprendizado": "Leia Levítico 19 e veja que a paga do jornaleiro não devia ficar com o patrão até a manhã."
+  },
+  {
+    "id": "LEV-014",
+    "livro": "Levítico",
+    "pergunta": "Que a lei proíbe fazer ao cego?",
+    "opcoes": [
+      "Dar-lhe pão",
+      "Pôr tropeço diante dele",
+      "Levá-lo pela mão"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Lv 19:14",
+    "versiculo": "Levítico 19:14",
+    "texto": "Não amaldiçoarás ao surdo, nem porás tropeço diante do cego: mas terás temor do teu Deus: Eu sou o Senhor.",
+    "aprendizado": "Leia Levítico 19 e veja que não se devia amaldiçoar o surdo nem pôr tropeço diante do cego."
+  },
+  {
+    "id": "LEV-015",
+    "livro": "Levítico",
+    "pergunta": "Em vez de vingar-se e guardar ira, que devia fazer o israelita?",
+    "opcoes": [
+      "Amar o seu próximo como a si mesmo",
+      "Esquecer o seu próximo",
+      "Levar o caso ao rei"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Lv 19:18",
+    "versiculo": "Levítico 19:18",
+    "texto": "Não te vingarás nem guardarás ira contra os filhos do teu povo; mas amarás o teu próximo como a ti mesmo: Eu sou o Senhor.",
+    "aprendizado": "Leia Levítico 19 e veja como Deus ensina a tratar o próximo."
+  },
+  {
+    "id": "LEV-016",
+    "livro": "Levítico",
+    "pergunta": "Que devia fazer o israelita diante das cãs?",
+    "opcoes": [
+      "Levantar-se e honrar a face do velho",
+      "Calar-se e sair de perto",
+      "Pedir-lhe uma bênção em ouro"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Lv 19:32",
+    "versiculo": "Levítico 19:32",
+    "texto": "Diante das cãs te levantarás, e honrarás a face do velho; e terás temor do teu Deus: Eu sou o Senhor.",
+    "aprendizado": "Leia Levítico 19 e veja como Deus manda honrar os idosos."
+  },
+  {
+    "id": "LEV-017",
+    "livro": "Levítico",
+    "pergunta": "Por que o israelita devia amar o estrangeiro?",
+    "opcoes": [
+      "Porque o estrangeiro pagava tributo",
+      "Porque o estrangeiro era sacerdote",
+      "Porque eles foram estrangeiros na terra do Egito"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Lv 19:34",
+    "versiculo": "Levítico 19:34",
+    "texto": "Como um natural entre vós será o estrangeiro que peregrina convosco: amá-lo-ás como a ti mesmo, pois estrangeiros fostes na terra do Egito: Eu sou o Senhor vosso Deus.",
+    "aprendizado": "Leia Levítico 19 e veja como Deus manda amar o estrangeiro."
+  },
+  {
+    "id": "LEV-018",
+    "livro": "Levítico",
+    "pergunta": "Que manda a lei sobre balanças e pesos?",
+    "opcoes": [
+      "Usar um peso para comprar e outro para vender",
+      "Pesar só nos dias de festa",
+      "Ter balanças justas e pesos justos"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Lv 19:35-36",
+    "versiculo": "Levítico 19:35-36",
+    "texto": "35 Não cometereis injustiça no juízo, nem na vara, nem no peso, nem na medida. 36 Balanças justas, pedras justas, efa justa, e justo hin tereis: Eu sou o Senhor vosso Deus, que vos tirei da terra do Egito.",
+    "aprendizado": "Leia Levítico 19 e veja que o povo devia ter balanças, pedras e medidas justas."
+  },
+  {
+    "id": "LEV-019",
+    "livro": "Levítico",
+    "pergunta": "Quando era a Páscoa do Senhor?",
+    "opcoes": [
+      "No sétimo mês, aos dez",
+      "No último dia do ano",
+      "No primeiro mês, aos quatorze, pela tarde"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Lv 23:5",
+    "versiculo": "Levítico 23:5",
+    "texto": "No mês primeiro, aos quatorze do mês, pela tarde, é a Páscoa do Senhor.",
+    "aprendizado": "Leia Levítico 23 e veja as festas do Senhor."
+  },
+  {
+    "id": "LEV-020",
+    "livro": "Levítico",
+    "pergunta": "Na festa dos tabernáculos, onde o povo habitava por sete dias?",
+    "opcoes": [
+      "Dentro do santuário",
+      "Em cavernas no monte",
+      "Debaixo de tendas"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Lv 23:42",
+    "versiculo": "Levítico 23:42",
+    "texto": "Sete dias habitareis debaixo de tendas: todos os naturais em Israel habitarão em tendas:",
+    "aprendizado": "Leia Levítico 23 e veja as festas do Senhor."
+  },
+  {
+    "id": "LEV-021",
+    "livro": "Levítico",
+    "pergunta": "Para que o povo devia trazer azeite puro de oliveiras?",
+    "opcoes": [
+      "Para vender no mercado",
+      "Para acender as lâmpadas continuamente",
+      "Para ungir os reis"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Lv 24:2",
+    "versiculo": "Levítico 24:2",
+    "texto": "Ordena aos filhos de Israel que te tragam azeite de oliveiras, puro, batido, para a luminária, para acender as lâmpadas continuamente.",
+    "aprendizado": "Leia Levítico 24 e veja o cuidado com as lâmpadas do santuário."
+  },
+  {
+    "id": "LEV-022",
+    "livro": "Levítico",
+    "pergunta": "Quantos bolos de flor de farinha deviam ser cozidos?",
+    "opcoes": [
+      "Sete",
+      "Doze",
+      "Dez"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Lv 24:5",
+    "versiculo": "Levítico 24:5",
+    "texto": "Também tomarás da flor de farinha, e dela cozerás doze bolos: cada bolo será de duas dízimas.",
+    "aprendizado": "Leia Levítico 24 e veja como eram feitos os pães diante do Senhor."
+  },
+  {
+    "id": "LEV-023",
+    "livro": "Levítico",
+    "pergunta": "Que devia haver no sétimo ano para a terra?",
+    "opcoes": [
+      "Uma colheita dobrada",
+      "Uma venda de terras",
+      "Um sábado de descanso"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Lv 25:4",
+    "versiculo": "Levítico 25:4",
+    "texto": "Porém ao sétimo ano haverá sábado de descanso para a terra, um sábado ao Senhor: não semearás o teu campo nem podarás a tua vinha.",
+    "aprendizado": "Leia Levítico 25 e veja o descanso da terra."
+  },
+  {
+    "id": "LEV-024",
+    "livro": "Levítico",
+    "pergunta": "Que se apregoava no ano do jubileu?",
+    "opcoes": [
+      "Liberdade na terra a todos os moradores",
+      "Guerra contra os inimigos",
+      "Um novo tributo"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Lv 25:10",
+    "versiculo": "Levítico 25:10",
+    "texto": "E santificareis o ano quinquagésimo, e apregoareis liberdade na terra a todos os seus moradores: ano de jubileu vos será, e tornareis, cada um à sua possessão, e tornareis, cada um à sua família.",
+    "aprendizado": "Leia Levítico 25 e veja o ano do jubileu."
+  },
+  {
+    "id": "LEV-025",
+    "livro": "Levítico",
+    "pergunta": "Por que a terra não podia ser vendida para sempre?",
+    "opcoes": [
+      "Porque era pequena demais",
+      "Porque pertencia ao rei",
+      "Porque a terra é do Senhor"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Lv 25:23",
+    "versiculo": "Levítico 25:23",
+    "texto": "Também a terra não se venderá em perpetuidade, porque a terra é minha: pois vós sois estrangeiros e peregrinos comigo.",
+    "aprendizado": "Leia Levítico 25 e veja as leis sobre a terra e o jubileu."
+  },
+  {
+    "id": "LEV-026",
+    "livro": "Levítico",
+    "pergunta": "Que devia o israelita fazer quando o irmão empobrecesse?",
+    "opcoes": [
+      "Mandá-lo para outra terra",
+      "Cobrar-lhe juros maiores",
+      "Sustentá-lo, para que vivesse com ele"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Lv 25:35",
+    "versiculo": "Levítico 25:35",
+    "texto": "E, quando teu irmão empobrecer, e as suas forças decaírem, então sustentá-lo-ás, como estrangeiro e peregrino, para que viva contigo.",
+    "aprendizado": "Leia Levítico 25 e veja como Deus manda cuidar do irmão pobre."
+  },
+  {
+    "id": "LEV-027",
+    "livro": "Levítico",
+    "pergunta": "Que prometeu o Senhor dar na terra, segundo Levítico 26:6?",
+    "opcoes": [
+      "Paz na terra, e dormiriam seguros",
+      "Que todos seriam reis",
+      "Que nunca mais trabalhariam"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Lv 26:6",
+    "versiculo": "Levítico 26:6",
+    "texto": "Também darei paz na terra, e dormireis seguros, e não haverá quem vos espante: e farei cessar as más bestas da terra, e pela vossa terra não passará espada.",
+    "aprendizado": "Leia Levítico 26 e veja a promessa de paz na terra."
+  },
+  {
+    "id": "LEV-028",
+    "livro": "Levítico",
+    "pergunta": "Que promete o Senhor fazer no meio do povo?",
+    "opcoes": [
+      "Andar no meio deles e ser o seu Deus",
+      "Construir uma cidade de ouro",
+      "Escolher um rei para eles"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Lv 26:12",
+    "versiculo": "Levítico 26:12",
+    "texto": "E andarei no meio de vós, e eu vos serei por Deus, e vós me sereis por povo.",
+    "aprendizado": "Leia Levítico 26 e veja as promessas do Senhor ao seu povo."
+  },
+  {
+    "id": "LEV-029",
+    "livro": "Levítico",
+    "pergunta": "De que o Senhor promete lembrar-se quando o povo se humilhar?",
+    "opcoes": [
+      "Das riquezas do Egito",
+      "Do seu concerto com Jacó, Isaque e Abraão",
+      "Das vitórias de Moisés"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Lv 26:41-42",
+    "versiculo": "Levítico 26:41-42",
+    "texto": "41 Eu também andei com eles contrariamente, e os fiz entrar na terra dos seus inimigos; se então o seu coração incircunciso se humilhar, e então tomarem por bem o castigo da sua iniquidade, 42 Também eu me lembrarei do meu concerto com Jacó, e também do meu concerto com Isaque, e também do meu concerto com Abraão me lembrarei, e da terra me lembrarei.",
+    "aprendizado": "Leia Levítico 26 e veja como Deus não esquece a sua aliança."
+  },
+  {
+    "id": "LEV-030",
+    "livro": "Levítico",
+    "pergunta": "Segundo o texto, de quem são as dízimas do campo?",
+    "opcoes": [
+      "Do rei",
+      "Do Senhor, santas ao Senhor",
+      "Do dono da terra"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Lv 27:30",
+    "versiculo": "Levítico 27:30",
+    "texto": "Também todas as dízimas do campo, da semente do campo, do fruto das árvores, são do Senhor: santas são ao Senhor.",
+    "aprendizado": "Leia Levítico 27 e veja o que era santo ao Senhor."
+  }
+]

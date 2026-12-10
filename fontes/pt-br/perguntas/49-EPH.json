@@ -1,0 +1,302 @@
+[
+  {
+    "id": "EPH-001",
+    "livro": "Efésios",
+    "pergunta": "A quem Paulo escreveu esta carta?",
+    "opcoes": [
+      "Aos santos que estão em Éfeso",
+      "À igreja de Corinto",
+      "Aos irmãos da Galácia"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Ef 1:1",
+    "versiculo": "Efésios 1:1",
+    "texto": "Paulo, apóstolo de Jesus Cristo, pela vontade de Deus, aos santos que estão em Éfeso, e fiéis em Cristo Jesus.",
+    "aprendizado": "Leia Efésios 1 e veja as bênçãos que temos em Cristo."
+  },
+  {
+    "id": "EPH-002",
+    "livro": "Efésios",
+    "pergunta": "Que temos em Cristo, segundo as riquezas da sua graça?",
+    "opcoes": [
+      "Ouro e prata",
+      "A redenção pelo seu sangue",
+      "Um reino na terra"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Ef 1:7",
+    "versiculo": "Efésios 1:7",
+    "texto": "Em quem temos a redenção pelo seu sangue, a saber, a remissão das ofensas, segundo as riquezas da sua graça.",
+    "aprendizado": "Leia Efésios 1 e veja a remissão das ofensas em Cristo."
+  },
+  {
+    "id": "EPH-003",
+    "livro": "Efésios",
+    "pergunta": "Segundo Paulo, pelo que somos salvos?",
+    "opcoes": [
+      "Pelas nossas obras",
+      "Pela nossa força",
+      "Pela graça, por meio da fé"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Ef 2:8-9",
+    "versiculo": "Efésios 2:8-9",
+    "texto": "8 Porque pela graça sois salvos, por meio da fé; e isto não vem de vós; é dom de Deus. 9 Não vem das obras, para que ninguém se glorie.",
+    "aprendizado": "Leia Efésios 2 e veja que a salvação é dom de Deus."
+  },
+  {
+    "id": "EPH-004",
+    "livro": "Efésios",
+    "pergunta": "Para que fomos criados em Cristo Jesus?",
+    "opcoes": [
+      "Para as boas obras",
+      "Para ficar parados",
+      "Para julgar os outros"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Ef 2:10",
+    "versiculo": "Efésios 2:10",
+    "texto": "Porque somos feitura sua, criados em Cristo Jesus para as boas obras, as quais Deus preparou para que andássemos nelas.",
+    "aprendizado": "Leia Efésios 2 e veja que somos feitura de Deus."
+  },
+  {
+    "id": "EPH-005",
+    "livro": "Efésios",
+    "pergunta": "Que derribou Cristo, que é a nossa paz?",
+    "opcoes": [
+      "As muralhas de Jericó",
+      "A parede de separação",
+      "O templo de Jerusalém"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Ef 2:14",
+    "versiculo": "Efésios 2:14",
+    "texto": "Porque ele é a nossa paz, o qual de ambos os povos fez um; e, derribando a parede de separação que estava no meio,",
+    "aprendizado": "Leia Efésios 2 e veja como Cristo fez de dois povos um."
+  },
+  {
+    "id": "EPH-006",
+    "livro": "Efésios",
+    "pergunta": "Por amor de quem Paulo diz ser prisioneiro de Jesus Cristo?",
+    "opcoes": [
+      "Dos romanos",
+      "Dos fariseus",
+      "De vós, os gentios"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Ef 3:1",
+    "versiculo": "Efésios 3:1",
+    "texto": "Por esta causa eu, Paulo, sou o prisioneiro de Jesus Cristo por vós, os gentios;",
+    "aprendizado": "Leia Efésios 3 e veja o mistério que foi revelado a Paulo."
+  },
+  {
+    "id": "EPH-007",
+    "livro": "Efésios",
+    "pergunta": "Que diz o texto do que Deus é poderoso para fazer?",
+    "opcoes": [
+      "Muito mais abundantemente do que pedimos ou pensamos",
+      "Só o que pedimos",
+      "Menos do que pensamos"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Ef 3:20",
+    "versiculo": "Efésios 3:20",
+    "texto": "Ora, àquele que é poderoso para fazer tudo muito mais abundantemente do que pedimos ou pensamos, segundo o poder que em nós opera,",
+    "aprendizado": "Leia Efésios 3 e veja a oração de Paulo pelos efésios."
+  },
+  {
+    "id": "EPH-008",
+    "livro": "Efésios",
+    "pergunta": "Segundo o texto, quantos senhores, fés e batismos há?",
+    "opcoes": [
+      "Muitos, um para cada igreja",
+      "Um só Senhor, uma só fé, um só batismo",
+      "Dois de cada"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Ef 4:5",
+    "versiculo": "Efésios 4:5",
+    "texto": "Um só Senhor, uma só fé, um só batismo;",
+    "aprendizado": "Leia Efésios 4 e veja o chamado para guardar a unidade do Espírito."
+  },
+  {
+    "id": "EPH-009",
+    "livro": "Efésios",
+    "pergunta": "Qual destes dons o texto diz que ele deu?",
+    "opcoes": [
+      "Reis",
+      "Soldados",
+      "Evangelistas"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Ef 4:11",
+    "versiculo": "Efésios 4:11",
+    "texto": "E ele mesmo deu uns para apóstolos, e outros para profetas, e outros para evangelistas, e outros para pastores e doutores,",
+    "aprendizado": "Leia Efésios 4 e veja para que foram dados esses dons."
+  },
+  {
+    "id": "EPH-010",
+    "livro": "Efésios",
+    "pergunta": "Que diz o texto sobre a ira?",
+    "opcoes": [
+      "Não se ponha o sol sobre a vossa ira",
+      "Guardai a ira por um ano",
+      "Mostrai a ira a todos"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Ef 4:26",
+    "versiculo": "Efésios 4:26",
+    "texto": "Irai-vos, e não pequeis; não se ponha o sol sobre a vossa ira.",
+    "aprendizado": "Leia Efésios 4 e veja como deixar a velha maneira de viver."
+  },
+  {
+    "id": "EPH-011",
+    "livro": "Efésios",
+    "pergunta": "Que deve fazer aquele que furtava?",
+    "opcoes": [
+      "Esconder o que furtou",
+      "Trabalhar, para repartir com quem tem necessidade",
+      "Mudar de cidade"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Ef 4:28",
+    "versiculo": "Efésios 4:28",
+    "texto": "Aquele que furtava, não furte mais; antes trabalhe, obrando com suas mãos o que é bom, para que tenha que repartir com o que tiver necessidade.",
+    "aprendizado": "Leia Efésios 4 e veja como vive o novo homem."
+  },
+  {
+    "id": "EPH-012",
+    "livro": "Efésios",
+    "pergunta": "Que palavra deve sair da nossa boca?",
+    "opcoes": [
+      "Palavra para fazer rir",
+      "Palavra dura",
+      "Só a que for boa para edificação"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Ef 4:29",
+    "versiculo": "Efésios 4:29",
+    "texto": "Não saia da vossa boca nenhuma palavra torpe, mas só a que for boa para utilidade da edificação, para que dê graça aos que a ouvem.",
+    "aprendizado": "Leia Efésios 4 e veja o cuidado com as palavras."
+  },
+  {
+    "id": "EPH-013",
+    "livro": "Efésios",
+    "pergunta": "Como devemos perdoar uns aos outros?",
+    "opcoes": [
+      "Como Deus nos perdoou em Cristo",
+      "Só uma vez",
+      "Só aos amigos"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Ef 4:32",
+    "versiculo": "Efésios 4:32",
+    "texto": "Antes sede uns para com os outros benignos, misericordiosos, perdoando-vos uns aos outros, como também Deus vos perdoou em Cristo.",
+    "aprendizado": "Leia Efésios 4 e veja o chamado a ser benignos e misericordiosos."
+  },
+  {
+    "id": "EPH-014",
+    "livro": "Efésios",
+    "pergunta": "Que éramos antes, e que somos agora no Senhor?",
+    "opcoes": [
+      "Fracos, e agora fortes",
+      "Trevas, e agora luz",
+      "Pobres, e agora ricos"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Ef 5:8",
+    "versiculo": "Efésios 5:8",
+    "texto": "Porque de antes éreis trevas, mas agora sois luz no Senhor: andai como filhos da luz",
+    "aprendizado": "Leia Efésios 5 e veja como andar como filhos da luz."
+  },
+  {
+    "id": "EPH-015",
+    "livro": "Efésios",
+    "pergunta": "Em vez de embriagar-se com vinho, de que Paulo manda encher-se?",
+    "opcoes": [
+      "Da sabedoria dos homens",
+      "De comida",
+      "Do Espírito"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Ef 5:18",
+    "versiculo": "Efésios 5:18",
+    "texto": "E não vos embriagueis com vinho, em que há dissolução, mas enchei-vos do Espírito;",
+    "aprendizado": "Leia Efésios 5 e veja como andar prudentemente, como sábios."
+  },
+  {
+    "id": "EPH-016",
+    "livro": "Efésios",
+    "pergunta": "Que pede Paulo aos filhos?",
+    "opcoes": [
+      "Sede obedientes a vossos pais no Senhor",
+      "Saí logo de casa",
+      "Fazei o que quiserdes"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Ef 6:1",
+    "versiculo": "Efésios 6:1",
+    "texto": "Vós, filhos, sede obedientes a vossos pais no Senhor, porque isto é justo.",
+    "aprendizado": "Leia Efésios 6 e veja os conselhos de Paulo para a casa."
+  },
+  {
+    "id": "EPH-017",
+    "livro": "Efésios",
+    "pergunta": "Que diz o texto do mandamento Honra a teu pai e a tua mãe?",
+    "opcoes": [
+      "É o último mandamento",
+      "É o primeiro mandamento com promessa",
+      "Vale só para os jovens"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Ef 6:2",
+    "versiculo": "Efésios 6:2",
+    "texto": "Honra a teu pai e a tua mãe, que é o primeiro mandamento com promessa,",
+    "aprendizado": "Leia Efésios 6 e veja a promessa ligada a esse mandamento."
+  },
+  {
+    "id": "EPH-018",
+    "livro": "Efésios",
+    "pergunta": "Para que devemos revestir-nos de toda a armadura de Deus?",
+    "opcoes": [
+      "Para fazer guerra contra os homens",
+      "Para parecer fortes",
+      "Para estar firmes contra as ciladas do diabo"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Ef 6:11",
+    "versiculo": "Efésios 6:11",
+    "texto": "Revesti-vos de toda a armadura de Deus, para que possais estar firmes contra as astutas ciladas do diabo.",
+    "aprendizado": "Leia Efésios 6 e veja cada peça da armadura de Deus."
+  },
+  {
+    "id": "EPH-019",
+    "livro": "Efésios",
+    "pergunta": "Na armadura de Deus, o que é a espada do Espírito?",
+    "opcoes": [
+      "A palavra de Deus",
+      "A fé",
+      "A oração"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Ef 6:17",
+    "versiculo": "Efésios 6:17",
+    "texto": "Tomai também o capacete da salvação, e a espada do Espírito, que é a palavra de Deus:",
+    "aprendizado": "Leia Efésios 6 e veja a armadura que Deus nos dá."
+  },
+  {
+    "id": "EPH-020",
+    "livro": "Efésios",
+    "pergunta": "Quem Paulo enviou para informar os efésios de tudo?",
+    "opcoes": [
+      "Timóteo",
+      "Tíquico",
+      "Tito"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Ef 6:21",
+    "versiculo": "Efésios 6:21",
+    "texto": "Ora, para que vós também possais saber os meus negócios, e o que eu faço, Tíquico, irmão amado, e fiel ministro do Senhor, vos informará de tudo.",
+    "aprendizado": "Leia Efésios 6 e veja a despedida de Paulo aos efésios."
+  }
+]

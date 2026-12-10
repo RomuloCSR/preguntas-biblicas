@@ -1,0 +1,302 @@
+[
+  {
+    "id": "MRK-001",
+    "livro": "Marcos",
+    "pergunta": "Onde Jesus foi batizado por João?",
+    "opcoes": [
+      "No Jordão",
+      "No mar da Galileia",
+      "No tanque de Siloé"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Mc 1:9",
+    "versiculo": "Marcos 1:9",
+    "texto": "E aconteceu naqueles dias que Jesus, tendo ido de Nazaré, da Galileia, foi batizado por João, no Jordão.",
+    "aprendizado": "Leia Marcos 1 e veja o que aconteceu quando Jesus saiu da água."
+  },
+  {
+    "id": "MRK-002",
+    "livro": "Marcos",
+    "pergunta": "O que fizeram os pescadores quando Jesus os chamou?",
+    "opcoes": [
+      "Pediram tempo para pensar",
+      "Deixaram logo as suas redes e o seguiram",
+      "Voltaram para casa"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Mc 1:17-18",
+    "versiculo": "Marcos 1:17-18",
+    "texto": "17 E Jesus lhes disse: Vinde após mim, e eu farei que sejais pescadores de homens. 18 E, deixando logo as suas redes, o seguiram.",
+    "aprendizado": "Leia Marcos 1 e veja quem foram os primeiros chamados."
+  },
+  {
+    "id": "MRK-003",
+    "livro": "Marcos",
+    "pergunta": "Como os amigos levaram o paralítico até Jesus, por causa da multidão?",
+    "opcoes": [
+      "Esperaram a multidão sair",
+      "Entraram pela porta dos fundos",
+      "Descobriram o telhado e baixaram o leito"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Mc 2:4",
+    "versiculo": "Marcos 2:4",
+    "texto": "E, não podendo aproximar-se dele, por causa da multidão, descobriram o telhado onde estava, e, fazendo um buraco, baixaram o leito em que jazia o paralítico.",
+    "aprendizado": "Leia Marcos 2 e veja o que Jesus disse ao ver a fé deles."
+  },
+  {
+    "id": "MRK-004",
+    "livro": "Marcos",
+    "pergunta": "Segundo Jesus, quem necessita de médico?",
+    "opcoes": [
+      "Os que estão doentes",
+      "Os sãos",
+      "Os sacerdotes"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Mc 2:17",
+    "versiculo": "Marcos 2:17",
+    "texto": "E Jesus, tendo ouvido isto, disse-lhes: Os sãos não necessitam de médico, mas, sim, os que estão doentes; eu não vim chamar os justos, mas sim os pecadores, ao arrependimento.",
+    "aprendizado": "Leia Marcos 2 e veja por que Jesus comia com os pecadores."
+  },
+  {
+    "id": "MRK-005",
+    "livro": "Marcos",
+    "pergunta": "Quem Jesus chama de meu irmão, e minha irmã, e minha mãe?",
+    "opcoes": [
+      "Os que moram em Nazaré",
+      "Qualquer que fizer a vontade de Deus",
+      "Só os seus parentes"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Mc 3:35",
+    "versiculo": "Marcos 3:35",
+    "texto": "Porque qualquer que fizer a vontade de Deus esse é meu irmão, e minha irmã, e minha mãe.",
+    "aprendizado": "Leia Marcos 3 e veja quem estava sentado ao redor de Jesus."
+  },
+  {
+    "id": "MRK-006",
+    "livro": "Marcos",
+    "pergunta": "O que Jesus disse ao mar na tempestade?",
+    "opcoes": [
+      "Leva-nos à outra margem",
+      "Afasta-te de nós",
+      "Cala-te, aquieta-te"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Mc 4:39",
+    "versiculo": "Marcos 4:39",
+    "texto": "E ele, despertando, repreendeu o vento, e disse ao mar: Cala-te, aquieta-te. E o vento se aquietou, e houve grande bonança.",
+    "aprendizado": "Leia Marcos 4 e veja a pergunta dos discípulos depois da bonança."
+  },
+  {
+    "id": "MRK-007",
+    "livro": "Marcos",
+    "pergunta": "Quem se prostrou aos pés de Jesus pedindo pela filha moribunda?",
+    "opcoes": [
+      "Jairo, um dos principais da sinagoga",
+      "Um centurião romano",
+      "Nicodemos, um fariseu"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Mc 5:22-23",
+    "versiculo": "Marcos 5:22-23",
+    "texto": "22 E, eis que chegou um dos principais da sinagoga, por nome Jairo, e, vendo-o, prostrou-se aos seus pés, 23 E rogava-lhe muito, dizendo: Minha filha está moribunda; rogo-te que venhas e lhe imponhas as mãos para que sare, e viva.",
+    "aprendizado": "Leia Marcos 5 e veja o que Jesus fez na casa de Jairo."
+  },
+  {
+    "id": "MRK-008",
+    "livro": "Marcos",
+    "pergunta": "O que Jesus disse à mulher que tocou nas suas vestes?",
+    "opcoes": [
+      "Não me toques",
+      "Filha, a tua fé te salvou; vai em paz",
+      "Mostra-te ao sacerdote"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Mc 5:34",
+    "versiculo": "Marcos 5:34",
+    "texto": "E ele lhe disse: Filha, a tua fé te salvou; vai em paz, e sê curada deste teu açoite.",
+    "aprendizado": "Leia Marcos 5 e veja a fé daquela mulher no meio da multidão."
+  },
+  {
+    "id": "MRK-009",
+    "livro": "Marcos",
+    "pergunta": "Em sua terra, como o povo chamou Jesus?",
+    "opcoes": [
+      "O filho do sumo sacerdote",
+      "O pescador de Cafarnaum",
+      "O carpinteiro, filho de Maria"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Mc 6:3",
+    "versiculo": "Marcos 6:3",
+    "texto": "Não é este o carpinteiro, filho de Maria, e irmão de Tiago, e de José, e de Judas e de Simão? e não estão aqui conosco suas irmãs? E escandalizavam-se nele.",
+    "aprendizado": "Leia Marcos 6 e veja por que Jesus fez poucas maravilhas ali."
+  },
+  {
+    "id": "MRK-010",
+    "livro": "Marcos",
+    "pergunta": "Andando sobre o mar, o que Jesus disse aos discípulos assustados?",
+    "opcoes": [
+      "Tende bom ânimo; sou eu, não temais",
+      "Por que não remais?",
+      "Ficai quietos no barco"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Mc 6:50",
+    "versiculo": "Marcos 6:50",
+    "texto": "Porque todos o viam, e turbaram-se; mas logo falou com eles, e disse-lhes: Tende bom ânimo; sou eu, não temais.",
+    "aprendizado": "Leia Marcos 6 e veja o que aconteceu com o vento quando Jesus subiu ao barco."
+  },
+  {
+    "id": "MRK-011",
+    "livro": "Marcos",
+    "pergunta": "Depois que Jesus curou o surdo, o que o povo dizia?",
+    "opcoes": [
+      "Este é João Batista",
+      "Tudo faz bem: faz ouvir os surdos e falar os mudos",
+      "Ele faz isto pelo poder dos homens"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Mc 7:37",
+    "versiculo": "Marcos 7:37",
+    "texto": "E, admirando-se sobremaneira, diziam: Tudo faz bem: faz ouvir os surdos e falar os mudos.",
+    "aprendizado": "Leia Marcos 7 e veja como Jesus curou o homem surdo."
+  },
+  {
+    "id": "MRK-012",
+    "livro": "Marcos",
+    "pergunta": "Segundo Jesus, o que de nada aproveitaria ao homem?",
+    "opcoes": [
+      "Trabalhar e repartir com os pobres",
+      "Orar e jejuar em segredo",
+      "Ganhar todo o mundo e perder a sua alma"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Mc 8:36",
+    "versiculo": "Marcos 8:36",
+    "texto": "Pois que aproveitaria ao homem, se ganhasse todo o mundo e perdesse a sua alma?",
+    "aprendizado": "Leia Marcos 8 e veja o que Jesus diz sobre segui-lo."
+  },
+  {
+    "id": "MRK-013",
+    "livro": "Marcos",
+    "pergunta": "O que o pai do menino disse a Jesus, clamando com lágrimas?",
+    "opcoes": [
+      "Eu creio, Senhor! ajuda a minha incredulidade",
+      "Eu não creio em nada",
+      "Senhor, não és capaz"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Mc 9:24",
+    "versiculo": "Marcos 9:24",
+    "texto": "E logo o pai do menino, clamando com lágrimas, disse: Eu creio, Senhor! ajuda a minha incredulidade.",
+    "aprendizado": "Leia Marcos 9 e veja o que Jesus disse sobre tudo ser possível ao que crê."
+  },
+  {
+    "id": "MRK-014",
+    "livro": "Marcos",
+    "pergunta": "Segundo Jesus, quem quiser ser o primeiro deve ser o quê?",
+    "opcoes": [
+      "O mais rico de todos",
+      "O derradeiro de todos e o servo de todos",
+      "O mestre de todos"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Mc 9:35",
+    "versiculo": "Marcos 9:35",
+    "texto": "E ele, assentando-se, chamou os doze, e disse-lhes: Se alguém quiser ser o primeiro, será o derradeiro de todos e o servo de todos.",
+    "aprendizado": "Leia Marcos 9 e veja do que os discípulos discutiam no caminho."
+  },
+  {
+    "id": "MRK-015",
+    "livro": "Marcos",
+    "pergunta": "O que Bartimeu, o cego, clamava junto ao caminho de Jericó?",
+    "opcoes": [
+      "Dai-me uma esmola",
+      "Mestre, onde moras?",
+      "Jesus, filho de Davi! tem misericórdia de mim"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Mc 10:46-47",
+    "versiculo": "Marcos 10:46-47",
+    "texto": "46 Depois foram para Jericó. E, saindo ele de Jericó com seus discípulos, e uma grande multidão, Bartimeu, o cego, filho de Timeu, estava assentado junto do caminho, mendigando. 47 E, ouvindo que era Jesus de Nazaré, começou a clamar, e a dizer: Jesus, filho de Davi! tem misericórdia de mim.",
+    "aprendizado": "Leia Marcos 10 e veja o que Bartimeu pediu e recebeu."
+  },
+  {
+    "id": "MRK-016",
+    "livro": "Marcos",
+    "pergunta": "O que Jesus manda fazer quando estamos orando e temos algo contra alguém?",
+    "opcoes": [
+      "Perdoar",
+      "Parar de orar",
+      "Esperar o outro pedir perdão"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Mc 11:25",
+    "versiculo": "Marcos 11:25",
+    "texto": "E, quando estiverdes orando, perdoai, se tendes alguma coisa contra alguém, para que vosso Pai, que está nos céus, vos perdoe as vossas ofensas;",
+    "aprendizado": "Leia Marcos 11 e veja o que Jesus ensina sobre fé e oração."
+  },
+  {
+    "id": "MRK-017",
+    "livro": "Marcos",
+    "pergunta": "Por que a pobre viúva deitou mais do que todos na arca do tesouro?",
+    "opcoes": [
+      "Porque deu muitas moedas de ouro",
+      "Porque, da sua pobreza, deitou tudo o que tinha",
+      "Porque deu na frente de todos"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Mc 12:43-44",
+    "versiculo": "Marcos 12:43-44",
+    "texto": "43 E, chamando os seus discípulos, disse-lhes: Em verdade vos digo que esta pobre viúva deitou mais do que todos os que deitaram na arca do tesouro, 44 Porque todos ali deitaram do que lhes sobejava, mas esta, da sua pobreza, deitou tudo o que tinha, todo o seu sustento.",
+    "aprendizado": "Leia Marcos 12 e veja o que Jesus observava junto à arca do tesouro."
+  },
+  {
+    "id": "MRK-018",
+    "livro": "Marcos",
+    "pergunta": "Em Betânia, o que a mulher fez com o vaso de alabastro?",
+    "opcoes": [
+      "Guardou-o para o sepulcro",
+      "Vendeu-o para os pobres",
+      "Quebrou o vaso e derramou o unguento de nardo sobre a cabeça de Jesus"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Mc 14:3",
+    "versiculo": "Marcos 14:3",
+    "texto": "E, estando ele em Betânia, assentado à mesa, em casa de Simão, o leproso, veio uma mulher, que trazia um vaso de alabastro, com unguento de nardo puro, de muito preço, e, quebrando o vaso, lho derramou sobre a cabeça.",
+    "aprendizado": "Leia Marcos 14 e veja como Jesus defendeu aquela mulher."
+  },
+  {
+    "id": "MRK-019",
+    "livro": "Marcos",
+    "pergunta": "Diante da cruz, o que disse o centurião?",
+    "opcoes": [
+      "Verdadeiramente este homem era o Filho de Deus",
+      "Este homem era um profeta qualquer",
+      "Ninguém sabe quem ele era"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Mc 15:39",
+    "versiculo": "Marcos 15:39",
+    "texto": "E o centurião, que estava defronte dele, vendo que assim clamando expirara, disse: Verdadeiramente este homem era o Filho de Deus.",
+    "aprendizado": "Leia Marcos 15 e veja o que o centurião viu diante da cruz."
+  },
+  {
+    "id": "MRK-020",
+    "livro": "Marcos",
+    "pergunta": "Depois de ressuscitado, o que Jesus mandou os discípulos fazerem?",
+    "opcoes": [
+      "Ficar escondidos em Jerusalém",
+      "Ir por todo o mundo e pregar o evangelho a toda a criatura",
+      "Voltar a pescar na Galileia"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Mc 16:15",
+    "versiculo": "Marcos 16:15",
+    "texto": "E disse-lhes: Ide por todo o mundo, pregai o evangelho a toda a criatura:",
+    "aprendizado": "Leia Marcos 16 e veja como os discípulos saíram a pregar."
+  }
+]

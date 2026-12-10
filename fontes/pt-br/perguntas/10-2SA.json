@@ -1,0 +1,452 @@
+[
+  {
+    "id": "2SA-001",
+    "livro": "2 Samuel",
+    "pergunta": "O que Davi fez ao saber da morte de Saul e de Jônatas?",
+    "opcoes": [
+      "Partiu para a terra dos filisteus",
+      "Fez uma festa de vitória",
+      "Lamentou-os com uma lamentação"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 2Sm 1:17",
+    "versiculo": "2 Samuel 1:17",
+    "texto": "E lamentou Davi a Saul e a Jônatas, seu filho, com esta lamentação,",
+    "aprendizado": "Leia 2 Samuel 1 e veja o lamento de Davi por Saul e Jônatas."
+  },
+  {
+    "id": "2SA-002",
+    "livro": "2 Samuel",
+    "pergunta": "O que acontecia na longa guerra entre a casa de Saul e a casa de Davi?",
+    "opcoes": [
+      "A casa de Saul venceu",
+      "As duas casas fizeram paz logo",
+      "Davi se ia fortalecendo, e a casa de Saul enfraquecendo"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 2Sm 3:1",
+    "versiculo": "2 Samuel 3:1",
+    "texto": "E houve uma longa guerra entre a casa de Saul e a casa de Davi: porém Davi se ia fortalecendo, mas os da casa de Saul se iam enfraquecendo.",
+    "aprendizado": "Leia 2 Samuel 3 e veja como Davi se fortaleceu."
+  },
+  {
+    "id": "2SA-003",
+    "livro": "2 Samuel",
+    "pergunta": "Com que idade Davi começou a reinar?",
+    "opcoes": [
+      "Trinta anos",
+      "Vinte anos",
+      "Cinquenta anos"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 2Sm 5:4",
+    "versiculo": "2 Samuel 5:4",
+    "texto": "Da idade de trinta anos era Davi quando começou a reinar: quarenta anos reinou.",
+    "aprendizado": "Leia 2 Samuel 5 e veja como Davi foi ungido rei sobre todo o Israel."
+  },
+  {
+    "id": "2SA-004",
+    "livro": "2 Samuel",
+    "pergunta": "Que fortaleza Davi tomou, que passou a ser a cidade de Davi?",
+    "opcoes": [
+      "A fortaleza de Sião",
+      "A fortaleza de Gaza",
+      "A fortaleza de Jericó"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 2Sm 5:7",
+    "versiculo": "2 Samuel 5:7",
+    "texto": "Porém Davi tomou a fortaleza de Sião: esta é a cidade de Davi.",
+    "aprendizado": "Leia 2 Samuel 5 e veja como Davi tomou Jerusalém."
+  },
+  {
+    "id": "2SA-005",
+    "livro": "2 Samuel",
+    "pergunta": "Por que Davi ia crescendo cada vez mais?",
+    "opcoes": [
+      "Porque os filisteus o ajudavam",
+      "Porque o Senhor Deus dos exércitos era com ele",
+      "Porque tinha muitos cavalos"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 2Sm 5:10",
+    "versiculo": "2 Samuel 5:10",
+    "texto": "E Davi se ia cada vez mais aumentando e crescendo, porque o Senhor Deus dos exércitos era com ele.",
+    "aprendizado": "Leia 2 Samuel 5 e veja como o Senhor confirmou o reino de Davi."
+  },
+  {
+    "id": "2SA-006",
+    "livro": "2 Samuel",
+    "pergunta": "Que sinal o Senhor deu a Davi para atacar os filisteus?",
+    "opcoes": [
+      "Um estrondo de marcha pelas copas das amoreiras",
+      "Um trovão no meio da noite",
+      "Uma nuvem sobre o arraial"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 2Sm 5:23-24",
+    "versiculo": "2 Samuel 5:23-24",
+    "texto": "23 E Davi consultou ao Senhor, o qual disse: Não subirás: mas rodeia por detrás deles, e virás a eles por defronte das amoreiras. 24 E há de ser que, ouvindo tu um estrondo de marcha pelas copas das amoreiras, então te apressarás: porque o Senhor saiu então diante de ti, a ferir o arraial dos filisteus.",
+    "aprendizado": "Leia 2 Samuel 5 e veja como Davi consultou o Senhor em cada batalha."
+  },
+  {
+    "id": "2SA-007",
+    "livro": "2 Samuel",
+    "pergunta": "O que aconteceu à casa de Obede-edom enquanto a arca ficou ali?",
+    "opcoes": [
+      "Foi abandonada",
+      "O Senhor a abençoou",
+      "Pegou fogo"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 2Sm 6:11",
+    "versiculo": "2 Samuel 6:11",
+    "texto": "E ficou a arca do Senhor em casa de Obede-edom, o geteu, três meses: e abençoou o Senhor a Obede-edom, e a toda a sua casa.",
+    "aprendizado": "Leia 2 Samuel 6 e veja o caminho da arca até Jerusalém."
+  },
+  {
+    "id": "2SA-008",
+    "livro": "2 Samuel",
+    "pergunta": "Como Davi se portou diante do Senhor quando a arca subia?",
+    "opcoes": [
+      "Escondeu-se do povo",
+      "Ficou sentado em silêncio",
+      "Saltava com todas as suas forças"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 2Sm 6:14",
+    "versiculo": "2 Samuel 6:14",
+    "texto": "E Davi saltava com todas as suas forças diante do Senhor: e estava Davi cingido de um efod de linho.",
+    "aprendizado": "Leia 2 Samuel 6 e veja a alegria de Davi diante do Senhor."
+  },
+  {
+    "id": "2SA-009",
+    "livro": "2 Samuel",
+    "pergunta": "O que Davi disse ao profeta Natan sobre a arca?",
+    "opcoes": [
+      "A arca devia voltar a Silo",
+      "Ele morava em casa de cedros, e a arca dentro de cortinas",
+      "A arca estava perdida"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 2Sm 7:2",
+    "versiculo": "2 Samuel 7:2",
+    "texto": "Disse o rei ao profeta Natan: Ora olha, eu moro em casa de cedros, e a arca de Deus mora dentro de cortinas.",
+    "aprendizado": "Leia 2 Samuel 7 e veja o desejo de Davi de fazer casa para Deus."
+  },
+  {
+    "id": "2SA-010",
+    "livro": "2 Samuel",
+    "pergunta": "Quem, segundo o Senhor, edificaria uma casa ao seu nome?",
+    "opcoes": [
+      "O próprio Davi",
+      "A semente de Davi, que sairia das suas entranhas",
+      "O profeta Natan"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 2Sm 7:12-13",
+    "versiculo": "2 Samuel 7:12-13",
+    "texto": "12 Quando teus dias forem completos, e vieres a dormir com teus pais, então farei levantar depois de ti a tua semente, que sair das tuas entranhas, e estabelecerei o seu reino. 13 Este edificará uma casa ao meu nome, e confirmarei o trono do seu reino para sempre.",
+    "aprendizado": "Leia 2 Samuel 7 e veja a promessa do Senhor a Davi."
+  },
+  {
+    "id": "2SA-011",
+    "livro": "2 Samuel",
+    "pergunta": "Com que pergunta Davi começou a sua oração diante do Senhor?",
+    "opcoes": [
+      "Por que demoraste tanto?",
+      "Quando reinará meu filho?",
+      "Quem sou eu, Senhor JEOVÁ?"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 2Sm 7:18",
+    "versiculo": "2 Samuel 7:18",
+    "texto": "Então entrou o rei Davi, e ficou perante o Senhor, e disse: Quem sou eu, Senhor JEOVÁ, e qual é a minha casa, que me trouxeste até aqui?",
+    "aprendizado": "Leia 2 Samuel 7 e veja a oração de gratidão de Davi."
+  },
+  {
+    "id": "2SA-012",
+    "livro": "2 Samuel",
+    "pergunta": "Como Davi reinava sobre todo o Israel?",
+    "opcoes": [
+      "Fazia direito e justiça a todo o seu povo",
+      "Governava só a tribo de Judá",
+      "Cobrava tributos pesados"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 2Sm 8:15",
+    "versiculo": "2 Samuel 8:15",
+    "texto": "Reinou pois Davi sobre todo o Israel: e Davi fazia direito e justiça a todo o seu povo.",
+    "aprendizado": "Leia 2 Samuel 8 e veja como o Senhor ajudava Davi por onde ia."
+  },
+  {
+    "id": "2SA-013",
+    "livro": "2 Samuel",
+    "pergunta": "Por amor de quem Davi usou de beneficência com Mefibosete?",
+    "opcoes": [
+      "De Abner, o capitão",
+      "De Jônatas, seu pai",
+      "De Samuel, o profeta"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 2Sm 9:7",
+    "versiculo": "2 Samuel 9:7",
+    "texto": "E disse-lhe Davi: Não temas, porque decerto usarei contigo de beneficência por amor de Jônatas, teu pai, e te restituirei todas as terras de Saul, teu pai, e tu de contínuo comerás pão à minha mesa.",
+    "aprendizado": "Leia 2 Samuel 9 e veja como Mefibosete passou a comer à mesa do rei."
+  },
+  {
+    "id": "2SA-014",
+    "livro": "2 Samuel",
+    "pergunta": "O que Joabe disse depois de 'esforcemo-nos pelo nosso povo'?",
+    "opcoes": [
+      "Fujamos se for preciso",
+      "Faça o Senhor o que bem parecer aos seus olhos",
+      "A vitória é nossa pela nossa força"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 2Sm 10:12",
+    "versiculo": "2 Samuel 10:12",
+    "texto": "Esforça-te, pois, e esforcemo-nos pelo nosso povo, e pelas cidades de nosso Deus: e faça o Senhor então o que bem parecer aos seus olhos.",
+    "aprendizado": "Leia 2 Samuel 10 e veja o ânimo de Joabe antes da batalha."
+  },
+  {
+    "id": "2SA-015",
+    "livro": "2 Samuel",
+    "pergunta": "Onde Davi ficou no tempo em que os reis saem à guerra?",
+    "opcoes": [
+      "No arraial, com Joabe",
+      "Em Jerusalém",
+      "Em Hebrom"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 2Sm 11:1",
+    "versiculo": "2 Samuel 11:1",
+    "texto": "E aconteceu que, tendo decorrido um ano, no tempo em que os reis saem, enviou Davi a Joabe, e a seus servos com ele, e a todo o Israel, para que destruíssem os filhos de Amom, e cercassem a Raba; porém Davi ficou em Jerusalém.",
+    "aprendizado": "Leia 2 Samuel 11 e veja o que pareceu mal aos olhos do Senhor."
+  },
+  {
+    "id": "2SA-016",
+    "livro": "2 Samuel",
+    "pergunta": "O que Natan disse a Davi depois de contar a história do pobre?",
+    "opcoes": [
+      "Tu és este homem",
+      "Esse homem já morreu",
+      "Tu és um bom rei"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 2Sm 12:7",
+    "versiculo": "2 Samuel 12:7",
+    "texto": "Então disse Natan a Davi: Tu és este homem. Assim diz o Senhor Deus de Israel: Eu te ungi rei sobre Israel, e eu te livrei das mãos de Saul,",
+    "aprendizado": "Leia 2 Samuel 12 e veja como o profeta Natan confrontou Davi."
+  },
+  {
+    "id": "2SA-017",
+    "livro": "2 Samuel",
+    "pergunta": "O que Davi disse ao ser confrontado por Natan?",
+    "opcoes": [
+      "A culpa é de Joabe",
+      "Eu não fiz nada",
+      "Pequei contra o Senhor"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 2Sm 12:13",
+    "versiculo": "2 Samuel 12:13",
+    "texto": "Então disse Davi a Natan: Pequei contra o Senhor. E disse Natan a Davi: Também o Senhor traspassou o teu pecado; não morrerás.",
+    "aprendizado": "Leia 2 Samuel 12 e veja o arrependimento de Davi."
+  },
+  {
+    "id": "2SA-018",
+    "livro": "2 Samuel",
+    "pergunta": "O que a mulher de Tecoa disse que Deus faz pelo desterrado?",
+    "opcoes": [
+      "Pensa meios para que o desterrado não fique longe dele",
+      "Esquece-o para sempre",
+      "Tira-lhe logo a vida"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 2Sm 14:14",
+    "versiculo": "2 Samuel 14:14",
+    "texto": "Porque certamente morreremos, e seremos como águas derramadas na terra, que não se ajuntam mais: Deus pois lhe não tirará a vida, mas ideará pensamentos, para que se não desterre dele o seu desterrado.",
+    "aprendizado": "Leia 2 Samuel 14 e veja as palavras da mulher de Tecoa ao rei."
+  },
+  {
+    "id": "2SA-019",
+    "livro": "2 Samuel",
+    "pergunta": "O que Absalão fazia com os homens de Israel que vinham ao rei para juízo?",
+    "opcoes": [
+      "Mandava-os de volta sem falar",
+      "Furtava o coração deles",
+      "Levava-os presos ao rei"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 2Sm 15:6",
+    "versiculo": "2 Samuel 15:6",
+    "texto": "E desta maneira fazia Absalão a todo o Israel que vinha ao rei para juízo: assim furtava Absalão o coração dos homens de Israel.",
+    "aprendizado": "Leia 2 Samuel 15 e veja como Absalão se levantou contra o pai."
+  },
+  {
+    "id": "2SA-020",
+    "livro": "2 Samuel",
+    "pergunta": "O que Itai jurou ao rei Davi?",
+    "opcoes": [
+      "Ficar com ele, seja para morte seja para vida",
+      "Voltar para a sua terra",
+      "Lutar só se fosse pago"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 2Sm 15:21",
+    "versiculo": "2 Samuel 15:21",
+    "texto": "Respondeu porém Itai ao rei, e disse: Vive o Senhor, e vive o rei meu senhor, que no lugar em que estiver o rei meu senhor, seja para morte seja para vida, aí certamente estará também o teu servidor.",
+    "aprendizado": "Leia 2 Samuel 15 e veja a lealdade de Itai, o geteu."
+  },
+  {
+    "id": "2SA-021",
+    "livro": "2 Samuel",
+    "pergunta": "O que Davi esperava do Senhor enquanto Simei o amaldiçoava?",
+    "opcoes": [
+      "Que lhe desse um exército novo",
+      "Que destruísse logo a Simei",
+      "Que olhasse para a sua miséria e lhe pagasse com bem"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 2Sm 16:12",
+    "versiculo": "2 Samuel 16:12",
+    "texto": "Porventura o Senhor olhará para a minha miséria: e o Senhor me pagará com bem sua maldição deste dia.",
+    "aprendizado": "Leia 2 Samuel 16 e veja como Davi suportou as maldições de Simei."
+  },
+  {
+    "id": "2SA-022",
+    "livro": "2 Samuel",
+    "pergunta": "Por que o bom conselho de Aquitofel foi rejeitado?",
+    "opcoes": [
+      "Aquitofel fugiu antes de falar",
+      "Davi pagou a Absalão",
+      "O Senhor ordenara aniquilá-lo"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 2Sm 17:14",
+    "versiculo": "2 Samuel 17:14",
+    "texto": "Então disse Absalão e todos os homens de Israel: Melhor é o conselho de Husai, o arquita, do que o conselho de Aquitofel (porém assim o Senhor o ordenara, para aniquilar o bom conselho de Aquitofel, para que o Senhor trouxesse o mal sobre Absalão).",
+    "aprendizado": "Leia 2 Samuel 17 e veja como o Senhor guardou Davi na fuga."
+  },
+  {
+    "id": "2SA-023",
+    "livro": "2 Samuel",
+    "pergunta": "O que Sobi, Maquir e Barzilai trouxeram a Davi em Mahanaim?",
+    "opcoes": [
+      "Armas e cavalos",
+      "Ouro e prata",
+      "Camas, vasilhas e comida"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 2Sm 17:27-29",
+    "versiculo": "2 Samuel 17:27-29",
+    "texto": "27 E sucedeu que, chegando Davi a Mahanaim, Sobi, filho de Naás, de Raba, dos filhos de Amom, e Maquir, filho de Amiel, de Lo-debar, e Barzilai, o gileadita, de Rogelim, 28 Tomaram camas e bacias, e vasilhas de barro, e trigo, e cevada, e farinha, e grão torrado, e favas, e lentilhas, também torradas, 29 E mel, e manteiga, e ovelhas, e queijos de vacas, e os trouxeram a Davi e ao povo que com ele estava, para comerem, porque disseram: Este povo no deserto está faminto, e cansado, e sedento.",
+    "aprendizado": "Leia 2 Samuel 17 e veja os amigos que sustentaram Davi no deserto."
+  },
+  {
+    "id": "2SA-024",
+    "livro": "2 Samuel",
+    "pergunta": "Que ordem Davi deu aos capitães acerca de Absalão?",
+    "opcoes": [
+      "Que o expulsassem da terra",
+      "Que o tratassem brandamente",
+      "Que o trouxessem preso"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 2Sm 18:5",
+    "versiculo": "2 Samuel 18:5",
+    "texto": "E o rei deu ordem a Joabe, e a Abisai, e a Itai, dizendo: Brandamente tratai por amor de mim ao mancebo, a Absalão. E todo o povo ouviu quando o rei deu ordem a todos os capitães acerca de Absalão.",
+    "aprendizado": "Leia 2 Samuel 18 e veja que Davi disse: Brandamente tratai por amor de mim ao mancebo, a Absalão."
+  },
+  {
+    "id": "2SA-025",
+    "livro": "2 Samuel",
+    "pergunta": "Por que Barzilai não quis subir com o rei a Jerusalém?",
+    "opcoes": [
+      "Porque já tinha oitenta anos",
+      "Porque tinha medo de Absalão",
+      "Porque não gostava de Davi"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 2Sm 19:34-35",
+    "versiculo": "2 Samuel 19:34-35",
+    "texto": "34 Porém Barzilai disse ao rei: Quantos serão os dias dos anos da minha vida, para que suba com o rei a Jerusalém? 35 Da idade de oitenta anos sou eu hoje; poderia eu discernir entre bom e mau? poderia o teu servo ter gosto no que comer e beber? Poderia eu mais ouvir a voz dos cantores e cantoras? E porque será o teu servo ainda pesado ao rei meu senhor?",
+    "aprendizado": "Leia 2 Samuel 19 e veja como Davi abençoou Barzilai."
+  },
+  {
+    "id": "2SA-026",
+    "livro": "2 Samuel",
+    "pergunta": "Como Davi chama o Senhor no seu cântico?",
+    "opcoes": [
+      "Meu rochedo, meu lugar forte e meu libertador",
+      "Meu ouro e minha prata",
+      "Meu servo e meu soldado"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 2Sm 22:2",
+    "versiculo": "2 Samuel 22:2",
+    "texto": "Disse pois: O Senhor é o meu rochedo, e o meu lugar forte, e o meu libertador.",
+    "aprendizado": "Leia 2 Samuel 22 e veja o cântico de livramento de Davi."
+  },
+  {
+    "id": "2SA-027",
+    "livro": "2 Samuel",
+    "pergunta": "O que Davi diz que faz pelo seu Deus?",
+    "opcoes": [
+      "Para o sol",
+      "Abre o mar",
+      "Salta um muro"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 2Sm 22:30",
+    "versiculo": "2 Samuel 22:30",
+    "texto": "Porque contigo passo pelo meio de um esquadrão: pelo meu Deus salto um muro.",
+    "aprendizado": "Leia 2 Samuel 22 e veja o que Davi canta sobre a ajuda de Deus."
+  },
+  {
+    "id": "2SA-028",
+    "livro": "2 Samuel",
+    "pergunta": "O que Davi fez com a água de Belém que os três valentes trouxeram?",
+    "opcoes": [
+      "Bebeu-a toda",
+      "Guardou-a para outro dia",
+      "Derramou-a perante o Senhor"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 2Sm 23:15-16",
+    "versiculo": "2 Samuel 23:15-16",
+    "texto": "15 E teve Davi desejo, e disse: Quem me dera beber da água da cisterna de Belém, que está junto à porta! 16 Então aqueles três valentes romperam pelo arraial dos filisteus, e tiraram água da cisterna de Belém, que está junto à porta, e a tomaram, e a trouxeram a Davi; porém ele não a quis beber, mas derramou-a perante o Senhor,",
+    "aprendizado": "Leia 2 Samuel 23 e veja por que Davi não quis beber aquela água."
+  },
+  {
+    "id": "2SA-029",
+    "livro": "2 Samuel",
+    "pergunta": "Por que Davi preferiu cair nas mãos do Senhor?",
+    "opcoes": [
+      "Porque muitas são as suas misericórdias",
+      "Porque Gade mandou fugir",
+      "Porque os homens são mais fortes"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 2Sm 24:14",
+    "versiculo": "2 Samuel 24:14",
+    "texto": "Então disse Davi a Gade: Estou em grande angústia: porém caiamos nas mãos do Senhor, porque muitas são as suas misericórdias; mas nas mãos dos homens não caia eu.",
+    "aprendizado": "Leia 2 Samuel 24 e veja como Davi se arrependeu do censo."
+  },
+  {
+    "id": "2SA-030",
+    "livro": "2 Samuel",
+    "pergunta": "Por que Davi não aceitou de graça a eira de Arauna?",
+    "opcoes": [
+      "Arauna era estrangeiro",
+      "Não queria oferecer ao Senhor o que não lhe custasse nada",
+      "A eira era pequena demais"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 2Sm 24:24",
+    "versiculo": "2 Samuel 24:24",
+    "texto": "Porém o rei disse a Arauna: Não, porém por certo preço to comprarei, porque não oferecerei ao Senhor meu Deus holocaustos que me não custem nada. Assim Davi comprou a eira e os bois por cinquenta siclos de prata.",
+    "aprendizado": "Leia 2 Samuel 24 e veja como Davi comprou a eira de Arauna."
+  }
+]

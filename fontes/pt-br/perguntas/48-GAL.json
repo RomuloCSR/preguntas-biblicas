@@ -1,0 +1,302 @@
+[
+  {
+    "id": "GAL-001",
+    "livro": "Gálatas",
+    "pergunta": "Segundo Paulo, por quem ele foi feito apóstolo?",
+    "opcoes": [
+      "Pelos apóstolos de Jerusalém",
+      "Por Jesus Cristo e por Deus Pai",
+      "Por um conselho de homens"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Gl 1:1",
+    "versiculo": "Gálatas 1:1",
+    "texto": "Paulo apóstolo (não da parte dos homens, nem por homem algum, mas por Jesus Cristo, e por Deus Pai, que o ressuscitou dos mortos)",
+    "aprendizado": "Leia Gálatas 1 e veja como Paulo defende o evangelho que recebeu."
+  },
+  {
+    "id": "GAL-002",
+    "livro": "Gálatas",
+    "pergunta": "A quem foi escrita esta carta?",
+    "opcoes": [
+      "Às igrejas da Galácia",
+      "À igreja em Roma",
+      "Aos de Colossos"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Gl 1:2",
+    "versiculo": "Gálatas 1:2",
+    "texto": "E todos os irmãos que estão comigo, às igrejas da Galácia:",
+    "aprendizado": "Leia Gálatas 1 e veja a saudação de Paulo e dos irmãos que estavam com ele."
+  },
+  {
+    "id": "GAL-003",
+    "livro": "Gálatas",
+    "pergunta": "Que diz Paulo de si mesmo, se ainda procurasse comprazer aos homens?",
+    "opcoes": [
+      "Seria um bom líder",
+      "Ganharia muitos amigos",
+      "Não seria servo de Cristo"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Gl 1:10",
+    "versiculo": "Gálatas 1:10",
+    "texto": "Porque, persuado eu agora a homens ou a Deus? ou procuro comprazer a homens? se comprazera ainda aos homens, não seria servo de Cristo.",
+    "aprendizado": "Leia Gálatas 1 e veja que Paulo queria ser servo de Cristo."
+  },
+  {
+    "id": "GAL-004",
+    "livro": "Gálatas",
+    "pergunta": "Passados três anos, quantos dias Paulo ficou com Pedro em Jerusalém?",
+    "opcoes": [
+      "Quinze dias",
+      "Quarenta dias",
+      "Três dias"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Gl 1:18",
+    "versiculo": "Gálatas 1:18",
+    "texto": "Depois, passados três anos, fui a Jerusalém para ver a Pedro, e fiquei com ele quinze dias.",
+    "aprendizado": "Leia Gálatas 1 e veja o que Paulo fez depois que Deus lhe revelou seu Filho."
+  },
+  {
+    "id": "GAL-005",
+    "livro": "Gálatas",
+    "pergunta": "Que fizeram Tiago, Cefas e João, ao conhecer a graça dada a Paulo?",
+    "opcoes": [
+      "Mandaram-no embora",
+      "Deram as destras de parceria a ele e a Barnabé",
+      "Pediram-lhe que ficasse em Jerusalém"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Gl 2:9",
+    "versiculo": "Gálatas 2:9",
+    "texto": "E conhecendo Tiago, Cefas e João, que eram considerados como as colunas, a graça que se me havia dado, deram as destras de parceria comigo, e a Barnabé, para que nós fôssemos aos gentios, e eles à circuncisão;",
+    "aprendizado": "Leia Gálatas 2 e veja como Paulo foi enviado aos gentios."
+  },
+  {
+    "id": "GAL-006",
+    "livro": "Gálatas",
+    "pergunta": "Que fez Paulo quando Pedro chegou a Antioquia?",
+    "opcoes": [
+      "Recebeu-o com festa",
+      "Pediu-lhe a bênção",
+      "Resistiu-lhe na cara, porque era repreensível"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Gl 2:11",
+    "versiculo": "Gálatas 2:11",
+    "texto": "E, chegando Pedro a Antioquia, lhe resisti na cara, porque era repreensível.",
+    "aprendizado": "Leia Gálatas 2 e veja por que Paulo falou a Pedro diante de todos."
+  },
+  {
+    "id": "GAL-007",
+    "livro": "Gálatas",
+    "pergunta": "Segundo Paulo, quem vive nele?",
+    "opcoes": [
+      "Cristo",
+      "A lei",
+      "Os seus desejos"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Gl 2:20",
+    "versiculo": "Gálatas 2:20",
+    "texto": "Já estou crucificado com Cristo; e vivo, não mais eu, mas Cristo vive em mim; e a vida que agora vivo na carne vivo-a na fé do Filho de Deus, o qual me amou, e se entregou a si mesmo por mim.",
+    "aprendizado": "Leia Gálatas 2 e veja o Filho de Deus que amou Paulo e se entregou por ele."
+  },
+  {
+    "id": "GAL-008",
+    "livro": "Gálatas",
+    "pergunta": "Pela lei, quem será justificado diante de Deus?",
+    "opcoes": [
+      "Os que guardam muitos preceitos",
+      "Ninguém",
+      "Só os sacerdotes"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Gl 3:11",
+    "versiculo": "Gálatas 3:11",
+    "texto": "E é evidente que pela lei ninguém será justificado diante de Deus, porque o justo viverá pela fé.",
+    "aprendizado": "Leia Gálatas 3 e veja que o justo viverá pela fé."
+  },
+  {
+    "id": "GAL-009",
+    "livro": "Gálatas",
+    "pergunta": "Segundo o texto, em quem todos vós sois um?",
+    "opcoes": [
+      "Em Abraão",
+      "Na lei",
+      "Em Cristo Jesus"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Gl 3:28",
+    "versiculo": "Gálatas 3:28",
+    "texto": "Nisto não há judeu nem grego; não há servo nem livre; não há macho nem fêmea; porque todos vós sois um em Cristo Jesus.",
+    "aprendizado": "Leia Gálatas 3 e veja que todos são filhos de Deus pela fé."
+  },
+  {
+    "id": "GAL-010",
+    "livro": "Gálatas",
+    "pergunta": "Vindo a plenitude dos tempos, que fez Deus?",
+    "opcoes": [
+      "Enviou o seu Filho, nascido de mulher",
+      "Deu uma nova lei",
+      "Levantou um rei em Israel"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Gl 4:4",
+    "versiculo": "Gálatas 4:4",
+    "texto": "Mas, vindo a plenitude dos tempos, Deus enviou o seu Filho, nascido de mulher, nascido sob a lei,",
+    "aprendizado": "Leia Gálatas 4 e veja como passamos de servos a filhos."
+  },
+  {
+    "id": "GAL-011",
+    "livro": "Gálatas",
+    "pergunta": "Que clama o Espírito do Filho, enviado aos nossos corações?",
+    "opcoes": [
+      "Hosana",
+      "Aba, Pai",
+      "Amém"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Gl 4:6",
+    "versiculo": "Gálatas 4:6",
+    "texto": "E, porque sois filhos, Deus enviou aos vossos corações o Espírito de seu Filho, que clama: Aba, Pai.",
+    "aprendizado": "Leia Gálatas 4 e veja que somos filhos e herdeiros por Deus."
+  },
+  {
+    "id": "GAL-012",
+    "livro": "Gálatas",
+    "pergunta": "Que pede Paulo sobre a liberdade com que Cristo nos libertou?",
+    "opcoes": [
+      "Que a guardemos em segredo",
+      "Que voltemos ao jugo",
+      "Que estejamos firmes nela"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Gl 5:1",
+    "versiculo": "Gálatas 5:1",
+    "texto": "Estai pois firmes na liberdade com que Cristo nos libertou, e não torneis a meter-vos debaixo do jugo da servidão.",
+    "aprendizado": "Leia Gálatas 5 e veja o jugo da servidão de que Paulo fala."
+  },
+  {
+    "id": "GAL-013",
+    "livro": "Gálatas",
+    "pergunta": "Como Paulo manda usar a liberdade?",
+    "opcoes": [
+      "Servindo uns aos outros pela caridade",
+      "Fazendo o que a carne quer",
+      "Vivendo cada um para si"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Gl 5:13",
+    "versiculo": "Gálatas 5:13",
+    "texto": "Porque vós, irmãos, fostes chamados à liberdade. Não useis da liberdade só para dar ocasião à carne, porém servi-vos uns aos outros pela caridade.",
+    "aprendizado": "Leia Gálatas 5 e veja o chamado à liberdade."
+  },
+  {
+    "id": "GAL-014",
+    "livro": "Gálatas",
+    "pergunta": "Em que palavra se cumpre toda a lei?",
+    "opcoes": [
+      "Guardarás o sábado",
+      "Amarás ao teu próximo como a ti mesmo",
+      "Não furtarás"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Gl 5:14",
+    "versiculo": "Gálatas 5:14",
+    "texto": "Porque toda a lei se cumpre numa só palavra, nesta: Amarás ao teu próximo como a ti mesmo.",
+    "aprendizado": "Leia Gálatas 5 e veja como andar em Espírito."
+  },
+  {
+    "id": "GAL-015",
+    "livro": "Gálatas",
+    "pergunta": "Qual destas virtudes faz parte do fruto do Espírito?",
+    "opcoes": [
+      "Riqueza",
+      "Fama",
+      "Mansidão"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Gl 5:22-23",
+    "versiculo": "Gálatas 5:22-23",
+    "texto": "22 Mas o fruto do Espírito é caridade, gozo, paz, longanimidade, benignidade, bondade, fé, mansidão, temperança. 23 Contra estas coisas não há lei.",
+    "aprendizado": "Leia Gálatas 5 e veja a lista completa do fruto do Espírito."
+  },
+  {
+    "id": "GAL-016",
+    "livro": "Gálatas",
+    "pergunta": "Que devemos levar uns dos outros, para cumprir a lei de Cristo?",
+    "opcoes": [
+      "As cargas",
+      "As riquezas",
+      "As culpas"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Gl 6:2",
+    "versiculo": "Gálatas 6:2",
+    "texto": "Levai as cargas um dos outros, e assim cumprireis a lei de Cristo.",
+    "aprendizado": "Leia Gálatas 6 e veja como ajudar o irmão com mansidão."
+  },
+  {
+    "id": "GAL-017",
+    "livro": "Gálatas",
+    "pergunta": "Que diz o texto sobre aquilo que o homem semear?",
+    "opcoes": [
+      "Será esquecido",
+      "Isso também ceifará",
+      "Outro o ceifará"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Gl 6:7",
+    "versiculo": "Gálatas 6:7",
+    "texto": "Não erreis: Deus não se deixa escarnecer; porque tudo o que o homem semear, isso também ceifará.",
+    "aprendizado": "Leia Gálatas 6 e veja que Deus não se deixa escarnecer."
+  },
+  {
+    "id": "GAL-018",
+    "livro": "Gálatas",
+    "pergunta": "Por que não devemos nos cansar de fazer bem?",
+    "opcoes": [
+      "Porque o mal acaba logo",
+      "Porque os homens nos louvarão",
+      "Porque a seu tempo ceifaremos"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Gl 6:9",
+    "versiculo": "Gálatas 6:9",
+    "texto": "E não nos cansemos de fazer bem, porque a seu tempo ceifaremos, se não houvermos desfalecido.",
+    "aprendizado": "Leia Gálatas 6 e veja o convite a fazer bem a todos."
+  },
+  {
+    "id": "GAL-019",
+    "livro": "Gálatas",
+    "pergunta": "Como Paulo diz que escreveu com sua própria mão?",
+    "opcoes": [
+      "Com grandes letras",
+      "Com tinta vermelha",
+      "Em hebraico"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Gl 6:11",
+    "versiculo": "Gálatas 6:11",
+    "texto": "Vede com que grandes letras vos escrevi por minha mão.",
+    "aprendizado": "Leia Gálatas 6 e veja as últimas palavras de Paulo aos gálatas."
+  },
+  {
+    "id": "GAL-020",
+    "livro": "Gálatas",
+    "pergunta": "Em que Paulo diz que se gloria?",
+    "opcoes": [
+      "Na lei",
+      "Na cruz de nosso Senhor Jesus Cristo",
+      "Na sua tribo"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Gl 6:14",
+    "versiculo": "Gálatas 6:14",
+    "texto": "Mas longe esteja de mim gloriar-me, a não ser na cruz de nosso Senhor Jesus Cristo, por quem o mundo está crucificado para mim e eu para o mundo.",
+    "aprendizado": "Leia Gálatas 6 e veja a nova criatura de que Paulo fala."
+  }
+]

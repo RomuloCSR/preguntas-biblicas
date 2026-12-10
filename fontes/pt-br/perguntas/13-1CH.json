@@ -1,0 +1,452 @@
+[
+  {
+    "id": "1CH-001",
+    "livro": "1 Crônicas",
+    "pergunta": "Quem, segundo o texto, começou a ser poderoso na terra?",
+    "opcoes": [
+      "Ninrode",
+      "Cus",
+      "Abraão"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 1Cr 1:10",
+    "versiculo": "1 Crônicas 1:10",
+    "texto": "E Cus gerou a Ninrode, que começou a ser poderoso na terra.",
+    "aprendizado": "Leia 1 Crônicas 1 e veja como a história começa em Adão e passa pelas famílias das nações."
+  },
+  {
+    "id": "1CH-002",
+    "livro": "1 Crônicas",
+    "pergunta": "Que lugar Davi ocupava entre os filhos de Jessé?",
+    "opcoes": [
+      "O primeiro",
+      "O terceiro",
+      "O sétimo"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 1Cr 2:13-15",
+    "versiculo": "1 Crônicas 2:13-15",
+    "texto": "13 E Jessé gerou a Eliah, seu primogênito, e Abinadabe, o segundo, e Simea, o terceiro, 14 Natanael, o quarto, Rada, o quinto, 15 Osem, o sexto, Davi, o sétimo.",
+    "aprendizado": "Leia 1 Crônicas 2 e veja a linhagem de Judá até Davi, filho de Jessé."
+  },
+  {
+    "id": "1CH-003",
+    "livro": "1 Crônicas",
+    "pergunta": "O que Jabes fez para receber a bênção que pediu?",
+    "opcoes": [
+      "Ofereceu mil holocaustos",
+      "Foi consultar um profeta",
+      "Invocou o Deus de Israel"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 1Cr 4:9-10",
+    "versiculo": "1 Crônicas 4:9-10",
+    "texto": "9 E foi Jabes mais ilustre do que seus irmãos: e sua mãe chamou o seu nome Jabes, dizendo: Porque com dores o pari. 10 Porque Jabes invocou o Deus de Israel, dizendo: Se me abençoares muitíssimo, e meus termos amplificares, e a tua mão for comigo, e fizeres que do mal não seja aflito! E Deus lhe concedeu o que lhe tinha pedido.",
+    "aprendizado": "Leia 1 Crônicas 4 e veja que Jabes invocou a Deus, e Deus lhe concedeu o que pediu."
+  },
+  {
+    "id": "1CH-004",
+    "livro": "1 Crônicas",
+    "pergunta": "Por que rubenitas, gaditas e a meia tribo de Manassés foram ajudados na batalha?",
+    "opcoes": [
+      "Porque clamaram a Deus e confiaram nele",
+      "Porque tinham mais soldados",
+      "Porque fizeram aliança com o Egito"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 1Cr 5:20",
+    "versiculo": "1 Crônicas 5:20",
+    "texto": "E foram ajudados contra eles, e os hagarenos e todos quantos estavam com eles foram entregues em sua mão; porque clamaram a Deus na peleja, e lhes deu ouvidos, porque confiaram nele.",
+    "aprendizado": "Leia 1 Crônicas 5 e veja que eles clamaram a Deus na peleja, e Deus lhes deu ouvidos."
+  },
+  {
+    "id": "1CH-005",
+    "livro": "1 Crônicas",
+    "pergunta": "Para que ofício Davi constituiu aqueles levitas depois que a arca teve repouso?",
+    "opcoes": [
+      "Para a guarda dos muros da cidade",
+      "Para o ofício do canto na casa do Senhor",
+      "Para cobrar os tributos do rei"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 1Cr 6:31-32",
+    "versiculo": "1 Crônicas 6:31-32",
+    "texto": "31 Estes são pois os que Davi constituiu para o ofício do canto na casa do Senhor, depois que a arca teve repouso. 32 E ministravam diante do tabernáculo da tenda da congregação com cantares, até que Salomão edificou a casa do Senhor em Jerusalém: e estiveram, segundo o seu costume, no seu ministério.",
+    "aprendizado": "Leia 1 Crônicas 6 e veja como Davi pôs levitas para ministrar com cantares diante do tabernáculo."
+  },
+  {
+    "id": "1CH-006",
+    "livro": "1 Crônicas",
+    "pergunta": "Por que os de Judá foram transportados a Babilônia?",
+    "opcoes": [
+      "Por falta de chuva na terra",
+      "Porque o rei os vendeu como servos",
+      "Por causa da sua transgressão"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 1Cr 9:1",
+    "versiculo": "1 Crônicas 9:1",
+    "texto": "E todo o Israel foi contado por genealogia: eis que estão escritos no livro dos reis de Israel: e os de Judá foram transportados a Babilônia, por causa da sua transgressão.",
+    "aprendizado": "Leia 1 Crônicas 9 e veja quem voltou a habitar em Jerusalém depois do cativeiro."
+  },
+  {
+    "id": "1CH-007",
+    "livro": "1 Crônicas",
+    "pergunta": "Onde os anciãos de Israel ungiram Davi rei sobre Israel?",
+    "opcoes": [
+      "Em Belém",
+      "Em Siló",
+      "Em Hebrom"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 1Cr 11:3",
+    "versiculo": "1 Crônicas 11:3",
+    "texto": "Também vieram todos os anciãos de Israel ao rei, a Hebrom, e Davi fez com eles aliança em Hebrom, perante o Senhor: e ungiram a Davi rei sobre Israel, conforme a palavra do Senhor pelo ministério de Samuel.",
+    "aprendizado": "Leia 1 Crônicas 11 e veja que Davi foi ungido conforme a palavra do Senhor por Samuel."
+  },
+  {
+    "id": "1CH-008",
+    "livro": "1 Crônicas",
+    "pergunta": "Por que Davi ia cada vez mais aumentando e crescendo?",
+    "opcoes": [
+      "Porque tinha o maior exército da terra",
+      "Porque o Senhor dos Exércitos era com ele",
+      "Porque Hirão lhe pagava tributo"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 1Cr 11:9",
+    "versiculo": "1 Crônicas 11:9",
+    "texto": "E ia-se Davi cada vez mais aumentando e crescendo; porque o Senhor dos Exércitos era com ele.",
+    "aprendizado": "Leia 1 Crônicas 11 e veja como Davi tomou a fortaleza de Sião e crescia."
+  },
+  {
+    "id": "1CH-009",
+    "livro": "1 Crônicas",
+    "pergunta": "O que Davi fez com a água do poço de Belém que os três valentes lhe trouxeram?",
+    "opcoes": [
+      "Bebeu e deu graças aos valentes",
+      "Repartiu a água entre o povo",
+      "Não a quis beber e a derramou ao Senhor"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 1Cr 11:17-19",
+    "versiculo": "1 Crônicas 11:17-19",
+    "texto": "17 E desejou Davi, e disse: Quem me dará a beber da água do poço de Belém, que está junto à porta? 18 Então aqueles três romperam pelo arraial dos filisteus, e tiraram água do poço de Belém, que estava à porta, e tomaram dela, e a trouxeram a Davi; porém Davi não a quis beber, mas a derramou ao Senhor, 19 E disse: Nunca meu Deus permita que faça tal! beberia eu o sangue destes homens com as suas vidas? Pois com perigo das suas vidas a trouxeram. E ele não a quis beber: isto fizeram aqueles três homens.",
+    "aprendizado": "Leia 1 Crônicas 11 e veja que Davi não quis beber a água trazida pelos três valentes e a derramou ao Senhor."
+  },
+  {
+    "id": "1CH-010",
+    "livro": "1 Crônicas",
+    "pergunta": "Segundo Amasai, por que havia paz com Davi e com quem o ajudava?",
+    "opcoes": [
+      "Porque Davi era o mais velho da casa",
+      "Porque o Deus de Davi o ajudava",
+      "Porque os filisteus tinham fugido"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 1Cr 12:18",
+    "versiculo": "1 Crônicas 12:18",
+    "texto": "Então entrou o espírito em Amasai, chefe de trinta, e disse: Nós somos teus, ó Davi! e contigo estamos, ó filho de Jessé! paz, paz contigo! e paz com quem te ajuda! pois que teu Deus te ajuda. E Davi os recebeu, e os fez capitães das tropas.",
+    "aprendizado": "Leia 1 Crônicas 12 e veja os homens que vieram de coração inteiro ajudar Davi."
+  },
+  {
+    "id": "1CH-011",
+    "livro": "1 Crônicas",
+    "pergunta": "Em que eram destros os chefes dos filhos de Issacar?",
+    "opcoes": [
+      "No uso do arco e da funda",
+      "Na ciência dos tempos, para saber o que Israel devia fazer",
+      "No trabalho com cedro e pedra"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 1Cr 12:32",
+    "versiculo": "1 Crônicas 12:32",
+    "texto": "E dos filhos de Issacar, destros na ciência dos tempos, para saberem o que Israel devia fazer, duzentos de seus chefes, e todos os seus irmãos seguiam a sua palavra.",
+    "aprendizado": "Leia 1 Crônicas 12 e veja como cada tribo veio a Davi com o que sabia fazer."
+  },
+  {
+    "id": "1CH-012",
+    "livro": "1 Crônicas",
+    "pergunta": "O que aconteceu na casa de Obede-edom enquanto a arca ficou ali?",
+    "opcoes": [
+      "O Senhor abençoou a casa e tudo quanto tinha",
+      "A casa foi atacada pelos filisteus",
+      "A família teve de fugir da cidade"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 1Cr 13:14",
+    "versiculo": "1 Crônicas 13:14",
+    "texto": "Assim ficou a arca de Deus com a família de Obede-edom, três meses em sua casa: e o Senhor abençoou a casa de Obede-edom, e tudo quanto tinha.",
+    "aprendizado": "Leia 1 Crônicas 13 e veja que a arca ficou três meses na casa de Obede-edom."
+  },
+  {
+    "id": "1CH-013",
+    "livro": "1 Crônicas",
+    "pergunta": "O que Davi entendeu quando Hirão, rei de Tiro, lhe mandou cedro e artífices?",
+    "opcoes": [
+      "Que Hirão queria guerra contra ele",
+      "Que o Senhor o tinha confirmado rei sobre Israel",
+      "Que devia morar em Tiro"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 1Cr 14:1-2",
+    "versiculo": "1 Crônicas 14:1-2",
+    "texto": "1 Então Hirão, rei de Tiro, mandou mensageiros a Davi, e madeira de cedro, e pedreiros, e carpinteiros, para lhe edificar uma casa. 2 E entendeu Davi que o Senhor o tinha confirmado rei sobre Israel; porque o seu reino se tinha muito exaltado por amor do seu povo Israel.",
+    "aprendizado": "Leia 1 Crônicas 14 e veja que o reino de Davi foi exaltado por amor do povo de Israel."
+  },
+  {
+    "id": "1CH-014",
+    "livro": "1 Crônicas",
+    "pergunta": "O que Davi fez antes de subir contra os filisteus?",
+    "opcoes": [
+      "Contou os seus soldados",
+      "Consultou a Deus",
+      "Pediu ajuda ao rei do Egito"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 1Cr 14:10",
+    "versiculo": "1 Crônicas 14:10",
+    "texto": "Então consultou Davi a Deus, dizendo: Subirei contra os filisteus, e nas minhas mãos os entregarás? E o Senhor lhe disse: Sobe, porque os entregarei nas tuas mãos.",
+    "aprendizado": "Leia 1 Crônicas 14 e veja como Davi perguntou a Deus antes de cada batalha."
+  },
+  {
+    "id": "1CH-015",
+    "livro": "1 Crônicas",
+    "pergunta": "Que sinal Deus deu a Davi para sair à peleja?",
+    "opcoes": [
+      "Um som de trombeta no monte",
+      "Um ruído de andadura pelas copas das amoreiras",
+      "Fogo descendo do céu"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 1Cr 14:15",
+    "versiculo": "1 Crônicas 14:15",
+    "texto": "E há de ser que, ouvindo tu um ruído de andadura pelas copas das amoreiras, então sai à peleja; porque Deus haverá saído diante de ti, a ferir o exército dos filisteus.",
+    "aprendizado": "Leia 1 Crônicas 14 e veja que Deus saiu diante de Davi contra os filisteus."
+  },
+  {
+    "id": "1CH-016",
+    "livro": "1 Crônicas",
+    "pergunta": "Segundo Davi, quem podia levar a arca de Deus?",
+    "opcoes": [
+      "Qualquer valente de Israel",
+      "Os filhos do rei",
+      "Somente os levitas"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 1Cr 15:2",
+    "versiculo": "1 Crônicas 15:2",
+    "texto": "Então disse Davi: Ninguém pode levar a arca de Deus, senão os levitas; porque o Senhor os elegeu, para levar a arca de Deus, e para o servirem eternamente.",
+    "aprendizado": "Leia 1 Crônicas 15 e veja como a arca subiu a Jerusalém segundo a ordenança, com júbilo."
+  },
+  {
+    "id": "1CH-017",
+    "livro": "1 Crônicas",
+    "pergunta": "No cântico de Davi, por que se deve louvar ao Senhor?",
+    "opcoes": [
+      "Porque é bom, e a sua benignidade dura perpetuamente",
+      "Porque o rei mandou louvar",
+      "Porque a guerra tinha acabado"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 1Cr 16:34",
+    "versiculo": "1 Crônicas 16:34",
+    "texto": "Louvai ao Senhor, porque é bom; pois a sua benignidade dura perpetuamente.",
+    "aprendizado": "Leia 1 Crônicas 16 e veja o cântico de ação de graças que Davi entregou aos cantores."
+  },
+  {
+    "id": "1CH-018",
+    "livro": "1 Crônicas",
+    "pergunta": "Quem, segundo a palavra do Senhor a Davi, lhe edificaria casa?",
+    "opcoes": [
+      "Um dos filhos de Davi, a sua semente",
+      "O próprio Davi",
+      "O profeta Natã"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 1Cr 17:11-12",
+    "versiculo": "1 Crônicas 17:11-12",
+    "texto": "11 E há de ser que, quando forem cumpridos os teus dias, para ires a teus pais, suscitarei a tua semente depois de ti, a qual será dos teus filhos, e confirmarei o seu reino. 12 Este me edificará casa; e eu confirmarei o seu trono para sempre.",
+    "aprendizado": "Leia 1 Crônicas 17 e veja a promessa de Deus de confirmar o trono para sempre."
+  },
+  {
+    "id": "1CH-019",
+    "livro": "1 Crônicas",
+    "pergunta": "Que pergunta Davi fez ao Senhor depois de ouvir a promessa?",
+    "opcoes": [
+      "Por que não posso edificar a casa?",
+      "Quem sou eu, Senhor Deus?",
+      "Quando hei de morrer?"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 1Cr 17:16",
+    "versiculo": "1 Crônicas 17:16",
+    "texto": "Então entrou o rei Davi, e ficou perante o Senhor: e disse: Quem sou eu, Senhor Deus? e qual é a minha casa, que me trouxestes até aqui?",
+    "aprendizado": "Leia 1 Crônicas 17 e veja a pergunta que Davi fez ao Senhor depois de ouvir a promessa."
+  },
+  {
+    "id": "1CH-020",
+    "livro": "1 Crônicas",
+    "pergunta": "Como Davi reinava sobre todo o Israel?",
+    "opcoes": [
+      "Governava só a tribo de Judá",
+      "Deixava o reino nas mãos dos capitães",
+      "Fazia juízo e justiça a todo o seu povo"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 1Cr 18:14",
+    "versiculo": "1 Crônicas 18:14",
+    "texto": "E Davi reinou sobre todo o Israel: e fazia juízo e justiça a todo o seu povo.",
+    "aprendizado": "Leia 1 Crônicas 18 e veja que o Senhor guardava Davi por onde quer que ia."
+  },
+  {
+    "id": "1CH-021",
+    "livro": "1 Crônicas",
+    "pergunta": "Por que Davi quis usar de beneficência com Hanum, filho de Naás?",
+    "opcoes": [
+      "Porque o pai de Hanum usou de beneficência com ele",
+      "Porque Hanum lhe pagava tributo",
+      "Porque Hanum era seu parente"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 1Cr 19:2",
+    "versiculo": "1 Crônicas 19:2",
+    "texto": "Então disse Davi: Usarei de beneficência com Hanum, filho de Naás, porque seu pai usou de beneficência comigo. Pelo que Davi enviou mensageiros para o consolarem acerca de seu pai. E, vindo os servos de Davi à terra dos filhos de Amom, a Hanum, para o consolarem,",
+    "aprendizado": "Leia 1 Crônicas 19 e veja como Davi enviou mensageiros para consolar Hanum."
+  },
+  {
+    "id": "1CH-022",
+    "livro": "1 Crônicas",
+    "pergunta": "Por que Davi preferiu cair nas mãos do Senhor?",
+    "opcoes": [
+      "Porque assim acabaria mais depressa",
+      "Porque Gade lhe mandou escolher isso",
+      "Porque são muitíssimas as suas misericórdias"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 1Cr 21:13",
+    "versiculo": "1 Crônicas 21:13",
+    "texto": "Então disse Davi a Gade: Estou em grande angústia; caia eu pois nas mãos do Senhor, porque são muitíssimas as suas misericórdias; mas que eu não caia nas mãos dos homens.",
+    "aprendizado": "Leia 1 Crônicas 21 e veja como Davi reconheceu o seu erro e confiou na misericórdia de Deus."
+  },
+  {
+    "id": "1CH-023",
+    "livro": "1 Crônicas",
+    "pergunta": "Por que Davi não aceitou a eira de Ornã de graça?",
+    "opcoes": [
+      "Para não oferecer holocausto sem custo",
+      "Porque a eira era pequena demais",
+      "Porque Ornã pediu muito ouro"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 1Cr 21:24",
+    "versiculo": "1 Crônicas 21:24",
+    "texto": "E disse o rei Davi a Ornã: Não, antes pelo seu valor a quero comprar: porque não tomarei o que é teu, para o Senhor; para que não ofereça holocausto sem custo.",
+    "aprendizado": "Leia 1 Crônicas 21 e veja que Davi pagou o valor e o Senhor respondeu com fogo do céu."
+  },
+  {
+    "id": "1CH-024",
+    "livro": "1 Crônicas",
+    "pergunta": "Por que Davi preparou materiais em abundância para a casa do Senhor?",
+    "opcoes": [
+      "Porque Salomão não queria edificar",
+      "Porque Salomão ainda era moço e tenro",
+      "Porque o povo pediu isso ao rei"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 1Cr 22:5",
+    "versiculo": "1 Crônicas 22:5",
+    "texto": "Porque dizia Davi: Salomão, meu filho, ainda é moço e tenro, e a casa que se há de edificar para o Senhor se há de fazer magnífica em excelência, para nome e glória em todas as terras; eu pois agora lhe prepararei materiais. Assim preparou Davi materiais em abundância, antes da sua morte.",
+    "aprendizado": "Leia 1 Crônicas 22 e veja como Davi preparou tudo e animou Salomão."
+  },
+  {
+    "id": "1CH-025",
+    "livro": "1 Crônicas",
+    "pergunta": "Quando os levitas deviam estar em pé para louvar e celebrar ao Senhor?",
+    "opcoes": [
+      "Só nos dias de festa",
+      "Cada manhã e semelhantemente à tarde",
+      "Somente uma vez por ano"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 1Cr 23:30",
+    "versiculo": "1 Crônicas 23:30",
+    "texto": "E para estarem cada manhã em pé para louvarem e celebrarem ao Senhor; e semelhantemente à tarde;",
+    "aprendizado": "Leia 1 Crônicas 23 e veja como Davi organizou o serviço dos levitas."
+  },
+  {
+    "id": "1CH-026",
+    "livro": "1 Crônicas",
+    "pergunta": "Quem entrava nas sortes da guarda dos cantores?",
+    "opcoes": [
+      "O pequeno como o grande, o mestre com o discípulo",
+      "Só os mestres mais velhos",
+      "Só os filhos de Asafe"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 1Cr 25:8",
+    "versiculo": "1 Crônicas 25:8",
+    "texto": "E deitaram as sortes acerca da guarda igualmente, assim o pequeno como o grande, o mestre juntamente com o discípulo.",
+    "aprendizado": "Leia 1 Crônicas 25 e veja como Asafe, Hemã e Jedutun serviam com harpas e saltérios."
+  },
+  {
+    "id": "1CH-027",
+    "livro": "1 Crônicas",
+    "pergunta": "Por que Davi não contou os de vinte anos para baixo?",
+    "opcoes": [
+      "Porque eram poucos",
+      "Porque não iam à guerra",
+      "Porque o Senhor dissera que multiplicaria Israel como as estrelas do céu"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia 1Cr 27:23",
+    "versiculo": "1 Crônicas 27:23",
+    "texto": "Não tomou porém Davi o número dos de vinte anos e de aí para baixo, porque o Senhor tinha dito que havia de multiplicar a Israel como as estrelas do céu.",
+    "aprendizado": "Leia 1 Crônicas 27 e veja como as turmas e os oficiais do rei foram organizados."
+  },
+  {
+    "id": "1CH-028",
+    "livro": "1 Crônicas",
+    "pergunta": "O que Davi disse a Salomão sobre buscar a Deus?",
+    "opcoes": [
+      "Se o buscares, será achado de ti",
+      "Busca-o só quando houver guerra",
+      "Os sacerdotes o buscarão por ti"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 1Cr 28:9",
+    "versiculo": "1 Crônicas 28:9",
+    "texto": "E tu, meu filho Salomão, conhece o Deus de teu pai, e serve-o com um coração perfeito e com uma alma voluntária; porque esquadrinha o Senhor todos os corações, e entende todas as imaginações dos pensamentos: se o buscares, será achado de ti; porém, se o deixares, rejeitar-te-á para sempre.",
+    "aprendizado": "Leia 1 Crônicas 28 e veja os conselhos de Davi a Salomão: conhecer e servir a Deus."
+  },
+  {
+    "id": "1CH-029",
+    "livro": "1 Crônicas",
+    "pergunta": "Na oração de Davi, de onde vem tudo o que o povo deu ao Senhor?",
+    "opcoes": [
+      "Dos despojos das guerras",
+      "Tudo vem do Senhor, e da sua mão o damos",
+      "Dos tesouros de Hirão"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia 1Cr 29:14",
+    "versiculo": "1 Crônicas 29:14",
+    "texto": "Porque quem sou eu, e quem é o meu povo, que tivéssemos poder para tão voluntariamente dar semelhantes coisas? porque tudo vem de ti, e da tua mão to damos.",
+    "aprendizado": "Leia 1 Crônicas 29 e veja que o povo deu ao Senhor voluntariamente e com alegria."
+  },
+  {
+    "id": "1CH-030",
+    "livro": "1 Crônicas",
+    "pergunta": "Quem reinou no lugar de Davi?",
+    "opcoes": [
+      "Salomão",
+      "Absalão",
+      "Saul"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia 1Cr 29:28",
+    "versiculo": "1 Crônicas 29:28",
+    "texto": "E morreu numa boa velhice, cheio de dias, riquezas e glória: e Salomão seu filho, reinou em seu lugar.",
+    "aprendizado": "Leia 1 Crônicas 29 e veja que Salomão, filho de Davi, reinou em seu lugar."
+  }
+]

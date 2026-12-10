@@ -1,0 +1,302 @@
+[
+  {
+    "id": "EST-001",
+    "livro": "Ester",
+    "pergunta": "Sobre quantas províncias reinava Assuero?",
+    "opcoes": [
+      "Doze",
+      "Cento e vinte e sete",
+      "Setenta"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Et 1:1",
+    "versiculo": "Ester 1:1",
+    "texto": "E sucedeu nos dias de Assuero (este é aquele Assuero que reinou desde a Índia até Etiópia, sobre cento e vinte e sete províncias):",
+    "aprendizado": "Leia Ester 1 e veja o grande banquete do rei Assuero."
+  },
+  {
+    "id": "EST-002",
+    "livro": "Ester",
+    "pergunta": "O que a rainha Vasti fez quando o rei a mandou chamar?",
+    "opcoes": [
+      "Recusou vir",
+      "Veio logo com suas servas",
+      "Mandou um presente ao rei"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Et 1:12",
+    "versiculo": "Ester 1:12",
+    "texto": "Porém a rainha Vasti recusou vir conforme à palavra do rei, pela mão dos eunucos; pelo que o rei muito se enfureceu, e ardeu nele a sua ira.",
+    "aprendizado": "Leia Ester 1 e veja o que o rei decidiu depois disso."
+  },
+  {
+    "id": "EST-003",
+    "livro": "Ester",
+    "pergunta": "Por que Mardoqueu criou Hadassa, que é Ester?",
+    "opcoes": [
+      "Porque o rei lhe mandou",
+      "Porque ela não tinha pai nem mãe",
+      "Porque ela era sua serva"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Et 2:7",
+    "versiculo": "Ester 2:7",
+    "texto": "Este criara a Hadassa (que é Ester, filha de seu tio), porque não tinha pai nem mãe: e era moça bela de parecer, e formosa à vista; e, morrendo seu pai e sua mãe, Mardoqueu a tomara por sua filha.",
+    "aprendizado": "Leia Ester 2 e veja como Mardoqueu tomou Ester por sua filha."
+  },
+  {
+    "id": "EST-004",
+    "livro": "Ester",
+    "pergunta": "Por que Ester não declarou o seu povo e a sua parentela?",
+    "opcoes": [
+      "Porque tinha vergonha",
+      "Porque Mardoqueu lhe tinha ordenado",
+      "Porque o rei proibiu"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Et 2:10",
+    "versiculo": "Ester 2:10",
+    "texto": "Ester porém não declarou o seu povo e a sua parentela; porque Mardoqueu lhe tinha ordenado que o não declarasse.",
+    "aprendizado": "Leia Ester 2 e veja como Ester alcançou graça e foi feita rainha."
+  },
+  {
+    "id": "EST-005",
+    "livro": "Ester",
+    "pergunta": "O que o rei pôs sobre a cabeça de Ester?",
+    "opcoes": [
+      "A coroa real",
+      "Um véu",
+      "Uma grinalda de flores"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Et 2:17",
+    "versiculo": "Ester 2:17",
+    "texto": "E o rei amou a Ester mais do que a todas as mulheres, e alcançou perante ele graça e benevolência mais do que todas as virgens: e pôs a coroa real na sua cabeça, e a fez rainha em lugar de Vasti.",
+    "aprendizado": "Leia Ester 2 e veja que o rei pôs a coroa real sobre a cabeça de Ester."
+  },
+  {
+    "id": "EST-006",
+    "livro": "Ester",
+    "pergunta": "O que Mardoqueu não fazia diante de Hamã?",
+    "opcoes": [
+      "Não lhe pagava tributo",
+      "Não lhe dava passagem",
+      "Não se inclinava nem se prostrava"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Et 3:2",
+    "versiculo": "Ester 3:2",
+    "texto": "E todos os servos do rei, que estavam à porta do rei, se inclinavam e se prostravam perante Hamã; porque assim tinha ordenado o rei acerca dele: porém Mardoqueu não se inclinava nem se prostrava.",
+    "aprendizado": "Leia Ester 3 e veja como Hamã se encheu de furor."
+  },
+  {
+    "id": "EST-007",
+    "livro": "Ester",
+    "pergunta": "O que o rei tirou da mão e deu a Hamã?",
+    "opcoes": [
+      "O cetro",
+      "O anel",
+      "A coroa"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Et 3:10",
+    "versiculo": "Ester 3:10",
+    "texto": "Então tirou o rei o seu anel da sua mão, e o deu a Hamã, filho de Hamedata, agagita, adversário dos judeus.",
+    "aprendizado": "Leia Ester 3 e veja que o rei deu o seu anel a Hamã."
+  },
+  {
+    "id": "EST-008",
+    "livro": "Ester",
+    "pergunta": "O que quer dizer pur, segundo o texto?",
+    "opcoes": [
+      "Sorte",
+      "Festa",
+      "Coroa"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Et 3:7",
+    "versiculo": "Ester 3:7",
+    "texto": "No primeiro mês (que é o mês de nisan), no ano duodécimo do rei Assuero, se lançou pur, isto é, sorte, perante Hamã, de dia em dia, e de mês em mês, até ao duodécimo mês, que é o mês de adar.",
+    "aprendizado": "Leia Ester 3 e veja como Hamã lançou sortes de dia em dia."
+  },
+  {
+    "id": "EST-009",
+    "livro": "Ester",
+    "pergunta": "O que Mardoqueu fez quando soube de tudo o que havia passado?",
+    "opcoes": [
+      "Fugiu de Susan",
+      "Vestiu-se de saco com cinza e clamou pela cidade",
+      "Pediu audiência a Hamã"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Et 4:1",
+    "versiculo": "Ester 4:1",
+    "texto": "Quando Mardoqueu soube tudo quanto havia passado, rasgou Mardoqueu os seus vestidos, e vestiu-se de um saco com cinza, e saiu pelo meio da cidade, e clamou com grande e amargo clamor;",
+    "aprendizado": "Leia Ester 4 e veja o choro e o jejum dos judeus."
+  },
+  {
+    "id": "EST-010",
+    "livro": "Ester",
+    "pergunta": "Que pergunta Mardoqueu fez a Ester?",
+    "opcoes": [
+      "Por que não voltas para casa?",
+      "Quem sabe se para tal tempo como este chegaste a este reino?",
+      "Por que o rei não te ama?"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Et 4:14",
+    "versiculo": "Ester 4:14",
+    "texto": "Porque, se de todo te calares neste tempo, socorro e livramento de outra parte sairá para os judeus, mas tu e a casa de teu pai perecereis: e quem sabe se para tal tempo como este chegaste a este reino?",
+    "aprendizado": "Leia Ester 4 e veja a resposta corajosa de Ester."
+  },
+  {
+    "id": "EST-011",
+    "livro": "Ester",
+    "pergunta": "O que Ester pediu aos judeus de Susan antes de entrar ao rei?",
+    "opcoes": [
+      "Que fugissem da cidade",
+      "Que jejuassem por ela",
+      "Que levassem presentes ao rei"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Et 4:16",
+    "versiculo": "Ester 4:16",
+    "texto": "Vai, ajunta a todos os judeus que se acharem em Susan, e jejuai por mim, e não comais nem bebais por três dias, nem de dia nem de noite, e eu e as minhas moças também assim jejuaremos: e assim entrarei a ter com o rei, ainda que não é segundo a lei; e, perecendo, pereça.",
+    "aprendizado": "Leia Ester 4 e veja que Ester disse: e, perecendo, pereça."
+  },
+  {
+    "id": "EST-012",
+    "livro": "Ester",
+    "pergunta": "O que o rei fez quando viu Ester no pátio?",
+    "opcoes": [
+      "Mandou que ela saísse",
+      "Apontou para ela com o cetro de ouro",
+      "Chamou Hamã para julgá-la"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Et 5:2",
+    "versiculo": "Ester 5:2",
+    "texto": "E sucedeu que, vendo o rei a rainha Ester, que estava no pátio, alcançou graça aos seus olhos, que o rei apontou para Ester com o cetro de ouro, que tinha na sua mão, e Ester chegou, e tocou a ponta do cetro.",
+    "aprendizado": "Leia Ester 5 e veja como Ester alcançou graça aos olhos do rei."
+  },
+  {
+    "id": "EST-013",
+    "livro": "Ester",
+    "pergunta": "O que aconteceu ao rei naquela noite?",
+    "opcoes": [
+      "Fugiu-lhe o sono e mandou ler as crônicas",
+      "Teve um sonho com Ester",
+      "Saiu para a guerra"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Et 6:1",
+    "versiculo": "Ester 6:1",
+    "texto": "Naquela mesma noite fugiu o sono do rei: então mandou trazer o livro das memórias das crônicas, e se leram diante do rei.",
+    "aprendizado": "Leia Ester 6 e veja o que o rei descobriu nas crônicas."
+  },
+  {
+    "id": "EST-014",
+    "livro": "Ester",
+    "pergunta": "Que honra se tinha feito a Mardoqueu pelo seu aviso?",
+    "opcoes": [
+      "Coisa nenhuma",
+      "Recebeu uma casa",
+      "Foi feito governador"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Et 6:3",
+    "versiculo": "Ester 6:3",
+    "texto": "Então disse o rei: Que honra e magnificência se fez por isto a Mardoqueu? E os mancebos do rei, seus servos, disseram: Coisa nenhuma se lhe fez.",
+    "aprendizado": "Leia Ester 6 e veja como o rei decidiu honrar Mardoqueu."
+  },
+  {
+    "id": "EST-015",
+    "livro": "Ester",
+    "pergunta": "Quem levou Mardoqueu a cavalo pelas ruas da cidade?",
+    "opcoes": [
+      "Hamã",
+      "A rainha Ester",
+      "Os eunucos do rei"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Et 6:11",
+    "versiculo": "Ester 6:11",
+    "texto": "E Hamã tomou o vestido e o cavalo, e vestiu a Mardoqueu, e o levou a cavalo pelas ruas da cidade, e apregoou diante dele: Assim se fará ao homem de cuja honra o rei se agrada!",
+    "aprendizado": "Leia Ester 6 e veja como Hamã teve de apregoar a honra de Mardoqueu."
+  },
+  {
+    "id": "EST-016",
+    "livro": "Ester",
+    "pergunta": "Em que dia do banquete o rei perguntou novamente a Ester qual era a sua petição?",
+    "opcoes": [
+      "No primeiro dia",
+      "No segundo dia",
+      "No sétimo dia"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Et 7:2",
+    "versiculo": "Ester 7:2",
+    "texto": "Disse também o rei a Ester no segundo dia, no banquete do vinho: Qual é a tua petição, rainha Ester? e se te dará: e qual é o teu requerimento? até metade do reino, se fará.",
+    "aprendizado": "Leia Ester 7 e veja que, no segundo dia, o rei perguntou novamente a Ester qual era a sua petição."
+  },
+  {
+    "id": "EST-017",
+    "livro": "Ester",
+    "pergunta": "O que o rei deu a Mardoqueu depois de tirá-lo de Hamã?",
+    "opcoes": [
+      "A sua coroa",
+      "O seu cavalo",
+      "O seu anel"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Et 8:2",
+    "versiculo": "Ester 8:2",
+    "texto": "E tirou o rei o seu anel, que tinha tomado a Hamã, e o deu a Mardoqueu. E Ester ordenou a Mardoqueu sobre a casa de Hamã.",
+    "aprendizado": "Leia Ester 8 e veja que houve luz, alegria e honra para os judeus."
+  },
+  {
+    "id": "EST-018",
+    "livro": "Ester",
+    "pergunta": "Como mudou o mês para os judeus, segundo o texto?",
+    "opcoes": [
+      "De paz em guerra",
+      "De tristeza em alegria, e de luto em dia de folguedo",
+      "De fartura em fome"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Et 9:22",
+    "versiculo": "Ester 9:22",
+    "texto": "Conforme aos dias em que os judeus tiveram repouso dos seus inimigos; e ao mês que se lhes mudou de tristeza em alegria, e de luto em dia de folguedo; para que os fizessem dias de banquetes e de alegria, e de mandarem presentes uns aos outros, e aos pobres dádivas.",
+    "aprendizado": "Leia Ester 9 e veja os banquetes, os presentes e as dádivas aos pobres."
+  },
+  {
+    "id": "EST-019",
+    "livro": "Ester",
+    "pergunta": "Que festa recebeu o seu nome da palavra pur?",
+    "opcoes": [
+      "Purim",
+      "Páscoa",
+      "Pentecostes"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Et 9:26",
+    "versiculo": "Ester 9:26",
+    "texto": "Por isso àqueles dias chamam purim, do nome pur; pelo que também por causa de todas as palavras daquela carta, e do que viram sobre isso, e do que lhes tinha sucedido,",
+    "aprendizado": "Leia Ester 9 e veja como Mardoqueu e Ester firmaram os dias de Purim."
+  },
+  {
+    "id": "EST-020",
+    "livro": "Ester",
+    "pergunta": "O que Mardoqueu procurava, sendo o segundo depois do rei?",
+    "opcoes": [
+      "O bem do seu povo",
+      "Riquezas para a sua casa",
+      "Vingança contra o rei"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Et 10:3",
+    "versiculo": "Ester 10:3",
+    "texto": "Porque o judeu Mardoqueu foi o segundo depois do rei Assuero, e grande para com os judeus, e agradável para com a multidão de seus irmãos, que procurava o bem do seu povo, e falava pela prosperidade de toda a sua nação.",
+    "aprendizado": "Leia Ester 10 e veja como Mardoqueu falava pela prosperidade da sua nação."
+  }
+]

@@ -1,0 +1,452 @@
+[
+ {
+  "id": "JER-001",
+  "livro": "Jeremias",
+  "pergunta": "De que lugar era Jeremias, filho de Hilquias?",
+  "opcoes": [
+   "De Anatote, na terra de Benjamim",
+   "De Belém, na terra de Judá",
+   "De Siló, na terra de Efraim"
+  ],
+  "correta": "A",
+  "dica": "Dica: leia Jr 1:1",
+  "versiculo": "Jeremias 1:1",
+  "texto": "Palavras de Jeremias, filho de Hilquias, dos sacerdotes que estavam em Anatote, na terra de Benjamim:",
+  "aprendizado": "Leia Jeremias 1 e veja como começa o livro do profeta."
+ },
+ {
+  "id": "JER-002",
+  "livro": "Jeremias",
+  "pergunta": "Segundo Jeremias 1:5, quando o Senhor conheceu Jeremias?",
+  "opcoes": [
+   "Quando ele fez trinta anos",
+   "Quando ele entrou no templo",
+   "Antes que o formasse no ventre"
+  ],
+  "correta": "C",
+  "dica": "Dica: leia Jr 1:5",
+  "versiculo": "Jeremias 1:5",
+  "texto": "Antes que te formasse no ventre, te conheci, e antes que saísses da madre, te santifiquei; às nações te dei por profeta.",
+  "aprendizado": "Leia Jeremias 1 e veja o chamado do profeta."
+ },
+ {
+  "id": "JER-003",
+  "livro": "Jeremias",
+  "pergunta": "Que disse Jeremias quando o Senhor o chamou?",
+  "opcoes": [
+   "Que era muito velho",
+   "Que não sabia falar, porque era menino",
+   "Que tinha medo do rei"
+  ],
+  "correta": "B",
+  "dica": "Dica: leia Jr 1:6-7",
+  "versiculo": "Jeremias 1:6-7",
+  "texto": "6 Então disse eu: Ah Senhor JEOVÁ! Eis que não sei falar; porque ainda sou um menino. 7 Porém disse-me o Senhor: Não digas que és um menino; porque aonde quer que eu te enviar, irás; e tudo quanto te mandar falarás.",
+  "aprendizado": "Leia Jeremias 1 e veja a resposta do Senhor a Jeremias."
+ },
+ {
+  "id": "JER-004",
+  "livro": "Jeremias",
+  "pergunta": "Que vara Jeremias viu quando o Senhor perguntou o que via?",
+  "opcoes": [
+   "Uma vara de amendoeira",
+   "Uma vara de oliveira",
+   "Uma vara de cedro"
+  ],
+  "correta": "A",
+  "dica": "Dica: leia Jr 1:11-12",
+  "versiculo": "Jeremias 1:11-12",
+  "texto": "11 Veio a mim mais a palavra do Senhor, dizendo: Que é o que vês, Jeremias? E eu disse: Vejo uma vara de amendoeira. 12 E disse-me o Senhor: Bem viste; porque apressurar-me-ei sobre a minha palavra para cumpri-la.",
+  "aprendizado": "Leia Jeremias 1 e veja o que o Senhor disse sobre a sua palavra."
+ },
+ {
+  "id": "JER-005",
+  "livro": "Jeremias",
+  "pergunta": "Que duas maldades fez o povo, segundo Jeremias 2:13?",
+  "opcoes": [
+   "Deixou o manancial de águas vivas e cavou cisternas fendidas",
+   "Vendeu as terras e comprou cavalos",
+   "Fugiu para o Egito e esqueceu o sábado"
+  ],
+  "correta": "A",
+  "dica": "Dica: leia Jr 2:13",
+  "versiculo": "Jeremias 2:13",
+  "texto": "Porque o meu povo fez duas maldades: a mim me deixaram, o manancial de águas vivas, e cavaram cisternas, cisternas fendidas, que já não retêm águas.",
+  "aprendizado": "Leia Jeremias 2 e veja como o Senhor lembra o povo do seu amor."
+ },
+ {
+  "id": "JER-006",
+  "livro": "Jeremias",
+  "pergunta": "Segundo Jeremias 6:16, pelo que o Senhor manda perguntar?",
+  "opcoes": [
+   "Pelas veredas antigas, qual seja o bom caminho",
+   "Pelo caminho mais curto até Babilônia",
+   "Pelos costumes das outras nações"
+  ],
+  "correta": "A",
+  "dica": "Dica: leia Jr 6:16",
+  "versiculo": "Jeremias 6:16",
+  "texto": "Assim diz o Senhor: Ponde-vos nos caminhos, e vede, e perguntai pelas veredas antigas, qual seja o bom caminho, e andai por ele; e achareis descanso para a vossa alma: e dizem: Não andaremos por ele.",
+  "aprendizado": "Leia Jeremias 6 e veja o descanso prometido a quem anda no bom caminho."
+ },
+ {
+  "id": "JER-007",
+  "livro": "Jeremias",
+  "pergunta": "Segundo Jeremias 9:24, em que deve gloriar-se quem se gloria?",
+  "opcoes": [
+   "Na sua sabedoria",
+   "Nas suas riquezas",
+   "Em entender e conhecer ao Senhor"
+  ],
+  "correta": "C",
+  "dica": "Dica: leia Jr 9:23-24",
+  "versiculo": "Jeremias 9:23-24",
+  "texto": "23 Assim diz o Senhor: Não se glorie o sábio na sua sabedoria, nem se glorie o valente na sua valentia; não se glorie o rico nas suas riquezas. 24 Mas o que se gloriar glorie-se nisto, em que me entende e me conhece, que eu sou o Senhor, que faço beneficência, juízo e justiça na terra; porque destas coisas me agrado, diz o Senhor.",
+  "aprendizado": "Leia Jeremias 9 e veja de que coisas o Senhor se agrada."
+ },
+ {
+  "id": "JER-008",
+  "livro": "Jeremias",
+  "pergunta": "Que o Senhor mandou Jeremias comprar e pôr sobre os lombos?",
+  "opcoes": [
+   "Um manto de lã",
+   "Um cinto de linho",
+   "Um saco de pano"
+  ],
+  "correta": "B",
+  "dica": "Dica: leia Jr 13:1",
+  "versiculo": "Jeremias 13:1",
+  "texto": "Assim me disse o Senhor: Vai, e compra um cinto de linho, e põe-no sobre os teus lombos, porém não o metas na água.",
+  "aprendizado": "Leia Jeremias 13 e veja o que aconteceu com o cinto de linho."
+ },
+ {
+  "id": "JER-009",
+  "livro": "Jeremias",
+  "pergunta": "Que pergunta faz Jeremias 13:23 sobre o etíope e o leopardo?",
+  "opcoes": [
+   "Qual dos dois corre mais",
+   "Onde os dois moram",
+   "Se o etíope muda a sua pele, ou o leopardo as suas manchas"
+  ],
+  "correta": "C",
+  "dica": "Dica: leia Jr 13:23",
+  "versiculo": "Jeremias 13:23",
+  "texto": "Acaso mudará o etíope a sua pele, ou o leopardo as suas manchas? assim podereis vós fazer o bem, sendo ensinados a fazer o mal.",
+  "aprendizado": "Leia Jeremias 13 e veja o que o texto diz de quem foi ensinado a fazer o mal."
+ },
+ {
+  "id": "JER-010",
+  "livro": "Jeremias",
+  "pergunta": "Que foram as palavras do Senhor para Jeremias quando as achou?",
+  "opcoes": [
+   "Um peso e uma tristeza",
+   "O gozo e a alegria do seu coração",
+   "Um motivo de medo"
+  ],
+  "correta": "B",
+  "dica": "Dica: leia Jr 15:16",
+  "versiculo": "Jeremias 15:16",
+  "texto": "Achando-se as tuas palavras, logo as comi, e a tua palavra foi para mim o gozo e alegria do meu coração; porque pelo teu nome me chamo, ó Senhor, Deus dos Exércitos.",
+  "aprendizado": "Leia Jeremias 15 e veja como Jeremias falou com o Senhor."
+ },
+ {
+  "id": "JER-011",
+  "livro": "Jeremias",
+  "pergunta": "Com que é comparado o varão que confia no Senhor?",
+  "opcoes": [
+   "Com a árvore plantada junto às águas",
+   "Com a casa feita sobre a areia",
+   "Com a palha levada pelo vento"
+  ],
+  "correta": "A",
+  "dica": "Dica: leia Jr 17:7-8",
+  "versiculo": "Jeremias 17:7-8",
+  "texto": "7 Porém bendito o varão que confia no Senhor, e cuja confiança é o Senhor. 8 Porque será como a árvore plantada junto às águas, que estende as suas raízes para o ribeiro, e não sente quando vem o calor, e a sua folha fica verde, e no ano de sequidão não se afadiga, nem deixa de dar fruto.",
+  "aprendizado": "Leia Jeremias 17 e veja a diferença entre confiar no homem e confiar no Senhor."
+ },
+ {
+  "id": "JER-012",
+  "livro": "Jeremias",
+  "pergunta": "Segundo Jeremias 17:10, quem esquadrinha o coração?",
+  "opcoes": [
+   "O sacerdote",
+   "O Senhor",
+   "O próprio homem"
+  ],
+  "correta": "B",
+  "dica": "Dica: leia Jr 17:9-10",
+  "versiculo": "Jeremias 17:9-10",
+  "texto": "9 Enganoso é o coração, mais do que todas as coisas, e perverso: quem o conhecerá? 10 Eu, o Senhor, esquadrinho o coração e experimento os rins: e isto para dar a cada um segundo os seus caminhos e segundo o fruto das suas ações.",
+  "aprendizado": "Leia Jeremias 17 e veja o que o texto diz do coração do homem."
+ },
+ {
+  "id": "JER-013",
+  "livro": "Jeremias",
+  "pergunta": "Na casa do oleiro, que fez ele quando o vaso de barro se quebrou na sua mão?",
+  "opcoes": [
+   "Jogou o barro fora",
+   "Tornou a fazer dele outro vaso",
+   "Vendeu o barro a outro"
+  ],
+  "correta": "B",
+  "dica": "Dica: leia Jr 18:2-4",
+  "versiculo": "Jeremias 18:2-4",
+  "texto": "2 Levanta-te, e desce à casa do oleiro, e lá te farei ouvir as minhas palavras. 3 E desci à casa do oleiro, e eis que estava fazendo a sua obra sobre as rodas. 4 E o vaso, que ele fazia de barro, quebrou-se na mão do oleiro: então tornou a fazer dele outro vaso, conforme o que pareceu bem aos olhos do oleiro fazer.",
+  "aprendizado": "Leia Jeremias 18 e veja o que o Senhor ensinou na casa do oleiro."
+ },
+ {
+  "id": "JER-014",
+  "livro": "Jeremias",
+  "pergunta": "Quando Jeremias quis não falar mais no nome do Senhor, que sentiu no coração?",
+  "opcoes": [
+   "Um grande alívio",
+   "Vontade de dormir",
+   "Como fogo ardente encerrado nos seus ossos"
+  ],
+  "correta": "C",
+  "dica": "Dica: leia Jr 20:9",
+  "versiculo": "Jeremias 20:9",
+  "texto": "Então disse eu: Não me lembrarei dele, e não falarei mais no seu nome; mas foi no meu coração como fogo ardente, encerrado nos meus ossos; e fiquei fatigado de sofrer, e não pude.",
+  "aprendizado": "Leia Jeremias 20 e veja o que Jeremias sentiu ao falar a palavra do Senhor."
+ },
+ {
+  "id": "JER-015",
+  "livro": "Jeremias",
+  "pergunta": "Com que o Senhor compara a sua palavra em Jeremias 23:29?",
+  "opcoes": [
+   "Com o orvalho da manhã",
+   "Com o fogo e com um martelo que esmiúça a penha",
+   "Com a areia do mar"
+  ],
+  "correta": "B",
+  "dica": "Dica: leia Jr 23:29",
+  "versiculo": "Jeremias 23:29",
+  "texto": "Acaso a minha palavra não é como o fogo, diz o Senhor, e como um martelo que esmiúça a penha?",
+  "aprendizado": "Leia Jeremias 23 e veja a diferença entre o sonho e a palavra do Senhor."
+ },
+ {
+  "id": "JER-016",
+  "livro": "Jeremias",
+  "pergunta": "Que o Senhor fez Jeremias ver diante do templo?",
+  "opcoes": [
+   "Duas varas de amendoeira",
+   "Dois vasos de barro",
+   "Dois cestos de figos"
+  ],
+  "correta": "C",
+  "dica": "Dica: leia Jr 24:1",
+  "versiculo": "Jeremias 24:1",
+  "texto": "Fez-me o Senhor ver, e eis aqui dois cestos de figos, postos diante do templo do Senhor, depois que Nabucodonosor, rei de Babilônia, levou em cativeiro a Jeconias, filho de Joaquim, rei de Judá, e os príncipes de Judá, e os carpinteiros, e os ferreiros de Jerusalém, e os trouxe a Babilônia.",
+  "aprendizado": "Leia Jeremias 24 e veja o que o Senhor disse dos figos bons e dos maus."
+ },
+ {
+  "id": "JER-017",
+  "livro": "Jeremias",
+  "pergunta": "Segundo Jeremias 25:11, por quantos anos as nações serviriam ao rei de Babilônia?",
+  "opcoes": [
+   "Quarenta anos",
+   "Setenta anos",
+   "Sete anos"
+  ],
+  "correta": "B",
+  "dica": "Dica: leia Jr 25:11",
+  "versiculo": "Jeremias 25:11",
+  "texto": "E toda esta terra virá a ser um deserto e um espanto: e estas nações servirão ao rei de Babilônia setenta anos.",
+  "aprendizado": "Leia Jeremias 25 e veja o tempo de cativeiro anunciado pelo profeta."
+ },
+ {
+  "id": "JER-018",
+  "livro": "Jeremias",
+  "pergunta": "Que fez o profeta Hananias com o jugo que estava no pescoço de Jeremias?",
+  "opcoes": [
+   "Pôs outro igual sobre si",
+   "Tomou-o e o quebrou",
+   "Levou-o ao rei"
+  ],
+  "correta": "B",
+  "dica": "Dica: leia Jr 28:10",
+  "versiculo": "Jeremias 28:10",
+  "texto": "Então Hananias, o profeta, tomou o jugo do pescoço do profeta Jeremias, e o quebrou.",
+  "aprendizado": "Leia Jeremias 28 e veja o que o Senhor disse sobre os jugos de madeira e de ferro."
+ },
+ {
+  "id": "JER-019",
+  "livro": "Jeremias",
+  "pergunta": "Que o Senhor mandou os cativos fazerem pela cidade para onde foram levados?",
+  "opcoes": [
+   "Fugir dela o quanto antes",
+   "Não falar com os seus moradores",
+   "Procurar a paz da cidade e orar por ela"
+  ],
+  "correta": "C",
+  "dica": "Dica: leia Jr 29:7",
+  "versiculo": "Jeremias 29:7",
+  "texto": "E procurai a paz da cidade, para onde vos fiz transportar, e orai por ela ao Senhor; porque na sua paz vós tereis paz.",
+  "aprendizado": "Leia Jeremias 29 e veja a carta de Jeremias aos cativos em Babilônia."
+ },
+ {
+  "id": "JER-020",
+  "livro": "Jeremias",
+  "pergunta": "Que pensamentos o Senhor diz ter a respeito do seu povo?",
+  "opcoes": [
+   "Pensamentos de paz, e não de mal",
+   "Pensamentos de ira para sempre",
+   "Pensamentos de esquecimento"
+  ],
+  "correta": "A",
+  "dica": "Dica: leia Jr 29:11",
+  "versiculo": "Jeremias 29:11",
+  "texto": "Porque eu bem sei os pensamentos que eu penso de vós, diz o Senhor; pensamentos de paz, e não de mal, para vos dar o fim que esperais.",
+  "aprendizado": "Leia Jeremias 29 e veja as promessas do Senhor aos cativos."
+ },
+ {
+  "id": "JER-021",
+  "livro": "Jeremias",
+  "pergunta": "Segundo Jeremias 29:13, quando o povo acharia o Senhor?",
+  "opcoes": [
+   "Quando voltasse para o templo",
+   "Quando o buscasse com todo o coração",
+   "Quando oferecesse muitos sacrifícios"
+  ],
+  "correta": "B",
+  "dica": "Dica: leia Jr 29:13",
+  "versiculo": "Jeremias 29:13",
+  "texto": "E buscar-me-eis, e me achareis, quando me buscardes com todo o vosso coração.",
+  "aprendizado": "Leia Jeremias 29 e veja como buscar o Senhor."
+ },
+ {
+  "id": "JER-022",
+  "livro": "Jeremias",
+  "pergunta": "Segundo Jeremias 31:3, com que amor o Senhor diz que amou?",
+  "opcoes": [
+   "Com amor de poucos dias",
+   "Com amor eterno",
+   "Com amor só aos justos"
+  ],
+  "correta": "B",
+  "dica": "Dica: leia Jr 31:3",
+  "versiculo": "Jeremias 31:3",
+  "texto": "Há muito que o Senhor me apareceu, dizendo: Porque com amor eterno te amei, por isso com benevolência te atraí.",
+  "aprendizado": "Leia Jeremias 31 e veja como o Senhor fala com o seu povo."
+ },
+ {
+  "id": "JER-023",
+  "livro": "Jeremias",
+  "pergunta": "No concerto de Jeremias 31:33, onde o Senhor diz que escreverá a sua lei?",
+  "opcoes": [
+   "Em tábuas de pedra",
+   "Nas portas da cidade",
+   "No coração"
+  ],
+  "correta": "C",
+  "dica": "Dica: leia Jr 31:33",
+  "versiculo": "Jeremias 31:33",
+  "texto": "Mas este é o concerto que farei com a casa de Israel depois daqueles dias, diz o Senhor: Porei a minha lei no seu interior, e a escreverei no seu coração; e lhes serei a eles por Deus e eles me serão a mim por povo.",
+  "aprendizado": "Leia Jeremias 31 e veja o concerto que o Senhor promete fazer."
+ },
+ {
+  "id": "JER-024",
+  "livro": "Jeremias",
+  "pergunta": "Por quanto Jeremias comprou a herdade de Hanameel em Anatote?",
+  "opcoes": [
+   "Trinta siclos de prata",
+   "Cem siclos de ouro",
+   "Dezessete siclos de prata"
+  ],
+  "correta": "C",
+  "dica": "Dica: leia Jr 32:9",
+  "versiculo": "Jeremias 32:9",
+  "texto": "Comprei pois a herdade de Hanameel, filho de meu tio, a qual está em Anatote; e pesei-lhe o dinheiro, dezessete siclos de prata.",
+  "aprendizado": "Leia Jeremias 32 e veja por que Jeremias comprou um campo com a cidade cercada."
+ },
+ {
+  "id": "JER-025",
+  "livro": "Jeremias",
+  "pergunta": "Que promete o Senhor a quem clama a ele, em Jeremias 33:3?",
+  "opcoes": [
+   "Responder e anunciar coisas grandes e firmes",
+   "Calar-se até o fim",
+   "Mandar só castigo"
+  ],
+  "correta": "A",
+  "dica": "Dica: leia Jr 33:3",
+  "versiculo": "Jeremias 33:3",
+  "texto": "Clama a mim, e responder-te-ei, e anunciar-te-ei coisas grandes e firmes que não sabes.",
+  "aprendizado": "Leia Jeremias 33 e veja as promessas para Jerusalém."
+ },
+ {
+  "id": "JER-026",
+  "livro": "Jeremias",
+  "pergunta": "Por que os recabitas não bebiam vinho?",
+  "opcoes": [
+   "Porque não havia vinho na terra",
+   "Porque o rei proibiu",
+   "Porque Jonadabe, filho de Recabe, lhes mandou"
+  ],
+  "correta": "C",
+  "dica": "Dica: leia Jr 35:6",
+  "versiculo": "Jeremias 35:6",
+  "texto": "Porém eles disseram: Não beberemos vinho; porque Jonadabe, filho de Recabe, nosso pai, nos mandou, dizendo: Não bebereis vinho, nem vós nem vossos filhos perpetuamente;",
+  "aprendizado": "Leia Jeremias 35 e veja o que o Senhor disse da obediência dos recabitas."
+ },
+ {
+  "id": "JER-027",
+  "livro": "Jeremias",
+  "pergunta": "Quem escreveu da boca de Jeremias as palavras do Senhor no rolo de um livro?",
+  "opcoes": [
+   "Baruque, filho de Nerias",
+   "Hananias, o profeta",
+   "Pasur, o sacerdote"
+  ],
+  "correta": "A",
+  "dica": "Dica: leia Jr 36:4",
+  "versiculo": "Jeremias 36:4",
+  "texto": "Então Jeremias chamou a Baruque, filho de Nerias; e escreveu Baruque da boca de Jeremias todas as palavras do Senhor, que lhe tinha falado, no rolo de um livro.",
+  "aprendizado": "Leia Jeremias 36 e veja o que aconteceu com o rolo escrito por Baruque."
+ },
+ {
+  "id": "JER-028",
+  "livro": "Jeremias",
+  "pergunta": "Que havia no calabouço onde lançaram Jeremias?",
+  "opcoes": [
+   "Lama, e não água",
+   "Água até o pescoço",
+   "Pão e água"
+  ],
+  "correta": "A",
+  "dica": "Dica: leia Jr 38:6",
+  "versiculo": "Jeremias 38:6",
+  "texto": "Então tomaram a Jeremias, e o lançaram no calabouço de Malquias, filho do rei, que estava no átrio da guarda; e desceram a Jeremias com cordas; porém no calabouço não havia água, senão lama; e atolou-se Jeremias na lama.",
+  "aprendizado": "Leia Jeremias 38 e veja como Jeremias foi tirado do calabouço."
+ },
+ {
+  "id": "JER-029",
+  "livro": "Jeremias",
+  "pergunta": "Quem, na casa do rei, ouviu que tinham posto Jeremias no calabouço?",
+  "opcoes": [
+   "Ebede-meleque, o etíope",
+   "Baruque, o escriba",
+   "Hananias, o profeta"
+  ],
+  "correta": "A",
+  "dica": "Dica: leia Jr 38:7",
+  "versiculo": "Jeremias 38:7",
+  "texto": "E, ouvindo Ebede-meleque, o etíope, um eunuco que então estava na casa do rei, que puseram a Jeremias no calabouço (estava porém o rei assentado à porta de Benjamin),",
+  "aprendizado": "Leia Jeremias 38 e veja o que Ebede-meleque fez por Jeremias."
+ },
+ {
+  "id": "JER-030",
+  "livro": "Jeremias",
+  "pergunta": "No fim do livro, quem tirou Joaquim, rei de Judá, da casa da prisão?",
+  "opcoes": [
+   "Ciro, rei da Pérsia",
+   "Faraó, rei do Egito",
+   "Evil-merodaque, rei de Babilônia"
+  ],
+  "correta": "C",
+  "dica": "Dica: leia Jr 52:31",
+  "versiculo": "Jeremias 52:31",
+  "texto": "Sucedeu pois no ano trigésimo sétimo do cativeiro de Joaquim, rei de Judá, no mês duodécimo, aos vinte e cinco do mês, que exalçou Evil-merodaque, rei de Babilônia, no ano primeiro do seu reinado, a cabeça de Joaquim, rei de Judá, e o tirou da casa da prisão;",
+  "aprendizado": "Leia Jeremias 52 e veja como o livro termina."
+ }
+]

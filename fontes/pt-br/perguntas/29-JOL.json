@@ -1,0 +1,182 @@
+[
+  {
+    "id": "JOL-001",
+    "livro": "Joel",
+    "pergunta": "De quem Joel era filho?",
+    "opcoes": [
+      "De Petuel",
+      "De Amoz",
+      "De Buzi"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Jl 1:1",
+    "versiculo": "Joel 1:1",
+    "texto": "Palavra do Senhor, que foi dirigida a Joel, filho de Petuel.",
+    "aprendizado": "O livro começa com a palavra do Senhor dirigida a Joel. Leia Joel 1 e veja a mensagem."
+  },
+  {
+    "id": "JOL-002",
+    "livro": "Joel",
+    "pergunta": "O que o povo devia fazer com o que aconteceu na terra?",
+    "opcoes": [
+      "Guardar em segredo",
+      "Contar aos filhos, e eles a seus filhos",
+      "Esquecer depressa"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Jl 1:3",
+    "versiculo": "Joel 1:3",
+    "texto": "Fazei sobre isto uma narração a vossos filhos, e vossos filhos a seus filhos, e os filhos destes à outra geração.",
+    "aprendizado": "O acontecimento devia ser contado aos filhos, aos filhos deles e à geração seguinte. Leia Joel 1 e veja."
+  },
+  {
+    "id": "JOL-003",
+    "livro": "Joel",
+    "pergunta": "Segundo Joel 1:4, quem comeu o que ficou da lagarta?",
+    "opcoes": [
+      "O pulgão",
+      "As aves do céu",
+      "O gafanhoto"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Jl 1:4",
+    "versiculo": "Joel 1:4",
+    "texto": "O que ficou da lagarta o comeu o gafanhoto, e o que ficou do gafanhoto o comeu a locusta, e o que ficou da locusta o comeu o pulgão.",
+    "aprendizado": "A terra foi devastada por uma praga após outra. Leia Joel 1 e veja a lamentação."
+  },
+  {
+    "id": "JOL-004",
+    "livro": "Joel",
+    "pergunta": "O que Joel mandou fazer na casa do Senhor diante da praga?",
+    "opcoes": [
+      "Santificar um jejum e clamar ao Senhor",
+      "Fugir para o Egito",
+      "Fazer uma grande festa"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Jl 1:14",
+    "versiculo": "Joel 1:14",
+    "texto": "Santificai um jejum, apregoai um dia de proibição, congregai os anciãos, e todos os moradores desta terra, na casa do Senhor vosso Deus, e clamai ao Senhor.",
+    "aprendizado": "O povo devia santificar um jejum, reunir-se na casa do Senhor e clamar a ele. Leia Joel 1 e veja."
+  },
+  {
+    "id": "JOL-005",
+    "livro": "Joel",
+    "pergunta": "Como o Senhor pede que o povo se converta a ele?",
+    "opcoes": [
+      "Só com ofertas",
+      "Com todo o vosso coração",
+      "Só com palavras"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Jl 2:12",
+    "versiculo": "Joel 2:12",
+    "texto": "Ora, pois, também fala o Senhor: Convertei-vos a mim com todo o vosso coração; e isso com jejuns, e com choro, e com pranto.",
+    "aprendizado": "Deus pede conversão de todo o coração. Leia Joel 2 e veja o chamado do Senhor."
+  },
+  {
+    "id": "JOL-006",
+    "livro": "Joel",
+    "pergunta": "O que o povo devia rasgar, segundo Joel 2:13?",
+    "opcoes": [
+      "Os rolos da lei",
+      "Os vestidos, e não o coração",
+      "O coração, e não os vestidos"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Jl 2:13",
+    "versiculo": "Joel 2:13",
+    "texto": "E rasgai o vosso coração, e não os vossos vestidos, e convertei-vos ao Senhor vosso Deus; porque ele é misericordioso, e é clemente, e tardio em irar-se, e grande em beneficência, e se arrepende do mal.",
+    "aprendizado": "Deus é misericordioso, clemente e tardio em irar-se. Leia Joel 2 e veja por que voltar a ele."
+  },
+  {
+    "id": "JOL-007",
+    "livro": "Joel",
+    "pergunta": "O que os sacerdotes deviam dizer entre o alpendre e o altar?",
+    "opcoes": [
+      "Poupa a teu povo, ó Senhor",
+      "Onde está o nosso rei?",
+      "Destrói os nossos inimigos"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Jl 2:17",
+    "versiculo": "Joel 2:17",
+    "texto": "Chorem os sacerdotes, ministros do Senhor, entre o alpendre e o altar, e digam: Poupa a teu povo, ó Senhor, e não entregues a tua herança ao opróbrio, para que as nações façam mofa dele; porque diriam entre os povos: Onde está o seu Deus?",
+    "aprendizado": "Os sacerdotes intercedem pelo povo. Leia Joel 2 e veja a resposta do Senhor."
+  },
+  {
+    "id": "JOL-008",
+    "livro": "Joel",
+    "pergunta": "O que o Senhor promete restituir ao seu povo?",
+    "opcoes": [
+      "O ouro de Tiro",
+      "Os anos que comeu o gafanhoto",
+      "As riquezas do Egito"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Jl 2:25",
+    "versiculo": "Joel 2:25",
+    "texto": "E restituir-vos-ei os anos que comeu o gafanhoto, a locusta, e o pulgão e a aruga, o meu grande exército que enviei contra vós.",
+    "aprendizado": "Deus promete fartura depois da perda. Leia Joel 2 e veja a promessa de restauração."
+  },
+  {
+    "id": "JOL-009",
+    "livro": "Joel",
+    "pergunta": "Sobre quem o Senhor diz que derramará o seu Espírito?",
+    "opcoes": [
+      "Só sobre os sacerdotes",
+      "Só sobre os reis",
+      "Sobre toda a carne"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Jl 2:28",
+    "versiculo": "Joel 2:28",
+    "texto": "E há de ser que, depois, derramarei o meu Espírito sobre toda a carne, e vossos filhos e vossas filhas profetizarão, os vossos velhos sonharão sonhos, os vossos mancebos verão visões.",
+    "aprendizado": "Filhos, filhas, velhos e mancebos são citados. Leia Joel 2 e veja a promessa do Espírito."
+  },
+  {
+    "id": "JOL-010",
+    "livro": "Joel",
+    "pergunta": "O que acontecerá a todo aquele que invocar o nome do Senhor?",
+    "opcoes": [
+      "Escapará",
+      "Será levado cativo",
+      "Será esquecido"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Jl 2:32",
+    "versiculo": "Joel 2:32",
+    "texto": "E há de ser que todo aquele que invocar o nome do Senhor escapará; porque no monte de Sião e em Jerusalém haverá livramento, assim como o Senhor tem dito, e nos que restarem, os quais o Senhor chamará.",
+    "aprendizado": "Há livramento no monte de Sião e em Jerusalém. Leia Joel 2 e veja a promessa."
+  },
+  {
+    "id": "JOL-011",
+    "livro": "Joel",
+    "pergunta": "Como Joel chama o vale onde estão as multidões?",
+    "opcoes": [
+      "Vale de Acor",
+      "Vale da decisão",
+      "Vale de ossos secos"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Jl 3:14",
+    "versiculo": "Joel 3:14",
+    "texto": "Multidões, multidões no vale da decisão, porque o dia do Senhor perto está, no vale da decisão.",
+    "aprendizado": "O dia do Senhor está perto, diz o profeta. Leia Joel 3 e veja o que o texto diz."
+  },
+  {
+    "id": "JOL-012",
+    "livro": "Joel",
+    "pergunta": "O que o Senhor será para o seu povo, quando os céus e a terra tremerem?",
+    "opcoes": [
+      "Um estranho",
+      "Um juiz distante",
+      "O refúgio do seu povo"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Jl 3:16",
+    "versiculo": "Joel 3:16",
+    "texto": "E o Senhor bramará de Sião, e dará a sua voz de Jerusalém, e os céus e a terra tremerão; mas o Senhor será o refúgio do seu povo, e a fortaleza dos filhos de Israel.",
+    "aprendizado": "O Senhor é refúgio e fortaleza dos filhos de Israel. Leia Joel 3 e veja o fim do livro."
+  }
+]

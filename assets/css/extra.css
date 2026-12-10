@@ -1,0 +1,3 @@
+/* ===== Bible Quiz (English site): small additions to the same look as /quiz-biblico/ ===== */
+.sobre-pagina h2 { margin: 22px 0 8px; font-size: 20px; color: var(--destaque); text-wrap: balance; }
+.rodape-site .rodape-aberto { overflow-wrap: anywhere; }

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "JON-001",
+    "livro": "Jonas",
+    "pergunta": "Para qual cidade o Senhor mandou Jonas apregoar?",
+    "opcoes": [
+      "Társis",
+      "Jope",
+      "Nínive"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Jn 1:2",
+    "versiculo": "Jonas 1:2",
+    "texto": "Levanta-te, vai à grande cidade de Nínive, e apregoa contra ela, porque a sua malícia subiu até mim.",
+    "aprendizado": "A malícia de Nínive subiu até o Senhor. Leia Jonas 1 e veja o que Jonas fez com essa ordem."
+  },
+  {
+    "id": "JON-002",
+    "livro": "Jonas",
+    "pergunta": "Para onde Jonas quis fugir de diante da face do Senhor?",
+    "opcoes": [
+      "Para Nínive",
+      "Para Társis",
+      "Para Babilônia"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Jn 1:3",
+    "versiculo": "Jonas 1:3",
+    "texto": "E Jonas se levantou para fugir de diante da face do Senhor para Társis, e desceu a Jope, e achou que um navio ia para Társis, e deu a sua passagem, e desceu para dentro dele, para ir com eles para Társis, de diante da face do Senhor.",
+    "aprendizado": "Jonas desceu a Jope e achou um navio para Társis. Leia Jonas 1 e veja o que aconteceu no mar."
+  },
+  {
+    "id": "JON-003",
+    "livro": "Jonas",
+    "pergunta": "O que Jonas fazia no porão durante a grande tempestade?",
+    "opcoes": [
+      "Dormia um profundo sono",
+      "Orava ao seu Deus",
+      "Lançava as fazendas no mar"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Jn 1:5",
+    "versiculo": "Jonas 1:5",
+    "texto": "Então temeram os marinheiros, e clamavam cada um ao seu deus, e lançavam no mar as fazendas, que estavam no navio, para o aliviarem do seu peso; porém Jonas desceu aos lados do porão, e se deitou, e dormia um profundo sono.",
+    "aprendizado": "Os marinheiros clamavam, e Jonas dormia. Leia Jonas 1 e veja quem foi acordá-lo."
+  },
+  {
+    "id": "JON-004",
+    "livro": "Jonas",
+    "pergunta": "Como os marinheiros souberam por causa de quem veio o mal?",
+    "opcoes": [
+      "O mestre do navio teve um sonho",
+      "Jonas contou antes de embarcar",
+      "Lançaram sortes, e a sorte caiu sobre Jonas"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Jn 1:7",
+    "versiculo": "Jonas 1:7",
+    "texto": "E diziam cada um ao seu companheiro: Vinde, e lancemos sortes, para que saibamos por que causa nos tem vindo este mal. E lançaram sortes, e a sorte caiu sobre Jonas.",
+    "aprendizado": "A sorte caiu sobre Jonas. Leia Jonas 1 e veja o que ele disse aos marinheiros."
+  },
+  {
+    "id": "JON-005",
+    "livro": "Jonas",
+    "pergunta": "Quanto tempo Jonas esteve nas entranhas do peixe?",
+    "opcoes": [
+      "Sete dias e sete noites",
+      "Três dias e três noites",
+      "Quarenta dias"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Jn 1:17",
+    "versiculo": "Jonas 1:17",
+    "texto": "Preparou pois o Senhor um grande peixe, que tragasse a Jonas; e esteve Jonas três dias e três noites nas entranhas do peixe.",
+    "aprendizado": "O Senhor preparou um grande peixe que tragou Jonas. Leia Jonas 1 e 2 e veja como ele orou."
+  },
+  {
+    "id": "JON-006",
+    "livro": "Jonas",
+    "pergunta": "Na oração dentro do peixe, de onde Jonas diz que vem a salvação?",
+    "opcoes": [
+      "Do Senhor",
+      "Dos sacrifícios dos marinheiros",
+      "Da força do próprio homem"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Jn 2:9",
+    "versiculo": "Jonas 2:9",
+    "texto": "Mas eu te sacrificarei com a voz do agradecimento; o que votei pagarei: do Senhor vem a salvação.",
+    "aprendizado": "Jonas prometeu pagar o que votou e louvou o Senhor. Leia Jonas 2 e veja toda a oração."
+  },
+  {
+    "id": "JON-007",
+    "livro": "Jonas",
+    "pergunta": "Qual mensagem Jonas pregou em Nínive?",
+    "opcoes": [
+      "Fugi todos para Társis",
+      "Edificai um templo ao Senhor",
+      "Ainda quarenta dias, e Nínive será subvertida"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Jn 3:4",
+    "versiculo": "Jonas 3:4",
+    "texto": "E começava Jonas a entrar pela cidade caminho de um dia, e pregava, e dizia: Ainda quarenta dias, e Nínive será subvertida.",
+    "aprendizado": "Na segunda vez, Jonas foi a Nínive e pregou. Leia Jonas 3 e veja a resposta da cidade."
+  },
+  {
+    "id": "JON-008",
+    "livro": "Jonas",
+    "pergunta": "O que fizeram os homens de Nínive ao ouvir a pregação?",
+    "opcoes": [
+      "Expulsaram Jonas da cidade",
+      "Creram em Deus, jejuaram e vestiram-se de saco",
+      "Fizeram uma grande festa"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Jn 3:5",
+    "versiculo": "Jonas 3:5",
+    "texto": "E os homens de Nínive creram em Deus; e proclamaram um jejum, e vestiram-se de saco, desde o maior até ao menor.",
+    "aprendizado": "Do maior ao menor, Nínive se humilhou. Leia Jonas 3 e veja o que o rei mandou."
+  },
+  {
+    "id": "JON-009",
+    "livro": "Jonas",
+    "pergunta": "Por que Deus não fez o mal que tinha dito contra Nínive?",
+    "opcoes": [
+      "Viu que se converteram do seu mau caminho",
+      "Jonas pediu por eles",
+      "O rei ofereceu ouro ao Senhor"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Jn 3:10",
+    "versiculo": "Jonas 3:10",
+    "texto": "E Deus viu as obras deles, como se converteram do seu mau caminho: e Deus se arrependeu do mal que tinha dito lhes faria, e não o fez.",
+    "aprendizado": "Deus viu as obras deles. Leia Jonas 3 e veja como a cidade se converteu."
+  },
+  {
+    "id": "JON-010",
+    "livro": "Jonas",
+    "pergunta": "Por que Jonas disse que tinha fugido para Társis?",
+    "opcoes": [
+      "Tinha medo do rei de Nínive",
+      "Não conhecia o caminho de Nínive",
+      "Sabia que Deus é piedoso e misericordioso"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Jn 4:2",
+    "versiculo": "Jonas 4:2",
+    "texto": "E orou ao Senhor, e disse: Ah! Senhor! não foi esta a minha palavra, estando eu ainda na minha terra? por isto é que me preveni, fugindo para Társis, pois sabia que és Deus piedoso, e misericordioso, longânimo e grande em benignidade, e que te arrependes do mal.",
+    "aprendizado": "Jonas sabia que Deus é grande em benignidade. Leia Jonas 4 e veja como o Senhor lhe respondeu."
+  },
+  {
+    "id": "JON-011",
+    "livro": "Jonas",
+    "pergunta": "O que o Senhor Deus preparou para fazer sombra sobre a cabeça de Jonas?",
+    "opcoes": [
+      "Uma figueira",
+      "Uma aboboreira",
+      "Uma videira"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Jn 4:6",
+    "versiculo": "Jonas 4:6",
+    "texto": "E preparou o Senhor Deus uma aboboreira, e a fez subir por cima de Jonas, para que fizesse sombra sobre a sua cabeça, a fim de o livrar do seu enfado: e Jonas se alegrou com grande alegria por causa da aboboreira.",
+    "aprendizado": "Jonas se alegrou muito com a aboboreira. Leia Jonas 4 e veja o que aconteceu no dia seguinte."
+  },
+  {
+    "id": "JON-012",
+    "livro": "Jonas",
+    "pergunta": "No fim do livro, de quem o Senhor diz ter compaixão?",
+    "opcoes": [
+      "Da grande cidade de Nínive",
+      "Só de Jonas",
+      "Só dos marinheiros do navio"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Jn 4:10-11",
+    "versiculo": "Jonas 4:10-11",
+    "texto": "10 E disse o Senhor: Tiveste tu compaixão da aboboreira, na qual não trabalhaste, nem a fizeste crescer, que numa noite nasceu, e numa noite pereceu; 11 E não hei de eu ter compaixão da grande cidade de Nínive em que estão mais de cento e vinte mil homens que não sabem discernir entre a sua mão direita e a sua mão esquerda, e muitos animais?",
+    "aprendizado": "Jonas teve compaixão de uma planta; Deus, da grande cidade. Leia Jonas 4 e veja a pergunta final do Senhor."
+  }
+]

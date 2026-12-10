@@ -1,0 +1,182 @@
+[
+  {
+    "id": "RUT-001",
+    "livro": "Rute",
+    "pergunta": "Por que um homem de Belém de Judá foi com a família para Moabe?",
+    "opcoes": [
+      "Porque houve fome na terra",
+      "Porque houve guerra em Belém",
+      "Porque recebeu herança em Moabe"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Rt 1:1",
+    "versiculo": "Rute 1:1",
+    "texto": "E sucedeu que, nos dias em que os juízes julgavam, houve uma fome na terra: pelo que um homem de Belém de Judá saiu a peregrinar nos campos de Moabe, ele e sua mulher, e seus dois filhos:",
+    "aprendizado": "Leia Rute 1 e veja como começa a história de Noemi e Rute."
+  },
+  {
+    "id": "RUT-002",
+    "livro": "Rute",
+    "pergunta": "O que Rute fez quando Orfa beijou a sua sogra?",
+    "opcoes": [
+      "Rute ficou sozinha em Moabe",
+      "Rute se apegou a ela",
+      "Rute voltou com Orfa"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Rt 1:14",
+    "versiculo": "Rute 1:14",
+    "texto": "Então levantaram a sua voz, e tornaram a chorar: e Orfa beijou a sua sogra, porém Rute se apegou a ela.",
+    "aprendizado": "Leia Rute 1 e veja a escolha de Orfa e a escolha de Rute."
+  },
+  {
+    "id": "RUT-003",
+    "livro": "Rute",
+    "pergunta": "O que Rute disse a Noemi sobre o povo e o Deus dela?",
+    "opcoes": [
+      "Cada uma servirá ao seu deus",
+      "Voltarei ao meu povo em Moabe",
+      "O teu povo é o meu povo, o teu Deus é o meu Deus"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Rt 1:16",
+    "versiculo": "Rute 1:16",
+    "texto": "Disse porém Rute: Não me instes para que te deixe, e me torne de detrás de ti; porque aonde quer que tu fores irei eu, e onde quer que pousares à noite ali pousarei eu; o teu povo é o meu povo, o teu Deus é o meu Deus;",
+    "aprendizado": "Leia Rute 1 e veja as palavras de Rute a Noemi."
+  },
+  {
+    "id": "RUT-004",
+    "livro": "Rute",
+    "pergunta": "Por que Noemi pediu que a chamassem Mara?",
+    "opcoes": [
+      "Porque grande amargura lhe dera o Todo-Poderoso",
+      "Porque tinha mudado de cidade",
+      "Porque era o nome de sua mãe"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Rt 1:20",
+    "versiculo": "Rute 1:20",
+    "texto": "Porém ela lhes dizia: Não me chameis Noemi; chamai-me Mara; porque grande amargura me tem dado o Todo-Poderoso.",
+    "aprendizado": "Leia Rute 1 e veja como Noemi voltou a Belém."
+  },
+  {
+    "id": "RUT-005",
+    "livro": "Rute",
+    "pergunta": "Em que tempo Noemi e Rute chegaram a Belém?",
+    "opcoes": [
+      "No fim da vindima",
+      "No meio do inverno",
+      "No princípio da sega das cevadas"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Rt 1:22",
+    "versiculo": "Rute 1:22",
+    "texto": "Assim Noemi voltou, e com ela Rute a moabita, sua nora, que voltou dos campos de Moabe: e chegaram a Belém no princípio da sega das cevadas.",
+    "aprendizado": "Leia Rute 1 e veja a volta de Noemi com Rute, a moabita."
+  },
+  {
+    "id": "RUT-006",
+    "livro": "Rute",
+    "pergunta": "No campo de quem Rute foi apanhar espigas?",
+    "opcoes": [
+      "De Boaz, da geração de Elimeleque",
+      "Do rei de Belém",
+      "De um moabita"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Rt 2:3",
+    "versiculo": "Rute 2:3",
+    "texto": "Foi pois, e chegou, e apanhava espigas no campo após dos segadores: e caiu-lhe em sorte uma parte do campo de Boaz, que era da geração de Elimeleque.",
+    "aprendizado": "Leia Rute 2 e veja como Rute chegou ao campo de Boaz."
+  },
+  {
+    "id": "RUT-007",
+    "livro": "Rute",
+    "pergunta": "Por que Boaz abençoou Rute?",
+    "opcoes": [
+      "Porque ela era rica",
+      "Porque ela colheu mais que todos",
+      "Por tudo o que ela fez à sua sogra"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Rt 2:11-12",
+    "versiculo": "Rute 2:11-12",
+    "texto": "11 E respondeu Boaz, e disse-lhe: Bem se me contou quanto fizeste a tua sogra, depois da morte de teu marido: e deixaste a teu pai e a tua mãe, e a terra onde nasceste, e vieste para um povo que de antes não conheceste. 12 O Senhor galardoe o teu feito: e seja cumprido o teu galardão do Senhor Deus de Israel, sob cujas asas te vieste abrigar.",
+    "aprendizado": "Leia Rute 2 e veja o que Boaz disse a Rute no campo."
+  },
+  {
+    "id": "RUT-008",
+    "livro": "Rute",
+    "pergunta": "Que ordem Boaz deu aos seus moços sobre Rute?",
+    "opcoes": [
+      "Que lhe cobrassem pela colheita",
+      "Que deixassem cair punhados para ela colher",
+      "Que a mandassem embora do campo"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Rt 2:15-16",
+    "versiculo": "Rute 2:15-16",
+    "texto": "15 E, levantando-se ela a colher, Boaz deu ordem aos seus moços, dizendo: Até entre as gavelas deixai-a colher, e não lho embaraceis. 16 E deixai cair alguns punhados, e deixai-os ficar, para que os colha, e não a repreendais.",
+    "aprendizado": "Leia Rute 2 e veja a bondade de Boaz com Rute."
+  },
+  {
+    "id": "RUT-009",
+    "livro": "Rute",
+    "pergunta": "Como Boaz disse que toda a cidade conhecia Rute?",
+    "opcoes": [
+      "Como estrangeira perigosa",
+      "Como moça preguiçosa",
+      "Como mulher virtuosa"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Rt 3:11",
+    "versiculo": "Rute 3:11",
+    "texto": "Agora pois, minha filha, não temas; tudo quanto disseste te farei, pois toda a cidade do meu povo sabe que és mulher virtuosa.",
+    "aprendizado": "Leia Rute 3 e veja a promessa de Boaz a Rute."
+  },
+  {
+    "id": "RUT-010",
+    "livro": "Rute",
+    "pergunta": "Que costume confirmava um negócio em Israel naquele tempo?",
+    "opcoes": [
+      "Os dois trocavam anéis",
+      "O homem descalçava o sapato e o dava ao seu próximo",
+      "O vendedor quebrava um cântaro"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Rt 4:7",
+    "versiculo": "Rute 4:7",
+    "texto": "Havia, pois, já de muito tempo este costume em Israel, enquanto a remissão e contrato, para confirmar todo o negócio, que o homem descalçava o sapato e o dava ao seu próximo: e isto era por testemunho em Israel.",
+    "aprendizado": "Leia Rute 4 e veja como Boaz resolveu o caso diante dos anciãos."
+  },
+  {
+    "id": "RUT-011",
+    "livro": "Rute",
+    "pergunta": "Quem Boaz tomou por mulher diante das testemunhas?",
+    "opcoes": [
+      "Orfa, a moabita",
+      "Rute, a moabita",
+      "Uma moça de Belém"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Rt 4:10",
+    "versiculo": "Rute 4:10",
+    "texto": "E de que também tomo por mulher a Rute, a moabita, que foi mulher de Mahlon, para suscitar o nome do defunto sobre a sua herdade, para que o nome do defunto não seja desarraigado de entre seus irmãos e da porta do seu lugar: disto sois hoje testemunhas.",
+    "aprendizado": "Leia Rute 4 e veja como Boaz remiu a herança de Elimeleque."
+  },
+  {
+    "id": "RUT-012",
+    "livro": "Rute",
+    "pergunta": "De quem Obede foi pai, segundo o texto?",
+    "opcoes": [
+      "De Jessé, pai de Davi",
+      "De Saul, o primeiro rei",
+      "De Samuel, o profeta"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Rt 4:17",
+    "versiculo": "Rute 4:17",
+    "texto": "E as vizinhas lhe deram um nome, dizendo: A Noemi nasceu um filho. E chamaram o seu nome Obede. Este é o pai de Jessé, pai de Davi.",
+    "aprendizado": "Leia Rute 4 e veja o nascimento de Obede e a alegria de Noemi."
+  }
+]

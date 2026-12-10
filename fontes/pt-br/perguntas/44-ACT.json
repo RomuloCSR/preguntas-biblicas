@@ -1,0 +1,452 @@
+[
+  {
+    "id": "ACT-001",
+    "livro": "Atos",
+    "pergunta": "Antes de subir, o que Jesus disse que os discípulos receberiam?",
+    "opcoes": [
+      "A virtude do Espírito Santo",
+      "Ouro e prata para a viagem",
+      "Um reino em Jerusalém"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia At 1:8",
+    "versiculo": "Atos 1:8",
+    "texto": "Mas recebereis a virtude do Espírito Santo, que há de vir sobre vós; e ser-me-eis testemunhas, tanto em Jerusalém como em toda a Judeia e Samaria, e até aos confins da terra.",
+    "aprendizado": "Leia Atos 1 e veja a promessa de que seriam testemunhas até aos confins da terra."
+  },
+  {
+    "id": "ACT-002",
+    "livro": "Atos",
+    "pergunta": "Quando Jesus foi elevado às alturas, o que o ocultou dos olhos dos discípulos?",
+    "opcoes": [
+      "Um fogo do céu",
+      "Uma nuvem",
+      "Uma grande tempestade"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia At 1:9",
+    "versiculo": "Atos 1:9",
+    "texto": "E, havendo dito estas coisas, vendo-o eles, foi elevado às alturas, e uma nuvem o recebeu, ocultando-o a seus olhos.",
+    "aprendizado": "Leia Atos 1 e veja como os discípulos viram Jesus ser elevado às alturas."
+  },
+  {
+    "id": "ACT-003",
+    "livro": "Atos",
+    "pergunta": "Depois que lançaram sortes, quem foi contado com os onze apóstolos?",
+    "opcoes": [
+      "Barnabé",
+      "Estevão",
+      "Matias"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia At 1:26",
+    "versiculo": "Atos 1:26",
+    "texto": "E lançaram-lhes sortes, e caiu a sorte sobre Matias. E por voto comum foi contado com os onze apóstolos.",
+    "aprendizado": "Leia Atos 1 e veja como os discípulos oraram e escolheram quem tomaria o lugar no apostolado."
+  },
+  {
+    "id": "ACT-004",
+    "livro": "Atos",
+    "pergunta": "O que começaram a fazer os que foram cheios do Espírito Santo?",
+    "opcoes": [
+      "Falar noutras línguas",
+      "Construir um templo",
+      "Voltar para a Galileia"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia At 2:4",
+    "versiculo": "Atos 2:4",
+    "texto": "E todos foram cheios do Espírito Santo, e começaram a falar noutras línguas, conforme o Espírito Santo lhes concedia que falassem.",
+    "aprendizado": "Leia Atos 2 e veja o que aconteceu no dia de Pentecostes."
+  },
+  {
+    "id": "ACT-005",
+    "livro": "Atos",
+    "pergunta": "Quantas almas se ajuntaram à igreja naquele dia, depois da palavra de Pedro?",
+    "opcoes": [
+      "Quase quinhentas",
+      "Quase três mil",
+      "Doze apenas"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia At 2:41",
+    "versiculo": "Atos 2:41",
+    "texto": "De modo que foram batizados os que de bom grado receberam a sua palavra; e naquele dia ajuntaram-se à igreja quase três mil almas;",
+    "aprendizado": "Leia Atos 2 e veja como os que receberam a palavra foram batizados."
+  },
+  {
+    "id": "ACT-006",
+    "livro": "Atos",
+    "pergunta": "Que disse Pedro ao coxo que pedia esmola na porta do templo?",
+    "opcoes": [
+      "Toma esta prata e vai",
+      "Espera até amanhã",
+      "Não tenho prata nem ouro; mas o que tenho isso te dou"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia At 3:6",
+    "versiculo": "Atos 3:6",
+    "texto": "E disse Pedro: Não tenho prata nem ouro; mas o que tenho isso te dou. Em nome de Jesus Cristo, o Nazareno, levanta-te e anda.",
+    "aprendizado": "Leia Atos 3 e veja como o coxo se levantou e entrou no templo louvando a Deus."
+  },
+  {
+    "id": "ACT-007",
+    "livro": "Atos",
+    "pergunta": "Segundo Pedro, em que nome há salvação?",
+    "opcoes": [
+      "Só no nome de Jesus Cristo",
+      "No nome de Moisés",
+      "No nome dos sacerdotes"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia At 4:10-12",
+    "versiculo": "Atos 4:10-12",
+    "texto": "10 Seja conhecido a vós todos, e a todo o povo de Israel, que em nome de Jesus Cristo, o nazareno, aquele a quem vós crucificastes e a quem Deus ressuscitou dos mortos, em nome desse é que este está são diante de vós. 11 Este é a pedra que foi rejeitada por vós, os edificadores, a qual foi posta por cabeça de esquina. 12 E em nenhum outro há salvação, porque também debaixo do céu nenhum outro nome há, dado entre os homens, em que devamos ser salvos.",
+    "aprendizado": "Leia Atos 4 e veja a ousadia de Pedro diante do conselho."
+  },
+  {
+    "id": "ACT-008",
+    "livro": "Atos",
+    "pergunta": "Por que o conselho se maravilhou de Pedro e João?",
+    "opcoes": [
+      "Eram ricos e famosos",
+      "Mostravam ousadia, sendo homens sem letras",
+      "Tinham estudado com Gamaliel"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia At 4:13",
+    "versiculo": "Atos 4:13",
+    "texto": "Então eles, vendo a ousadia de Pedro e João, e informados de que eram homens sem letras e indoutos, se maravilharam; e conheciam que eles haviam estado com Jesus.",
+    "aprendizado": "Leia Atos 4 e veja que conheciam que eles haviam estado com Jesus."
+  },
+  {
+    "id": "ACT-009",
+    "livro": "Atos",
+    "pergunta": "Quando foram proibidos de ensinar, que responderam Pedro e os apóstolos?",
+    "opcoes": [
+      "Vamos obedecer ao conselho",
+      "Ficaremos calados por um tempo",
+      "Mais importa obedecer a Deus do que aos homens"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia At 5:29",
+    "versiculo": "Atos 5:29",
+    "texto": "Porém, respondendo Pedro e os apóstolos, disseram: Mais importa obedecer a Deus do que aos homens.",
+    "aprendizado": "Leia Atos 5 e veja como os apóstolos continuaram a anunciar Jesus."
+  },
+  {
+    "id": "ACT-010",
+    "livro": "Atos",
+    "pergunta": "Pondo-se de joelhos, que clamou Estevão com grande voz?",
+    "opcoes": [
+      "Senhor, castiga-os",
+      "Senhor, não lhes imputes este pecado",
+      "Senhor, livra-me agora"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia At 7:60",
+    "versiculo": "Atos 7:60",
+    "texto": "E, pondo-se de joelhos, clamou com grande voz: Senhor, não lhes imputes este pecado. E, tendo dito isto, adormeceu.",
+    "aprendizado": "Leia Atos 7 e veja a oração de Estevão pelos que estavam contra ele."
+  },
+  {
+    "id": "ACT-011",
+    "livro": "Atos",
+    "pergunta": "Começando na Escritura que o eunuco lia, o que Filipe lhe anunciou?",
+    "opcoes": [
+      "As leis do Egito",
+      "A história de Moisés",
+      "A Jesus"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia At 8:35",
+    "versiculo": "Atos 8:35",
+    "texto": "Então Filipe, abrindo a sua boca, e começando nesta Escritura, lhe anunciou a Jesus.",
+    "aprendizado": "Leia Atos 8 e veja como o eunuco ouviu, creu e continuou jubiloso o seu caminho."
+  },
+  {
+    "id": "ACT-012",
+    "livro": "Atos",
+    "pergunta": "Caindo em terra no caminho, que voz ouviu Saulo?",
+    "opcoes": [
+      "Saulo, Saulo, por que me persegues?",
+      "Saulo, volta para Jerusalém",
+      "Saulo, tu és um profeta"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia At 9:4",
+    "versiculo": "Atos 9:4",
+    "texto": "E, caindo em terra, ouviu uma voz que lhe dizia: Saulo, Saulo, por que me persegues?",
+    "aprendizado": "Leia Atos 9 e veja como o Senhor apareceu a Saulo no caminho de Damasco."
+  },
+  {
+    "id": "ACT-013",
+    "livro": "Atos",
+    "pergunta": "Para que rua o Senhor mandou Ananias ir procurar Saulo?",
+    "opcoes": [
+      "Rua chamada Formosa",
+      "Rua chamada Direita",
+      "Rua do templo"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia At 9:11",
+    "versiculo": "Atos 9:11",
+    "texto": "E disse-lhe o Senhor: Levanta-te, e vai à rua chamada Direita, e pergunta em casa de Judas por um chamado Saulo, de Tarso; pois eis que ele ora;",
+    "aprendizado": "Leia Atos 9 e veja como Ananias obedeceu e foi ao encontro de Saulo."
+  },
+  {
+    "id": "ACT-014",
+    "livro": "Atos",
+    "pergunta": "Que diz o texto de Tabita, a discípula de Jope?",
+    "opcoes": [
+      "Era rica e vivia num palácio",
+      "Ensinava na sinagoga",
+      "Estava cheia de boas obras e esmolas"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia At 9:36",
+    "versiculo": "Atos 9:36",
+    "texto": "E havia em Jope uma certa discípula chamada Tabita, que traduzido se diz Dorcas. Esta estava cheia de boas obras e esmolas que fazia.",
+    "aprendizado": "Leia Atos 9 e veja como Pedro orou e Tabita se levantou."
+  },
+  {
+    "id": "ACT-015",
+    "livro": "Atos",
+    "pergunta": "Que reconheceu Pedro na casa de Cornélio?",
+    "opcoes": [
+      "Que Deus não faz acepção de pessoas",
+      "Que só os judeus podem ouvir a palavra",
+      "Que os romanos não podem ser batizados"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia At 10:34-35",
+    "versiculo": "Atos 10:34-35",
+    "texto": "34 E Pedro, abrindo a boca, disse: Reconheço por verdade que Deus não faz acepção de pessoas; 35 Mas que lhe é agradável aquele que, em qualquer nação, o teme e obra a justiça.",
+    "aprendizado": "Leia Atos 10 e veja como Deus levou Pedro à casa de Cornélio."
+  },
+  {
+    "id": "ACT-016",
+    "livro": "Atos",
+    "pergunta": "Em que cidade os discípulos foram chamados cristãos pela primeira vez?",
+    "opcoes": [
+      "Jerusalém",
+      "Antioquia",
+      "Roma"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia At 11:26",
+    "versiculo": "Atos 11:26",
+    "texto": "E sucedeu que todo um ano se congregaram naquela igreja, e ensinaram muita gente; e em Antioquia foram os discípulos, pela primeira vez, chamados cristãos.",
+    "aprendizado": "Leia Atos 11 e veja como a igreja de Antioquia cresceu com Barnabé e Saulo."
+  },
+  {
+    "id": "ACT-017",
+    "livro": "Atos",
+    "pergunta": "Que aconteceu quando o anjo tocou Pedro na prisão?",
+    "opcoes": [
+      "Os guardas acordaram",
+      "A prisão pegou fogo",
+      "Caíram-lhe das mãos as cadeias"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia At 12:7",
+    "versiculo": "Atos 12:7",
+    "texto": "E eis que sobreveio o anjo do Senhor, e resplandeceu uma luz na prisão; e, tocando a Pedro na ilharga, o despertou, dizendo: Levanta-te depressa. E caíram-lhe das mãos as cadeias.",
+    "aprendizado": "Leia Atos 12 e veja como o anjo do Senhor livrou Pedro da prisão."
+  },
+  {
+    "id": "ACT-018",
+    "livro": "Atos",
+    "pergunta": "Ao sair da prisão, para onde Pedro foi?",
+    "opcoes": [
+      "À casa de Maria, mãe de João Marcos",
+      "Ao templo",
+      "À casa de Herodes"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia At 12:12",
+    "versiculo": "Atos 12:12",
+    "texto": "E, considerando ele nisto, foi a casa de Maria, mãe de João, que tinha por sobrenome Marcos, onde muitos estavam juntos e orando.",
+    "aprendizado": "Leia Atos 12 e veja que muitos estavam juntos orando enquanto Pedro estava preso."
+  },
+  {
+    "id": "ACT-019",
+    "livro": "Atos",
+    "pergunta": "Em Antioquia, quem o Espírito Santo mandou apartar para a obra?",
+    "opcoes": [
+      "Pedro e João",
+      "Barnabé e Saulo",
+      "Silas e Timóteo"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia At 13:2",
+    "versiculo": "Atos 13:2",
+    "texto": "E, servindo eles ao Senhor, e jejuando, disse o Espírito Santo: Apartai-me a Barnabé e a Saulo para a obra para que os tenho chamado.",
+    "aprendizado": "Leia Atos 13 e veja como a igreja jejuou, orou e enviou Barnabé e Saulo."
+  },
+  {
+    "id": "ACT-020",
+    "livro": "Atos",
+    "pergunta": "Em Listra, que nome deram a Paulo, porque era o que falava?",
+    "opcoes": [
+      "Júpiter",
+      "Apolo",
+      "Mercúrio"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia At 14:12",
+    "versiculo": "Atos 14:12",
+    "texto": "E chamavam Júpiter a Barnabé, e Mercúrio a Paulo; porque este era o que falava.",
+    "aprendizado": "Leia Atos 14 e veja como Paulo e Barnabé recusaram ser honrados como deuses."
+  },
+  {
+    "id": "ACT-021",
+    "livro": "Atos",
+    "pergunta": "Depois da contenda com Paulo, quem Barnabé levou consigo para Chipre?",
+    "opcoes": [
+      "Marcos",
+      "Silas",
+      "Lucas"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia At 15:39",
+    "versiculo": "Atos 15:39",
+    "texto": "E tal contenda houve entre eles, que se apartaram um do outro. Barnabé, levando consigo a Marcos, navegou para Chipre.",
+    "aprendizado": "Leia Atos 15 e veja como Paulo e Barnabé seguiram caminhos diferentes."
+  },
+  {
+    "id": "ACT-022",
+    "livro": "Atos",
+    "pergunta": "Que faziam Paulo e Silas na prisão, perto da meia-noite?",
+    "opcoes": [
+      "Dormiam",
+      "Oravam e cantavam hinos a Deus",
+      "Planejavam fugir"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia At 16:25",
+    "versiculo": "Atos 16:25",
+    "texto": "E, perto da meia-noite, Paulo e Silas oravam e cantavam hinos a Deus, e os outros presos os escutavam.",
+    "aprendizado": "Leia Atos 16 e veja o que aconteceu na prisão de Filipos."
+  },
+  {
+    "id": "ACT-023",
+    "livro": "Atos",
+    "pergunta": "Que responderam Paulo e Silas ao carcereiro que perguntou o que faria para se salvar?",
+    "opcoes": [
+      "Dá esmolas aos pobres",
+      "Vai ao templo de Jerusalém",
+      "Crê no Senhor Jesus Cristo, e serás salvo"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia At 16:31",
+    "versiculo": "Atos 16:31",
+    "texto": "E eles disseram: Crê no Senhor Jesus Cristo, e serás salvo, tu e a tua casa.",
+    "aprendizado": "Leia Atos 16 e veja como o carcereiro e a sua casa creram em Deus."
+  },
+  {
+    "id": "ACT-024",
+    "livro": "Atos",
+    "pergunta": "Por que os de Bereia foram mais nobres do que os de Tessalônica?",
+    "opcoes": [
+      "Examinavam cada dia nas Escrituras",
+      "Davam muitas ofertas",
+      "Tinham uma sinagoga maior"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia At 17:11",
+    "versiculo": "Atos 17:11",
+    "texto": "E estes foram mais nobres do que os que estavam em Tessalônica, porque de bom grado receberam a palavra, examinando cada dia nas Escrituras se estas coisas eram assim.",
+    "aprendizado": "Leia Atos 17 e veja como os de Bereia receberam a palavra de bom grado."
+  },
+  {
+    "id": "ACT-025",
+    "livro": "Atos",
+    "pergunta": "Que estava escrito no altar que Paulo achou em Atenas?",
+    "opcoes": [
+      "AO DEUS DE ROMA",
+      "AO DEUS DESCONHECIDO",
+      "AO DEUS DO MAR"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia At 17:23",
+    "versiculo": "Atos 17:23",
+    "texto": "Porque, passando eu e vendo os vossos santuários, achei também um altar em que estava escrito: AO DEUS DESCONHECIDO. Aquele pois que vós honrais, não o conhecendo, vos anuncio.",
+    "aprendizado": "Leia Atos 17 e veja como Paulo anunciou aos atenienses o Deus que fez o mundo."
+  },
+  {
+    "id": "ACT-026",
+    "livro": "Atos",
+    "pergunta": "Qual era o ofício de Aquila e Priscila, que Paulo também tinha?",
+    "opcoes": [
+      "Pescar",
+      "Cobrar impostos",
+      "Fazer tendas"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia At 18:3",
+    "versiculo": "Atos 18:3",
+    "texto": "E, porque era do mesmo ofício, ficou com eles, e trabalhava; pois tinham por ofício fazer tendas.",
+    "aprendizado": "Leia Atos 18 e veja como Paulo trabalhava e pregava em Corinto."
+  },
+  {
+    "id": "ACT-027",
+    "livro": "Atos",
+    "pergunta": "Que palavras do Senhor Jesus Paulo lembrou aos anciãos de Éfeso?",
+    "opcoes": [
+      "Mais bem-aventurada coisa é dar do que receber",
+      "Guardai o que é vosso",
+      "Quem trabalha não precisa ajudar"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia At 20:35",
+    "versiculo": "Atos 20:35",
+    "texto": "Tenho-vos mostrado em tudo que, trabalhando assim, é necessário suportar os enfermos, e lembrar as palavras do Senhor Jesus, que disse: Mais bem-aventurada coisa é dar do que receber.",
+    "aprendizado": "Leia Atos 20 e veja a despedida de Paulo dos anciãos de Éfeso."
+  },
+  {
+    "id": "ACT-028",
+    "livro": "Atos",
+    "pergunta": "Depois de ouvir Paulo, que disse o rei Agripa?",
+    "opcoes": [
+      "Quero ser batizado hoje",
+      "Por pouco não me persuades a que me faça cristão",
+      "Nunca ouvi falar desse Jesus"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia At 26:28",
+    "versiculo": "Atos 26:28",
+    "texto": "E disse Agripa a Paulo: Por pouco não me persuades a que me faça cristão.",
+    "aprendizado": "Leia Atos 26 e veja como Paulo contou a Agripa a sua história."
+  },
+  {
+    "id": "ACT-029",
+    "livro": "Atos",
+    "pergunta": "Na tempestade, que disse o anjo de Deus a Paulo?",
+    "opcoes": [
+      "Volta para Jerusalém",
+      "Salta do navio sozinho",
+      "Não temas: Deus te deu todos quantos navegam contigo"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia At 27:23-24",
+    "versiculo": "Atos 27:23-24",
+    "texto": "23 Porque esta mesma noite o anjo de Deus, de quem eu sou, e a quem sirvo, esteve comigo, 24 Dizendo: Paulo, não temas: importa que sejas apresentado a César, e eis que Deus te deu todos quantos navegam contigo.",
+    "aprendizado": "Leia Atos 27 e veja como todos os do navio se salvaram em terra."
+  },
+  {
+    "id": "ACT-030",
+    "livro": "Atos",
+    "pergunta": "Em Roma, que fez Paulo durante dois anos na casa que alugara?",
+    "opcoes": [
+      "Pregava o reino de Deus com toda a ousadia",
+      "Ficou calado esperando o julgamento",
+      "Só fazia tendas"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia At 28:30-31",
+    "versiculo": "Atos 28:30-31",
+    "texto": "30 E Paulo ficou dois anos inteiros na sua própria habitação que alugara, e recebia todos quantos vinham vê-lo; 31 Pregando o reino de Deus, e ensinando com toda a ousadia as coisas pertencentes ao Senhor Jesus Cristo, sem impedimento algum.",
+    "aprendizado": "Leia Atos 28 e veja como o livro termina com a palavra pregada sem impedimento."
+  }
+]

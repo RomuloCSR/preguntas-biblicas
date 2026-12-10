@@ -1,0 +1,302 @@
+[
+  {
+    "id": "ZEC-001",
+    "livro": "Zacarias",
+    "pergunta": "Qual chamado do Senhor abre o livro de Zacarias?",
+    "opcoes": [
+      "Descansai nas vossas casas",
+      "Edificai muros mais altos",
+      "Tornai para mim, e eu tornarei para vós"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Zc 1:3",
+    "versiculo": "Zacarias 1:3",
+    "texto": "Portanto dize-lhes: Assim diz o Senhor dos Exércitos: Tornai para mim, diz o Senhor dos Exércitos, e eu tornarei para vós, diz o Senhor dos Exércitos.",
+    "aprendizado": "Não sejais como vossos pais, diz o Senhor. Leia Zacarias 1 e veja este chamado."
+  },
+  {
+    "id": "ZEC-002",
+    "livro": "Zacarias",
+    "pergunta": "Na visão de noite, em que estava montado o homem entre as murtas?",
+    "opcoes": [
+      "Num cavalo branco",
+      "Num cavalo vermelho",
+      "Num jumento"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Zc 1:8",
+    "versiculo": "Zacarias 1:8",
+    "texto": "Vi de noite, e eis um homem montado num cavalo vermelho, e parava entre as murtas que estavam na profundeza, e atrás dele estavam cavalos vermelhos, morenos e brancos.",
+    "aprendizado": "Atrás dele havia cavalos de várias cores. Leia Zacarias 1 e veja quem eles eram."
+  },
+  {
+    "id": "ZEC-003",
+    "livro": "Zacarias",
+    "pergunta": "O que o Senhor diz que seria para Jerusalém?",
+    "opcoes": [
+      "Um muro de fogo em redor",
+      "Uma torre de pedra",
+      "Um rio largo"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Zc 2:5",
+    "versiculo": "Zacarias 2:5",
+    "texto": "E eu, diz o Senhor, serei para ela um muro de fogo em redor, e serei para glória no meio dela.",
+    "aprendizado": "O Senhor seria para glória no meio dela. Leia Zacarias 2 e veja por que não precisaria de muros."
+  },
+  {
+    "id": "ZEC-004",
+    "livro": "Zacarias",
+    "pergunta": "Segundo Zacarias 2:8, quem toca no povo do Senhor toca em quê?",
+    "opcoes": [
+      "No seu trono",
+      "Na sua coroa",
+      "Na menina do seu olho"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Zc 2:8",
+    "versiculo": "Zacarias 2:8",
+    "texto": "Porque assim diz o Senhor dos Exércitos: Depois da glória ele me enviou às nações que vos despojaram; porque aquele que tocar em vós toca na menina do seu olho.",
+    "aprendizado": "Aquele que tocasse no povo tocaria na menina do seu olho. Leia Zacarias 2 e veja a alegria prometida a Sião."
+  },
+  {
+    "id": "ZEC-005",
+    "livro": "Zacarias",
+    "pergunta": "O que foi dito sobre os vestidos sujos do sumo sacerdote Josué?",
+    "opcoes": [
+      "Que ele os lavasse sozinho",
+      "Que lhos tirassem, e ele seria vestido de vestidos novos",
+      "Que ele os guardasse para lembrança"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Zc 3:3-4",
+    "versiculo": "Zacarias 3:3-4",
+    "texto": "3 Josué estava vestido de vestidos sujos, e estava diante do anjo. 4 Então respondeu, e falou aos que estavam diante dele, dizendo: Tira-lhe estes vestidos sujos. E a ele lhe disse: Eis que tenho feito passar de ti a tua iniquidade, e te vestirei de vestidos novos.",
+    "aprendizado": "O Senhor fez passar dele a sua iniquidade. Leia Zacarias 3 e veja o que puseram na sua cabeça."
+  },
+  {
+    "id": "ZEC-006",
+    "livro": "Zacarias",
+    "pergunta": "Segundo a palavra a Zorobabel, por meio de que a obra seria feita?",
+    "opcoes": [
+      "Pelo Espírito do Senhor",
+      "Por força e violência",
+      "Pelo dinheiro dos reis"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Zc 4:6",
+    "versiculo": "Zacarias 4:6",
+    "texto": "E respondeu, e me falou, dizendo: Esta é a palavra do Senhor a Zorobabel, dizendo: Não por força nem por violência, mas sim pelo meu Espírito, diz o Senhor dos Exércitos.",
+    "aprendizado": "Não por força nem por violência, diz o Senhor. Leia Zacarias 4 e veja a visão do castiçal."
+  },
+  {
+    "id": "ZEC-007",
+    "livro": "Zacarias",
+    "pergunta": "Que pergunta o Senhor faz em Zacarias 4:10?",
+    "opcoes": [
+      "Quem subirá ao monte do Senhor?",
+      "Até quando, Senhor?",
+      "Quem despreza o dia das coisas pequenas?"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Zc 4:10",
+    "versiculo": "Zacarias 4:10",
+    "texto": "Porque, quem despreza o dia das coisas pequenas? pois aqueles sete se alegrarão, vendo o prumo na mão de Zorobabel: esses são os olhos do Senhor, que discorrem por toda a terra.",
+    "aprendizado": "Zorobabel fundou a casa e a acabaria. Leia Zacarias 4 e veja esta promessa."
+  },
+  {
+    "id": "ZEC-008",
+    "livro": "Zacarias",
+    "pergunta": "O que Zacarias viu voando na visão do capítulo 5?",
+    "opcoes": [
+      "Uma águia",
+      "Um rolo",
+      "Um carro de fogo"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Zc 5:1-2",
+    "versiculo": "Zacarias 5:1-2",
+    "texto": "1 E outra vez levantei os meus olhos, e olhei, e eis que vi um rolo voante. 2 E me disse: Que vês? E eu disse: Vejo um rolo voante, que tem vinte côvados de comprido e dez côvados de largo.",
+    "aprendizado": "O rolo voante era a maldição contra o ladrão e o que jura falsamente. Leia Zacarias 5 e veja."
+  },
+  {
+    "id": "ZEC-009",
+    "livro": "Zacarias",
+    "pergunta": "Qual é o nome do homem que edificará o templo do Senhor, segundo Zacarias 6:12?",
+    "opcoes": [
+      "O Renovo",
+      "O Construtor",
+      "O Forte"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Zc 6:12",
+    "versiculo": "Zacarias 6:12",
+    "texto": "E fala-lhe, dizendo: Assim fala o Senhor dos Exércitos, dizendo: Eis aqui o homem cujo nome é o Renovo que brotará do seu lugar, e edificará o templo do Senhor.",
+    "aprendizado": "Ele brotará do seu lugar. Leia Zacarias 6 e veja o que o texto diz dele."
+  },
+  {
+    "id": "ZEC-010",
+    "livro": "Zacarias",
+    "pergunta": "O que o Senhor mandou o povo fazer em vez de só jejuar?",
+    "opcoes": [
+      "Jejuar mais vezes no ano",
+      "Oferecer mais sacrifícios",
+      "Julgar com verdade, ter misericórdia e não oprimir o pobre"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Zc 7:9-10",
+    "versiculo": "Zacarias 7:9-10",
+    "texto": "9 Assim falou o Senhor dos Exércitos, dizendo: Julgai juízo verdadeiro, executai piedade e misericórdias cada um com seu irmão; 10 E não oprimais a viúva, nem o órfão, nem o estrangeiro, nem o pobre, nem intente o mal cada um contra o seu irmão no seu coração.",
+    "aprendizado": "O Senhor lembra a viúva, o órfão e o estrangeiro. Leia Zacarias 7 e veja a resposta do povo."
+  },
+  {
+    "id": "ZEC-011",
+    "livro": "Zacarias",
+    "pergunta": "Como o povo fez o seu coração para não ouvir a lei?",
+    "opcoes": [
+      "Como cera",
+      "Como diamante",
+      "Como água"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Zc 7:12",
+    "versiculo": "Zacarias 7:12",
+    "texto": "E fizeram o seu coração como diamante, para que não ouvissem a lei, nem as palavras que o Senhor dos Exércitos enviava pelo seu Espírito pelo ministério dos profetas primeiros: donde veio a grande ira do Senhor dos Exércitos.",
+    "aprendizado": "Eles deram o ombro rebelde. Leia Zacarias 7 e veja o que aconteceu depois."
+  },
+  {
+    "id": "ZEC-012",
+    "livro": "Zacarias",
+    "pergunta": "O que Zacarias 8:5 diz que encheria as ruas de Jerusalém?",
+    "opcoes": [
+      "Meninos e meninas que brincarão",
+      "Soldados e cavalos",
+      "Mercadores estrangeiros"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Zc 8:5",
+    "versiculo": "Zacarias 8:5",
+    "texto": "E as ruas da cidade serão cheias de meninos e meninas, que brincarão nas ruas dela.",
+    "aprendizado": "Velhos e velhas também habitariam nas praças. Leia Zacarias 8 e veja esta promessa."
+  },
+  {
+    "id": "ZEC-013",
+    "livro": "Zacarias",
+    "pergunta": "Qual destas coisas o Senhor manda fazer em Zacarias 8:16?",
+    "opcoes": [
+      "Guardar segredo do vizinho",
+      "Julgar só nos dias de festa",
+      "Falar verdade cada um com o seu companheiro"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Zc 8:16",
+    "versiculo": "Zacarias 8:16",
+    "texto": "Estas são as coisas que fareis: Falai verdade cada um com o seu companheiro; julgai verdade e juízo de paz nas vossas portas.",
+    "aprendizado": "O Senhor pede verdade e juízo de paz. Leia Zacarias 8 e veja o que ele aborrece."
+  },
+  {
+    "id": "ZEC-014",
+    "livro": "Zacarias",
+    "pergunta": "Em que o rei de Sião virá montado, segundo Zacarias 9:9?",
+    "opcoes": [
+      "Sobre um cavalo branco",
+      "Sobre um jumento",
+      "Num carro de guerra"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Zc 9:9",
+    "versiculo": "Zacarias 9:9",
+    "texto": "Alegra-te muito, ó filha de Sião; exulta, ó filha de Jerusalém: eis que o teu rei virá a ti, justo e Salvador, pobre, e montado sobre um jumento, sobre um asninho, filho de jumenta.",
+    "aprendizado": "O rei vem justo e Salvador, pobre. Leia Zacarias 9 e veja o que ele falará às nações."
+  },
+  {
+    "id": "ZEC-015",
+    "livro": "Zacarias",
+    "pergunta": "O que o povo deve pedir ao Senhor no tempo da serôdia?",
+    "opcoes": [
+      "Chuva",
+      "Ouro",
+      "Cavalos"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Zc 10:1",
+    "versiculo": "Zacarias 10:1",
+    "texto": "Pedi ao Senhor chuva no tempo da serôdia: o Senhor faz relâmpagos, e lhes dará chuveiro de água, e erva no campo a cada um.",
+    "aprendizado": "O Senhor faz relâmpagos e dá erva no campo. Leia Zacarias 10 e veja o que dizem os adivinhos."
+  },
+  {
+    "id": "ZEC-016",
+    "livro": "Zacarias",
+    "pergunta": "Quanto pesaram como soldada do pastor em Zacarias 11:12?",
+    "opcoes": [
+      "Vinte moedas de ouro",
+      "Cem siclos de prata",
+      "Trinta moedas de prata"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Zc 11:12",
+    "versiculo": "Zacarias 11:12",
+    "texto": "Porque eu lhes tinha dito: Se parece bem aos vossos olhos, dai-me a minha soldada, e, se não, deixai-vos disso. E pesaram a minha soldada, trinta moedas de prata.",
+    "aprendizado": "O Senhor mandou arrojar o dinheiro ao oleiro. Leia Zacarias 11 e veja o que se fez."
+  },
+  {
+    "id": "ZEC-017",
+    "livro": "Zacarias",
+    "pergunta": "O que o Senhor diz que derramaria sobre a casa de Davi?",
+    "opcoes": [
+      "Fogo e enxofre",
+      "O Espírito de graça e de suplicações",
+      "Um sono profundo"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Zc 12:10",
+    "versiculo": "Zacarias 12:10",
+    "texto": "Porém sobre a casa de Davi, e sobre os habitantes de Jerusalém, derramarei o Espírito de graça e de suplicações; e olharão para mim, a quem traspassaram: e farão pranto sobre ele, como o pranto sobre o unigênito; e chorarão amargosamente sobre ele, como se chora amargosamente sobre o primogênito.",
+    "aprendizado": "O texto diz que haveria grande pranto. Leia Zacarias 12 e veja o que diz este versículo."
+  },
+  {
+    "id": "ZEC-018",
+    "livro": "Zacarias",
+    "pergunta": "O que haverá aberto para a casa de Davi contra o pecado?",
+    "opcoes": [
+      "Uma fonte",
+      "Uma porta",
+      "Um livro"
+    ],
+    "correta": "A",
+    "dica": "Dica: leia Zc 13:1",
+    "versiculo": "Zacarias 13:1",
+    "texto": "Naquele dia haverá uma fonte aberta para a casa de Davi, e para os habitantes de Jerusalém, contra o pecado, e contra a imundícia.",
+    "aprendizado": "A fonte é contra o pecado e contra a imundícia. Leia Zacarias 13 e veja o que vem depois."
+  },
+  {
+    "id": "ZEC-019",
+    "livro": "Zacarias",
+    "pergunta": "Sobre qual monte estarão os pés do Senhor naquele dia?",
+    "opcoes": [
+      "O monte Sinai",
+      "O monte Carmelo",
+      "O monte das Oliveiras"
+    ],
+    "correta": "C",
+    "dica": "Dica: leia Zc 14:4",
+    "versiculo": "Zacarias 14:4",
+    "texto": "E naquele dia estarão os seus pés sobre o monte das Oliveiras, que está defronte de Jerusalém para o oriente; e o monte das Oliveiras será fendido pelo meio, para o oriente e para o ocidente, num vale muito grande; e metade do monte se apartará para o norte, e a outra metade dele para o sul.",
+    "aprendizado": "O monte fica defronte de Jerusalém, para o oriente. Leia Zacarias 14 e veja o que acontecerá."
+  },
+  {
+    "id": "ZEC-020",
+    "livro": "Zacarias",
+    "pergunta": "O que Zacarias 14:9 diz que o Senhor será?",
+    "opcoes": [
+      "Rei só de Judá",
+      "Rei sobre toda a terra",
+      "Um rei por pouco tempo"
+    ],
+    "correta": "B",
+    "dica": "Dica: leia Zc 14:9",
+    "versiculo": "Zacarias 14:9",
+    "texto": "E o Senhor será rei sobre toda a terra: naquele dia um só será o Senhor, e um só será o seu nome.",
+    "aprendizado": "Um só será o Senhor, e um só o seu nome. Leia Zacarias 14 e veja como termina o livro."
+  }
+]

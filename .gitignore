@@ -1,0 +1,7 @@
+_docs/
+__pycache__/
+*.zip
+releases-1.0/
+_capturas/
+app/windows/build/
+app/linux/build/
